@@ -1,0 +1,22 @@
+# Solved conjectures
+
+Original, unrefereed proofs and counterexamples. Each entry links to the question, the complete argument, the closest prior work located, and instructions for reproducing its checks.
+
+## Catalogue
+
+| Problem | Answer | Verification | Proof |
+| --- | --- | :---: | --- |
+| [Wang’s balanced spider threshold](results/wang-spider-threshold/) | For every $p\ge5$, the last tie occurs at $p\lfloor(p-2)^2/4\rfloor+2$. | ⬜ | [Proof](results/wang-spider-threshold/PROOF.md) |
+
+## Verification
+
+| Label | Scope |
+| --- | --- |
+| ✅ Fully Lean verified | The formal theorem covers the stated result. The entry identifies the Lean version, dependencies and axioms. |
+| 🟢 Partial Lean with computer-assisted proof | Lean covers part of the proof. A separate computation is essential. |
+| 🟡 Partial Lean | Specified parts are formalized. The rest of the argument is written mathematics. |
+| ⬜ Written proof without Lean | The result relies on the supplied written argument. Any auxiliary computations are described separately. |
+
+AI systems developed the proofs and performed independent checks. These results have not been peer reviewed. Each novelty review describes the sources searched and the limits of that search. Corrections and withdrawals will be recorded in the relevant entry.
+
+Catalogue format inspired by [Cinna Davis’s collection](https://github.com/1337isnot1337/solved-conjectures).
