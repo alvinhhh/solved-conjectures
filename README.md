@@ -7,6 +7,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | Problem | Answer | Verification | Proof |
 | --- | --- | :---: | --- |
 | [Wang’s balanced spider threshold](results/wang-spider-threshold/) | For every $p\ge5$, the last tie occurs at $p\lfloor(p-2)^2/4\rfloor+2$. | ⬜ | [Proof](results/wang-spider-threshold/PROOF.md) |
+| [Foster–Saarela–Vanhatalo’s linear growth conjecture](results/mapped-critical-exponent/) | The supremum satisfies $F(n)=2n+O(1)$. | ⬜ | [Proof](results/mapped-critical-exponent/PROOF.md) |
 
 ## Verification
 
