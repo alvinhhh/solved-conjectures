@@ -123,5 +123,20 @@
   "CoverRouting": ["CoverIndex.mem_hits", "CoverIndex.pick", "CoverIndex.pick_of_hit", "CoverIndex.pick_of_miss", "CoverIndex.slice", "CoverIndex.row", "CoverIndex.rows", "CoverIndex.columns", "CoverIndex.discarded", "CoverIndex.extrasAt", "CoverIndex.extras", "CoverIndex.mem_rows", "CoverIndex.mem_columns", "CoverIndex.route_second", "CoverIndex.route_first", "CoverIndex.route_mixed", "CoverIndex.route", "CoverIndex.card_rows", "CoverIndex.card_columns", "CoverIndex.card_routed"],
   "CoverLoss": ["CoverIndex.discarded_count", "CoverIndex.discarded_bound", "CoverIndex.extrasAt_bound", "CoverIndex.extras_bound", "CoverIndex.fibre_bound"],
   "CoverScalar": ["CoverIndex.correction"],
-  "CoverProduct": ["CoverIndex.mass_ratio_le", "CoverIndex.strict", "CoverIndex.submultiplicative", "CoverIndex.equality_iff"]
+  "CoverProduct": ["CoverIndex.mass_ratio_le", "CoverIndex.strict", "CoverIndex.submultiplicative", "CoverIndex.equality_iff"],
+  "KnappCore": ["Knapp.rank", "Knapp.IsBasis", "Knapp.contractionRank", "Knapp.singletons", "Knapp.unlocked", "Knapp.closure", "Knapp.HereditaryOn", "Knapp.hereditary_of_singletons", "Knapp.larger_iff_unlock", "Knapp.exists_basis", "Knapp.IsBasis.card_eq_rank", "Knapp.rank_zero_iff_no_singletons", "Knapp.rank_unlock_iff", "Knapp.singleton_restriction_hereditary", "Knapp.rank_restriction", "Knapp.exists_basis_superset", "Knapp.basis_extension_avoids", "Knapp.basis_threshold", "Knapp.basis_threshold_eq", "Knapp.rank_insert_gt_iff", "Knapp.unlocked_eq_of_rank_eq", "Knapp.closure_eq_of_rank_eq", "Knapp.rank_closure", "Knapp.closure_idem", "Knapp.exists_unlock_of_nonhereditary", "Knapp.exists_minimal_unlocking_flat"],
+  "KnappAxioms": ["Knapp.fromAxioms", "Knapp.matroid_of_hereditary"],
+  "KnappSums": ["Knapp.subset_inversion", "Knapp.sum_pairs", "Knapp.sum_disjoint_union", "Knapp.unlock_count"],
+  "KnappWeights": ["Knapp.alt", "Knapp.delta", "Knapp.fullWeight", "Knapp.defect"],
+  "KnappRows": ["Knapp.Selects", "Knapp.cr", "Knapp.rowTerm", "Knapp.countAt", "Knapp.convAt", "Knapp.CoefficientsAgree", "Knapp.MinRank"],
+  "KnappFirst": ["Knapp.singleton_full", "Knapp.contractionRank_le", "Knapp.contractionRank_full_of_singletons"],
+  "KnappThreshold": ["Knapp.Critical.small", "Knapp.Critical.threshold"],
+  "KnappLocal": ["Knapp.Critical.row_formula"],
+  "KnappCombine": ["Knapp.Critical.coefficient_defect", "Knapp.Critical.defect_zero"],
+  "KnappGroup": ["Knapp.defect_group"],
+  "KnappPositive": ["Knapp.basis_gap"],
+  "KnappPolynomial": ["Knapp.tutte", "Knapp.Identity", "Knapp.specialize", "Knapp.rank_eq_card_iff_feasible", "Knapp.tutte_rank_y_one", "Knapp.tutte_zero_one", "Knapp.tutte_x_zero", "Knapp.coeff_tutte_count", "Knapp.coeff_restriction_mul_minor", "Knapp.coefficients_agree"],
+  "KnappConclusion": ["Knapp.Critical.defect_positive", "Knapp.hereditary_of_coefficients"],
+  "KnappSource": ["Knapp.minorRank", "Knapp.convolution", "Knapp.minor_rank", "Knapp.minor_tutte", "Knapp.convolution_eq", "Knapp.basis_selects", "Knapp.at_one_coefficients"],
+  "KnappAnswer": ["Knapp.conjecture_4_3_4", "Knapp.at_one"]
 }

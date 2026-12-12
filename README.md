@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **21** | 21 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 125 [modules](lean/README.md) · 921 [declarations](lean/proofs.json) |
+| **22** | 22 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 140 [modules](lean/README.md) · 995 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -33,6 +33,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Kroer–Peters on first-order methods for capped public goods](results/capped-dynamics/) | Explicit updates keep the reported allocation feasible and converge in both funding and personalized prices to a Lindahl equilibrium. | [✅](lean/CappedDynamics.lean) | [Proof](results/capped-dynamics/PROOF.md) |
 | [Liu on the cubes of triangle medians](results/liu-medians/) | The sharp inequality is strict for acute triangles. Among nonobtuse triangles, equality holds exactly for right isosceles triangles. | [✅](lean/LiuTriangle.lean) | [Proof](results/liu-medians/PROOF.md) |
 | [McNew–Setty on the covering function](results/covering-product/) | For positive coprime integers, $c(mn)\le c(m)c(n)$, with equality exactly when a factor is one. | [✅](lean/CoverProduct.lean) | [Proof](results/covering-product/PROOF.md) |
+| [Knapp on the Tutte convolution of interval greedoids](results/knapp-convolution/) | The convolution identity forces a matroid. Equality as polynomials in $x$ at $y=1$ already suffices. | [✅](lean/KnappAnswer.lean) | [Proof](results/knapp-convolution/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
