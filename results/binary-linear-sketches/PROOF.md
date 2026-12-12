@@ -16,7 +16,7 @@ For unequal budgets take $k$ to be the smaller one, interchanging the parties if
 
 **Theorem 1.** Along every sequence $k\to\infty$ with $n\ge k+1$, membership in $R_{k,n}$ converges pointwise to the condition $\rho_0\rho_1\le0$. For every $\varepsilon>0$, all distinct same-sign pairs with both $|\rho_i|\ge\varepsilon$ are excluded simultaneously once $k$ is large enough, uniformly in $n$ and in the separation of the two hypotheses.
 
-The inclusion for $\rho_0\rho_1\le0$ is [CGT, Theorem 1](https://arxiv.org/pdf/2611.03979v1#page=7). That theorem settles GCT’s numbered Conjecture 1. We treat the separate limiting conjecture at the end of GCT §5.
+The inclusion for $\rho_0\rho_1\le0$ is [CGT, Theorem 1](https://arxiv.org/pdf/2611.03979v1#page=7). That theorem settles the intended two-encoder version of GCT’s numbered Conjecture 1. We treat the separate limiting conjecture at the end of GCT §5.
 
 For equal nonzero signs, interchange the hypotheses and, if necessary, complement all noise bits. The latter only translates each linear sketch by a known vector. We may thus assume
 
@@ -150,3 +150,9 @@ $$
 By [CGT, Fact 1](https://arxiv.org/pdf/2611.03979v1#page=6), truncation dominates exactly when its $J$ is at least the competitor’s for every $\gamma\ge0$. It suffices to test the $k+1$ likelihood ratios of truncation. At zero the functions agree. Between adjacent breakpoints of truncation its function is affine and the other is convex. Above the largest breakpoint the competitor must vanish if it vanishes there, by nonnegativity and monotonicity. Thus with exact arithmetic this finite test tells whether to return truncation or report that no best linear sketch exists.
 
 The test gives no closed description of all finite boundaries for $k>1$ and $n>k+1$. The results above are independent of finite computations.
+
+## Notation clarification
+
+Correction of 11 December 2026. Our original citation did not distinguish the two-encoder statement from the display in [GCT v2, p. 6](https://arxiv.org/pdf/2601.10526v2#page=6). That display uses $(GX,GY)$ with $k$ given by the smaller rank of $G,H$. The two-encoder comparison in [CGT, Theorem 1](https://arxiv.org/pdf/2611.03979v1#page=7) uses $(GX,HY)$ in this notation. It is this latter statement that we use.
+
+The distinction matters. Set $n=2$, $G=I_2$, $H=(1,0)$, $p_0=1/4$ and $p_1=3/4$. Then $k=1$. Under one-bit truncation the likelihood ratio of hypothesis 0 to hypothesis 1 is at most 3, so every event after a common stochastic channel also has probability under hypothesis 0 at most three times its probability under hypothesis 1. For $(GX,GY)$, the event $X=Y$ has probabilities $9/16$ and $1/16$. The literal display therefore fails. This clarification changes neither theorem proved here.

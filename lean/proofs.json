@@ -22,5 +22,7 @@
   "GridGlue": ["Grid.glue", "Grid.two_columns", "Grid.tall", "Grid.classification"],
   "GridFibonacci": ["Grid.recurrence", "Grid.ways_fib", "Grid.count_up", "Grid.count_down"],
   "GridPoints": ["Grid.pointEquiv", "Grid.pointCount_eq", "Grid.pointMaximal_iff"],
-  "GridCount": ["Grid.swap_classification", "Grid.permutation_count", "Grid.conjecture_6_15"]
+  "GridCount": ["Grid.swap_classification", "Grid.permutation_count", "Grid.conjecture_6_15"],
+  "BKKP": ["BKKP.desc_symm", "BKKP.addcomm", "BKKP.extra", "BKKP.extraP", "BKKP.detR", "BKKP.detL", "BKKP.eval_eq", "BKKP.uf", "BKKP.valid_add", "BKKP.valid_phi", "BKKP.c0", "BKKP.c1", "BKKP.c2", "BKKP.c3", "BKKP.c4", "BKKP.c5", "BKKP.ext", "BKKP.revertBit", "BKKP.combine", "BKKP.demux", "BKKP.unit", "BKKP.comm", "BKKP.solve", "BKKP.undo", "BKKP.inverse", "BKKP.aaip", "BKKP.topF", "BKKP.flip", "BKKP.flexible", "BKKP.failure", "BKKP.problem75"],
+  "AllIsotopes": ["BKKP.all_flexible", "BKKP.universal_aaip_implies_middle", "BKKP.ten_bits", "BKKP.problem75_all"]
 }
