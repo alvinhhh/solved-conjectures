@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **61** | 55 ✅ · 0 🟢 · 6 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 639 [modules](lean/README.md) · 3809 [declarations](lean/proofs.json) |
+| **61** | 56 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 642 [modules](lean/README.md) · 3827 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -70,7 +70,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The exponential remainder in Filmus, Oren and Soundararajan’s Conjecture 5.3 (November 2016)](results/median-voter/) | False for the lower median of normalized uniform draws. Every interior quota interval contains a fixed quota where the error fails to be $o(n^{-2})$ along even sizes. | [✅](lean/FosMedian.lean) | [Proof](results/median-voter/PROOF.md) |
 | [Conjecture 1.5 of Gomez et al. on optimal means after a permutation of geometric weights](results/dyadic-prefix/) | Every optimal set begins with $1,\ldots,n-3$ for $n\ge k+1$, one step earlier than conjectured. | [✅](lean/DyadicAnswer.lean) | [Proof](results/dyadic-prefix/PROOF.md) |
 | [Wang and Cheng’s conjecture on the likelihood ratio of exponential maxima (2)](results/parallel-rates/) | False even when all rates increase by one. This works in every dimension $n\ge9\,586\,982$. | [✅](lean/RateAnswer.lean) | [Proof](results/parallel-rates/PROOF.md) |
-| [Micha, Panda and Varsamis on fully dynamic clustering at the exact quota (§7)](results/exact-dynamic-clustering/) | For a fixed feasible set with attained enclosing minima, 15 exchanges per insertion or deletion suffice for factor 190 at the current quota $\lceil n/k\rceil$. | [🟡](lean/CommitteeSwitch.lean) | [Proof](results/exact-dynamic-clustering/PROOF.md) |
+| [Micha, Panda and Varsamis on fully dynamic clustering at the exact quota (§7)](results/exact-dynamic-clustering/) | At quota $\lceil n/k\rceil$, factor 190 with 15 exchanges per update is possible exactly when at least $k$ sites are feasible and every zero distance to the feasible set is attained. | [✅](lean/OnlineFairness.lean) | [Proof](results/exact-dynamic-clustering/PROOF.md) |
 | [The one-exchange question of Micha, Panda and Varsamis (§7)](results/one-exchange/) | One exchange suffices for constant-factor fairness under insertions. With one exchange per atomic replacement, the worst-case factor is unbounded. | [🟡](lean/InsertionBound.lean) | [Proof](results/one-exchange/PROOF.md) |
 | [Lejeune, Rigo and Rosenfeld’s question on automaticity of binomial representatives (§6)](results/binomial-automaticity/) | State lower bounds grow at least as the fifth power of the length for ternary order two and the third power for binary order three. Both examples have polynomial upper bounds. | [🟡](lean/RowsBounds.lean) | [Proof](results/binomial-automaticity/PROOF.md) |
 | [Li and Song’s research direction on distinct rational powers (§6)](results/rational-power-factors/) | The largest number of distinct rational powers in a length-$n$ word is $(\varphi/14)n^2+O(n)$ for every alphabet of size at least two, where $\varphi$ is the golden ratio. | [🟡](lean/PowerAnswer.lean) | [Proof](results/rational-power-factors/PROOF.md) |

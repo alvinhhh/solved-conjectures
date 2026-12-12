@@ -2,41 +2,54 @@
 
 [Question and checks](README.md)
 
-**Theorem.** Let $k\ge1$, let $M$ be a fixed set of at least $k$ feasible sites in a metric space, and assume that every finite nonempty set of agent locations has a minimum enclosing ball with center in $M$. A deterministic online algorithm can maintain exactly $k$ distinct sites under arbitrary single insertions and deletions, with $(1,190)$ proportional fairness and at most **15 exchanges per update**. It runs in polynomial time for an explicit finite metric. The last section gives a version without enclosing-ball minimizers.
+**Theorem.** Fix an integer $k\ge1$, a set of possible agents and a set $M$ of feasible sites in the same metric space. Agents have distinct identities and may share locations. There is a deterministic online policy that maintains exactly $k$ distinct sites, with $(1,190)$ proportional fairness and at most **15 exchanges per update**, if and only if both of the following hold.
 
-Agents have distinct identities and may share locations. For an update from $C$ to $C'$ count $|C'\setminus C|$ exchanges. When the population has size $n>0$, put $h=\lceil n/k\rceil$. For every group $S$ of at least $h$ current agents and every $y\in M$ we require some $i\in S$ with
+1. $M$ contains at least $k$ sites.
+2. If an agent has feasible sites arbitrarily close to its location, some feasible site is at distance zero from it.
+
+The policy must work from every finite starting population under arbitrary single insertions and deletions. For explicit finite metrics the construction below is polynomial. Condition 2 is automatic for finite $M$, for $M$ equal to the whole metric space, or whenever the enclosing minima in [Micha, Panda and Varsamis, §2](https://arxiv.org/pdf/2612.10239v1#page=4) exist. The proof also works if distances are symmetric, nonnegative and obey the triangle inequality without separating identities.
+
+Count $|C'\setminus C|$ exchanges from $C$ to $C'$. For every nonempty group $S$ of at least $h=\lceil n/k\rceil$ current agents and every $y\in M$ we require some $i\in S$ with
 $$
  d(i,C)\le190\,d(i,y).
 $$
-We test only nonempty groups, so an empty population imposes no condition. Use fixed tie rules throughout.
+An empty population imposes no fairness condition. Repeated populations leave the committee unchanged.
 
-Call a committee a **$D$-cover at quota $q$** if every closed ball with center $y\in M$ and radius $R$ containing at least $q$ agents satisfies $d(y,C)\le DR$. With $q=h$, take $R=\max_{i\in S}d(i,y)$ and choose any farthest member. The triangle inequality gives the fairness factor $D+1$, including when $R=0$.
+**Necessity.** The size condition is immediate. If condition 2 fails for $x$, start with $x$ alone. Every finite nonempty committee has minimum distance $\delta>0$ from $x$. For any proposed positive factor $b$ choose $y\in M$ at distance less than $\delta/b$ from $x$. The singleton meets quota one and violates the guarantee. This argument applies even to a static solution.
 
-The algorithm runs two short plans in parallel. Each works at a fixed internal quota while carefully omitting a few agents. Transferring between successive plans costs only a constant number of exchanges per step, even though both plans keep changing.
+**Sufficiency.** Assume both conditions. Fix all choices in advance. Call a committee a **$D$-cover at quota $q$** if every closed ball with center $y\in M$ and radius $R$ containing at least $q$ agents satisfies $d(y,C)\le DR$. For $q=h$ and $n>0$, take $R=\max_{i\in S}d(i,y)$ and choose any farthest member. The triangle inequality gives fairness factor $D+1$, including at $R=0$.
+
+We run two short plans in parallel. Each works at a fixed internal quota while omitting a few agents. Transferring between successive plans costs only a constant number of exchanges per step, even though both plans keep changing.
 
 ## 1. A fixed quota
 
-Fix $q\ge1$ and assume that the population never exceeds $kq$. We adapt the qualified groups of [Micha, Panda and Varsamis, §4](https://arxiv.org/abs/2612.10239v1). The following primitive gives a 21-cover with one exchange per insertion or deletion.
+Fix $q\ge1$ and assume the population never exceeds $kq$. We adapt the qualified groups of [Micha, Panda and Varsamis, §4](https://arxiv.org/abs/2612.10239v1). This step gives a 21-cover with one exchange per insertion or deletion.
 
-For a set $G$ of exactly $q$ agents, let $r(G)$ denote its minimum feasible enclosing radius and $c(G)$ a fixed minimizing site. Let $\rho(i)$ be the minimum $r(G)$ over all such sets containing $i$, or infinity if none exist. This minimum uses the entire current population of the primitive. A group $G$ qualifies when
+For each nonempty finite set $G$ of agents, choose a feasible enclosing ball with center $c(G)$ and radius $r(G)$ at most $5/4$ times the infimal feasible enclosing radius. Make the same choice for the same set at all times. If the infimum is positive, the definition of infimum suffices. If it is zero, all pairwise distances in $G$ vanish by the triangle inequality. Condition 2 supplies a site at distance zero from any one member, hence from them all.
+
+Let $\rho(i)$ be the minimum $r(G)$ over sets of exactly $q$ current agents containing $i$, or infinity if there are none. This minimum uses the entire current population of the primitive. A size-$q$ group $G$ qualifies when
 $$
- r(G)\le 2\rho(i) \quad(i\in G).
+ r(G)\le \tfrac32\rho(i) \quad(i\in G).
 $$
-Maintain a maximal disjoint family of qualifying groups, with a designated feasible site within $8r(G)$ of each $c(G)$. Initialize greedily, using the enclosing sites. A group counts as assigned for as long as it belongs to this family. Its members are assigned and all other agents are free.
+Maintain a maximal disjoint family of qualifying groups, with a designated feasible site within $8r(G)$ of each $c(G)$. Initialize greedily, using the enclosing sites. Call agents in these groups assigned and all remaining agents free.
 
-When $x$ arrives, dissolve every group that ceases to qualify. When $x$ departs, dissolve its group if it has one. Other groups survive deletion since the remaining local radii can only increase. Refill greedily to maximality. Give **all** newly formed groups the same site $p$, a closest feasible site to $x$. This site is available even after $x$ departs.
+When $x$ arrives, dissolve every group that ceases to qualify. When $x$ departs, dissolve its group if it has one. Other groups survive deletion since the remaining local radii can only increase. Refill greedily to maximality. Give **all newly formed groups** the same site $p=c(\{x\})$. This site is available even after $x$ departs. Whenever a group of radius $t$ contains $x$, its center is feasible, so $d(x,p)\le5t/4$.
 
-To justify the distance bound, let $H$ be a newly formed group and $R=r(H)$.
+Let $H$ be a newly formed group and $R=r(H)$.
 
-* If $x$ arrived and belongs to $H$, then $d(c(H),p)\le2R$. Otherwise, on insertion, $H$ meets some dissolved group $G$ at an agent $i$. Indeed, an entirely free old group could not gain qualification on insertion. Put $g=r(G)$. Since $H$ existed as a set before the update, $g\le2\rho_{\rm old}(i)\le2R$. Some $j\in G$ now belongs to a group of radius less than $g/2$. That witness contains $x$, since otherwise $G$ could not have qualified before. Hence $d(i,x)\le 2g+d(j,x)<3g$ and $d(x,p)<g/2$. Adding $d(c(H),i)\le R$ gives the desired $8R$.
-* On deletion, if $H$ meets the dissolved group $G$ at $i$, again $g\le2R$. Now $d(i,x)\le2g$ and $d(x,p)\le g$. Thus $d(c(H),p)\le7R$.
-* Otherwise, on deletion, all members of $H$ were previously free. By old maximality some $i\in H$ had $\rho_{\rm old}(i)<R/2$. Its old minimizing group contained $x$ since $\rho_{\rm new}(i)\ge R/2$. Thus $d(i,x)<R$ and $d(x,p)<R/2$, which suffices.
+* If $x$ arrived and belongs to $H$, then $d(c(H),p)\le R+5R/4$.
+* Otherwise, on insertion $H$ already qualified in the old population, since insertion can only reduce local minima. By old maximality it meets a dissolved group $G$ at some $i$. Write $g=r(G)$. Old qualification gives $g\le3R/2$. Some $j\in G$ now belongs to a group of radius $t<2g/3$ witnessing the loss of qualification. That witness contains $x$, since otherwise $G$ could not have qualified before. Following the path from $c(H)$ through $i,j,x$ gives
+$$
+ d(c(H),p)\le R+2g+2t+5t/4\le29R/4.
+$$
+* On deletion, if $H$ meets the dissolved group $G$ at $i$, again $g\le3R/2$ by old qualification. Both $i$ and $x$ were in $G$, so $d(c(H),p)\le R+2g+5g/4\le47R/8$.
+* Otherwise, on deletion all members of $H$ were previously free. By old maximality, $H$ did not qualify. Some $i\in H$ had an old witness of radius $t<2R/3$. It contained $x$ because $H$ now qualifies. Thus $d(c(H),p)\le R+2t+5t/4\le19R/6$.
 
-There are at most $k$ groups. Keep each distinct designated site once and fill to size $k$ with old sites whenever possible. Only $p$ can be new.
+Each bound is at most $8R$. The strict witness cases cannot arise when $R=0$. There are at most $k$ groups. Keep each distinct designated site once and fill to size $k$ with old sites whenever possible. Only $p$ can be new.
 
-For each finite $\rho(i)$ we claim $d(i,C)\le20\rho(i)$. Induct over the ordered finite list of these radii. If assigned, $i$ is within $9r(G)\le18\rho(i)$ of its designated site. Otherwise choose a minimizing group through $i$. If it contains an assigned $j$, then $d(i,j)\le2\rho(i)$ and $\rho(j)\le\rho(i)$, giving the claim. If all members are free, the group fails qualification by maximality. Some $j$ has $\rho(j)<\rho(i)/2$, and induction gives $d(i,C)\le2\rho(i)+20\rho(j)\le12\rho(i)$. This last case cannot occur at zero. Every agent in a ball containing $q$ agents has $\rho(i)\le R$, proving the 21-cover.
+For every finite $\rho(i)$ we claim $d(i,C)\le16\rho(i)$. Induct over the ordered finite list of these radii. An assigned agent has a designated site within $9r(G)\le27\rho(i)/2$. Otherwise choose a minimizing group through $i$. If it contains an assigned $j$, then $d(i,j)\le2\rho(i)$ and $\rho(j)\le\rho(i)$, giving a bound of $31\rho(i)/2$. If all members are free, the group fails qualification by maximality. Some $j$ has $\rho(j)<2\rho(i)/3$. Induction gives $d(i,C)\le2\rho(i)+16\rho(j)\le38\rho(i)/3$. Again this last case cannot occur at zero. Every agent in a ball containing $q$ agents has $\rho(i)\le5R/4$ by taking a size-$q$ subset through it. Thus the center of the ball is within $R+16(5R/4)=21R$ of the committee.
 
-For explicit finite $M$, compute $\rho(i)$ by minimizing over sites the larger of the distance to $i$ and the site's $q$th nearest agent distance. To refill, scan each site and each agent distance $T$ from it for $q$ free agents within $T$ with $\rho(i)\ge T/2$. Any group found qualifies. Any available qualifying group supplies such a trial at its minimum enclosing site and radius.
+For explicit finite $M$, always take exact minimizing centers. Compute $\rho(i)$ by minimizing over sites the larger of the distance to $i$ and the site's $q$th nearest agent distance, using infinity if there are too few agents. Indeed that value is the smallest radius at that site for $q$ agents including $i$. For a refill, scan each site and each agent distance $T$ from it for $q$ free agents within $T$ with $3\rho(i)\ge2T$. They qualify because their true minimum radius is at most $T$. Recompute and store their actual minimizing center and radius. Conversely every available qualifying group supplies such a trial at its own minimizing center and radius. Repeat until no group can be added. There are at most $k$ additions in a refill.
 
 ## 2. A plan for twice the switching interval
 
@@ -91,19 +104,12 @@ Start plan $P_j$ on the current population at time $jL$ for $j=0,1,\ldots$. Use 
 
 If $k<12$, simply recompute §1 at the true quota whenever the population is nonempty, using arbitrary fillers at zero. This costs at most $k\le11$ exchanges. This completes the theorem.
 
-## 5. A variant for general feasible sets
+## 5. Scope and formal statement
 
-If a possible agent lies outside $M$ at distance zero from $M$, no finite guarantee is possible even with a singleton population. A finite committee has positive distance from this agent, while feasible alternatives approach it arbitrarily closely.
+The finite algorithm uses the scans in §1, selection of nearest agents in §2 and the finite reservation and filling steps of §3. Each requires only polynomially many distance evaluations, comparisons and elementary operations per update. With explicit rational distances these operations have polynomial bit cost. For an infinite feasible set the result is an existence theorem. An implementation needs access to the fixed enclosing choices, distances and $k$ distinct sites for filling. No polynomial bound for such an oracle is assumed.
 
-In all other cases fix for each agent location $i$ a feasible proxy $p(i)$ at distance at most twice its infimal distance to $M$. This includes $M=X$, taking $p(i)=i$. We give a **334** fairness factor with the same 15 exchanges. Replace each minimum enclosing radius in §1 by the fixed score
-$$
- r(G)=\max\left\{\max_{i\in G}d(i,p(i)),\
-           \min_{j\in G}\max_{i\in G}d(i,j)\right\}.
-$$
-The score bounds each proxy distance and half the diameter. A group inside a feasible ball of radius $R$ scores at most $2R$. Define qualification and $\rho$ with these scores. Maintain the direct invariant that every member of a group is within nine times its score of the designated site. Initially use the proxy of a minimizing $j$ in the second term, costing at most twice the score.
+The [Lean criterion](../../lean/OnlineFairness.lean) fixes an initial function of the population and a transition function of the old population, the old committee and the current population. These functions are chosen **before** the universal quantifier over streams. A finite history extends by idling. The result applies equally to histories produced adaptively from past outputs.
 
-On either update designate $p(x)$ for new groups. Let $S$ be the new group's score. Insertion into this group costs at most $3S$ per member. In the other insertion case from §1, the dissolved group scores $g\le2S$ and the smaller witness through $x$ has score below $g/2$. Thus $d(i,x)\le3g$ and $d(x,p(x))\le g/2$, giving a total at most $2S+3g+g/2\le9S$. Deletion meeting the dissolved group costs at most $2S+3g\le8S$. Deletion freeing a formerly unqualified group costs at most $2S+S+S/2$ by its old smaller witness. The argument uses only scores of fixed sets, so old qualification and maximality have exactly the same implications as in §1.
+To represent repeated locations, take a disjoint union of agent identities and feasible sites, pull distances back along the location map and allow only the site copies as centers. Any extra test at a site copy already satisfies the zero-distance condition. The formal statement allows any finite population of these identities. Restricting to the agent copies gives the specified streams. Conversely, a failure of the zero-distance condition for an agent already prevents success on its singleton stream.
 
-The induction yields $d(i,C)\le20\rho(i)$ again. Choose $q$ agents in any eligible ball of radius $R$. If one is assigned its distance to service is at most $18\cdot2R$. Otherwise some member has $\rho(i)<R$ by maximality, and its distance to service is at most $20R$. This gives a 37-cover in §1, hence fairness factor $37\cdot3\cdot3+1=334$.
-
-For a polynomial implementation given proxy and distance queries, scan pivots $j$ and thresholds $T$ drawn from pair and proxy distances. Include $j$ and select $q-1$ others within $T$ of it, all including $j$ with proxy distance at most $T$. For local minima require the specified member. For qualification use free agents with $\rho\ge T/2$. A target group's minimizing pivot and score supply a successful trial. Each accepted group has score at most the trial threshold.
+The formal proof maintains a set of positions from which a legal reply always exists. A position has witnesses for its hidden groups, batches and switch state. The proof may select these witnesses anew at each step. In particular it permits nested choices of omitted leaders and allows the first two plans to start simultaneously. The outgoing plan has age at most $L+t$ after $t$ steps of the switch, which guarantees the same $2L$ horizon at startup and during later switches. The implementation in §§1–4 keeps its auxiliary data across steps. Both constructions give the same bounds. The Lean theorem uses classical choice and asserts existence of the online policy. Runtime and the particular tie choices of the finite implementation are justified in the written argument.

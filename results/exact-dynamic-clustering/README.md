@@ -1,8 +1,8 @@
 # Fully dynamic proportional clustering at the exact quota
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Quota plan](../../lean/QuotaPlan.lean) · [Switching proof](../../lean/CommitteeSwitch.lean) · [Exact checks](verify.py)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean theorem](../../lean/OnlineFairness.lean) · [Exact checks](verify.py)
 
-**🟡 Partial Lean · Unrefereed · 12 December 2026 UTC**
+**✅ Fully Lean verified · Unrefereed · 12 December 2026 UTC**
 
 **At most 15 center exchanges per insertion or deletion suffice for $(1,190)$ proportional fairness.** The eligibility threshold is exactly $\lceil n/k\rceil$ at the current population size $n$. This holds even when the threshold decreases.
 
@@ -10,7 +10,9 @@
 
 Evi Micha, Satish Panda and Vasilis Varsamis ask in [§7, p. 25](https://arxiv.org/pdf/2612.10239v1#page=25) of [*Dynamic Consistent Proportionally Fair Clustering*](https://arxiv.org/abs/2612.10239v1) whether both approximation and worst-case recourse can be constant at the exact threshold in the fully dynamic model. Their Theorem 5.1 gives factor 18 with two exchanges for groups of at least $\lceil n/k\rceil+3$ in this model.
 
-The answer is **yes** for the fixed feasible set in §2, with at least $k$ sites and the enclosing minima used there. Only nonempty coalitions are tested. The algorithm is deterministic, online and polynomial for explicit finite metrics. [Section 5 of the proof](PROOF.md#5-a-variant-for-general-feasible-sets) gives a factor of 334 without exact enclosing minima, provided no possible agent outside the feasible set has distance zero from it. It also explains the singleton obstruction if this condition fails. For an implementation over an infinite site set we assume access to the indicated site choices, distances and at least $k$ distinct feasible sites for filling a committee. The minimum possible recourse for the fully dynamic model is a separate question.
+The answer is **yes** for fixed feasible sites under the assumptions of §2. Only nonempty coalitions are tested. The proof also gives an exact criterion without assuming the existence of minimum enclosing balls. For any fixed $k\ge1$ there must be at least $k$ feasible sites, and every possible voter with feasible sites arbitrarily close must have one at distance zero. These conditions suffice for the same 190 and 15 bounds. If the distance condition fails, a single voter rules out every finite approximation factor.
+
+This includes an arbitrary metric with all points feasible. The construction is polynomial on explicit finite metrics. For infinite sets see [the choice assumptions](PROOF.md#5-scope-and-formal-statement). The minimum possible recourse in the fully dynamic model remains a separate question.
 
 ## Idea and precedents
 
@@ -22,17 +24,17 @@ The 12 December 2026 search covered the [version history](https://arxiv.org/abs/
 
 ## Verification
 
-[`QuotaPlan.lean`](../../lean/QuotaPlan.lean) proves the interval and batch arithmetic, the 21-cover from the qualified-group invariants, existence of the companion batches, the omission bound given the companion property, and the distance transfers. [`MovingCenters.interpolation`](../../lean/CommitteeSwitch.lean) proves the finite switching theorem given two feasible size-$k$ committee streams with recourse at most two and a 63-cover at the supplied positive quotas. It proves both endpoints, exact size, feasibility, fairness factor 190 and recourse at most 15. The file also proves a single reservation repair and switch step.
+[`MovingCenters.dynamic_criterion`](../../lean/OnlineFairness.lean) proves both directions for arbitrary positive committee size. One deterministic policy is fixed before the starting population or update stream is known. It maintains feasibility, exact size and proportional fairness after each individual arrival or departure, with at most 15 new sites and no change on idle steps. `finite_dynamic_clustering` specializes this to a finite set with at least $k$ sites.
 
-The maintenance of the qualified family, the update of the intact batch list, the construction and online concatenation of the plans, and the extension to general feasible sets are written proofs. The Lean interpolation theorem is existential for a finite horizon. The proof explains how each step uses only information available at that time.
+[ClusterStrategy.lean](../../lean/ClusterStrategy.lean) proves the singleton obstruction, approximate enclosing balls and the one-exchange fixed-quota rule. [ClusterSchedules.lean](../../lean/ClusterSchedules.lean) handles spoiled batches, omitted leaders, short plans and repeated switches, using [QuotaPlan.lean](../../lean/QuotaPlan.lean) and [CommitteeSwitch.lean](../../lean/CommitteeSwitch.lean). The [final step](../../lean/OnlineFairness.lean) uses classical choice to select a policy from these invariants. The [written proof](PROOF.md#5-scope-and-formal-statement) gives the finite algorithm and its running-time argument. Lean verifies the existence and guarantees of the policy, without certifying the Python implementation or its complexity.
 
-Both modules and 14 registered declarations passed a clean Lean 4.35.0 build, fresh import and kernel replay. The reported axioms are contained in `propext`, `Classical.choice` and `Quot.sound`. Follow the [pinned setup](../../lean/README.md), then run from the repository root.
+All five modules and 32 registered declarations passed a clean Lean 4.35.0 build, fresh import and kernel replay. The reported axioms are contained in `propext`, `Classical.choice` and `Quot.sound`. Follow the [pinned setup](../../lean/README.md), then run from the repository root.
 
 ```sh
-(cd lean && lake env python3 -B check.py QuotaPlan CommitteeSwitch)
+(cd lean && lake env python3 -B check.py OnlineFairness)
 python3 -B results/exact-dynamic-clustering/verify.py
 ```
 
-The optional integer checker exercises 181 individual updates across 14 traces, including 56 completed switches and nine tests that deliberately break invariants. Its finite examples use quotas one through three.
+The optional integer checker exercises 181 individual updates across 14 traces, including 56 completed switches and nine tests that deliberately break invariants. It checks the $3/2$ qualification threshold with integer arithmetic. Its finite examples use quotas one through three.
 
-AI systems derived the argument, formalized the main estimates and the switching theorem, and independently checked the result.
+AI systems derived the argument, formalized the criterion and independently checked the result.

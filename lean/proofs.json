@@ -637,5 +637,8 @@
   "RowsFixed": ["TernaryRows.length_counts", "TernaryRows.FixedWord", "TernaryRows.fixedFintype", "TernaryRows.class_upper"],
   "RowsShuffle": ["BinomialRows.shuffle_two", "BinomialRows.shuffle_three"],
   "RowsBinary": ["BinomialRows.binary_equivalent", "BinomialRows.binary_classes", "BinomialRows.binary_row_upper", "BinomialRows.binary_state_upper"],
-  "RowsBounds": ["BinomialRows.occ_pair", "BinomialRows.ternary_equivalent", "BinomialRows.ternary_least", "BinomialRows.ternary_rows", "BinomialRows.ternary_classes", "BinomialRows.ternary_row_upper", "BinomialRows.ternary_state_upper", "BinomialRows.example_rows", "BinomialRows.quintic", "BinomialRows.state_lower"]
+  "RowsBounds": ["BinomialRows.occ_pair", "BinomialRows.ternary_equivalent", "BinomialRows.ternary_least", "BinomialRows.ternary_rows", "BinomialRows.ternary_classes", "BinomialRows.ternary_row_upper", "BinomialRows.ternary_state_upper", "BinomialRows.example_rows", "BinomialRows.quintic", "BinomialRows.state_lower"],
+  "ClusterStrategy": ["MovingCenters.Attains.zero", "MovingCenters.finite_attains", "MovingCenters.ZeroAttained.balls", "MovingCenters.singleton_necessity", "MovingCenters.Packing.complete", "MovingCenters.Packing.budget", "MovingCenters.Saturated.cover", "MovingCenters.Saturated.refill_site", "MovingCenters.online_fixed"],
+  "ClusterSchedules": ["MovingCenters.online_omissions", "MovingCenters.online_plan", "MovingCenters.online_small", "MovingCenters.online_switch"],
+  "OnlineFairness": ["MovingCenters.winning_rule", "MovingCenters.WinningRule.policy", "MovingCenters.exact_dynamic_clustering", "MovingCenters.finite_dynamic_clustering", "MovingCenters.dynamic_criterion"]
 }

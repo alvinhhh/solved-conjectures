@@ -133,7 +133,7 @@ def radii(m, agents, q):
 
 
 def qualified(group, radius, rho):
-    return all(radius <= 2 * rho[i] for i in group)
+    return all(2 * radius <= 3 * rho[i] for i in group)
 
 
 class Fixed:
@@ -161,7 +161,7 @@ class Fixed:
             # Removed agents cannot create new eligible groups at an earlier ball.
             candidates = sorted({(m.dist[i][y], y) for i in free for y in m.sites})
             for r, y in candidates:
-                eligible = sorted(i for i in free if m.dist[i][y] <= r <= 2 * rho[i])
+                eligible = sorted(i for i in free if m.dist[i][y] <= r and 2 * r <= 3 * rho[i])
                 for j in range(0, len(eligible) - q + 1, q):
                     group = frozenset(eligible[j:j + q])
                     radius, z = m.enclosure(group)
@@ -190,18 +190,18 @@ class Fixed:
         used = set()
         for g, (r, y, c) in self.groups.items():
             check(g <= agents and len(g) == q and used.isdisjoint(g), "group structure")
-            check((r, y) == m.enclosure(g) and r <= 2 * min(rho[i] for i in g),
+            check((r, y) == m.enclosure(g) and 2 * r <= 3 * min(rho[i] for i in g),
                   "group qualification")
             check(c in self.sites and m.d[y][c] <= 8 * r, "delegate")
             used.update(g)
         free = agents - used
         if len(free) >= q:
-            # A group exists iff q closed intervals [distance, 2*rho]
+            # A group exists iff q closed intervals [2*distance, 3*rho]
             # overlap at some site. Process starts before ends on ties.
             for y in m.sites:
                 events = []
                 for i in free:
-                    lo, hi = m.dist[i][y], 2 * rho[i]
+                    lo, hi = 2 * m.dist[i][y], 3 * rho[i]
                     if lo <= hi:
                         events.extend(((lo, -1), (hi, 1)))
                 depth = 0
@@ -209,7 +209,7 @@ class Fixed:
                     depth -= delta
                     check(depth < q, "nonmaximal")
         for i, r in rho.items():
-            check(min(m.dist[i][c] for c in self.sites) <= 20 * r, "agent factor 20")
+            check(min(m.dist[i][c] for c in self.sites) <= 16 * r, "agent factor 16")
         balls(m, agents, self.sites, q, 21, self.stats)
 
 
@@ -508,6 +508,10 @@ def controls():
             caught.append(expected)
         else:
             raise Violation(f"undetected defect: {expected}")
+
+    check(qualified({0, 1}, 3, {0: 2, 1: 8}), "qualification equality")
+    check(not qualified({0, 1}, 4, {0: 2, 1: 8}), "qualification excess")
+    check(not qualified({0, 1}, 2, {0: 1, 1: 8}), "half-integer threshold")
 
     m = path(2, 5, [0, 0, 4])
     agents, wrong = frozenset(range(3)), frozenset((3, 4))
