@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **59** | 54 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 613 [modules](lean/README.md) · 3641 [declarations](lean/proofs.json) |
+| **60** | 54 ✅ · 0 🟢 · 6 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 626 [modules](lean/README.md) · 3692 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -73,6 +73,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Micha, Panda and Varsamis on fully dynamic clustering at the exact quota (§7)](results/exact-dynamic-clustering/) | For a fixed feasible set with attained enclosing minima, 15 exchanges per insertion or deletion suffice for factor 190 at the current quota $\lceil n/k\rceil$. | [🟡](lean/CommitteeSwitch.lean) | [Proof](results/exact-dynamic-clustering/PROOF.md) |
 | [The one-exchange question of Micha, Panda and Varsamis (§7)](results/one-exchange/) | One exchange suffices for constant-factor fairness under insertions. With one exchange per atomic replacement, the worst-case factor is unbounded. | [🟡](lean/InsertionBound.lean) | [Proof](results/one-exchange/PROOF.md) |
 | [Lejeune, Rigo and Rosenfeld’s question on automaticity of binomial representatives (§6)](results/binomial-automaticity/) | State lower bounds grow at least as the fifth power of the length for ternary order two and the third power for binary order three. Both examples have polynomial upper bounds. | [🟡](lean/RowsAnswer.lean) | [Proof](results/binomial-automaticity/PROOF.md) |
+| [Li and Song’s research direction on distinct rational powers (§6)](results/rational-power-factors/) | The largest number of distinct rational powers in a length-$n$ word is $(\varphi/14)n^2+O(n)$ for every alphabet of size at least two, where $\varphi$ is the golden ratio. | [🟡](lean/PowerAnswer.lean) | [Proof](results/rational-power-factors/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

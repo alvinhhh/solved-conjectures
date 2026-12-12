@@ -611,5 +611,18 @@
   "RowsRule": ["TernaryRows.Record", "TernaryRows.identify"],
   "RowsSmall": ["TernaryRows.small_reject"],
   "RowsSplit": ["TernaryRows.split_sample"],
-  "RowsZone": ["TernaryRows.zone_iff"]
+  "RowsZone": ["TernaryRows.zone_iff"],
+  "PowerError": ["RationalPower.analytic_bound"],
+  "PowerRound": ["RationalPower.choose_width"],
+  "PowerBasic": ["RationalPower.block", "RationalPower.block_length", "RationalPower.block_letter", "RationalPower.block_agree", "RationalPower.HasPeriod", "RationalPower.Admits", "RationalPower.period_block", "RationalPower.Fac", "RationalPower.factors", "RationalPower.mem_fac", "RationalPower.mem_factors", "RationalPower.below", "RationalPower.mem_below", "RationalPower.rp"],
+  "PowerEstimate": ["RationalPower.total_gain"],
+  "PowerFib": ["RationalPower.fibWord", "RationalPower.p", "RationalPower.p_zero", "RationalPower.p_one", "RationalPower.p_step", "RationalPower.increasing", "RationalPower.primitive_count", "RationalPower.almost_commute", "RationalPower.nested_square"],
+  "PowerAnswer": ["RationalPower.binary_lower"],
+  "PowerWitness": ["RationalPower.construction", "RationalPower.short_construction"],
+  "PowerCut": ["RationalPower.Cut", "RationalPower.Ends", "RationalPower.Trace", "RationalPower.cut_erase", "RationalPower.grow_bound", "RationalPower.cut_card"],
+  "PowerLinks": ["RationalPower.ones_block", "RationalPower.pair_patches"],
+  "PowerSlide": ["RationalPower.Bits", "RationalPower.ones", "RationalPower.EqualShift", "RationalPower.Patch", "RationalPower.slide", "RationalPower.rectangle", "RationalPower.no_short_shift"],
+  "PowerOrder": ["RationalPower.choose_order"],
+  "PowerSample": ["RationalPower.indices", "RationalPower.sample", "RationalPower.J", "RationalPower.count_indices", "RationalPower.gain"],
+  "PowerStream": ["RationalPower.repeated"]
 }
