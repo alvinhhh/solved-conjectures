@@ -282,5 +282,14 @@
   "KurzMiddle": ["Kurz.swings", "Kurz.excess", "Kurz.indices"],
   "KurzReal": ["Kurz.norm_sum", "Kurz.norm_high", "Kurz.norm_low", "Kurz.norm_extrema", "Kurz.norm_span", "Kurz.real_swings", "Kurz.banzhaf_as_counts"],
   "KurzGrowth": ["Kurz.growth"],
-  "KurzBound": ["Kurz.total_positive", "Kurz.error_lower", "Kurz.counterexamples", "Kurz.no_constant"]
+  "KurzBound": ["Kurz.total_positive", "Kurz.error_lower", "Kurz.counterexamples", "Kurz.no_constant"],
+  "NormBalance": ["InfinityGap.balance"],
+  "NormBasic": ["InfinityGap.mass", "InfinityGap.size", "InfinityGap.HasLength", "InfinityGap.Adjacent", "InfinityGap.Gap", "InfinityGap.Recurs", "InfinityGap.mass_le", "InfinityGap.term_le_mass"],
+  "NormChain": ["InfinityGap.Compound", "InfinityGap.node", "InfinityGap.tail"],
+  "NormNodes": ["InfinityGap.node_pos", "InfinityGap.step_eq", "InfinityGap.node_lt", "InfinityGap.tail_dvd", "InfinityGap.head_coprime"],
+  "NormAnswer": ["InfinityGap.initial", "InfinityGap.cutoff", "InfinityGap.late", "InfinityGap.recurring"],
+  "NormFirst": ["InfinityGap.first"],
+  "NormLower": ["InfinityGap.lower"],
+  "NormNear": ["InfinityGap.near"],
+  "NormUpper": ["InfinityGap.lengthBound", "InfinityGap.gap_bound", "InfinityGap.eventual"]
 }
