@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **65** | 62 ✅ · 0 🟢 · 3 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 873 [modules](lean/README.md) · 4889 [declarations](lean/proofs.json) |
+| **65** | 62 ✅ · 0 🟢 · 3 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 883 [modules](lean/README.md) · 4961 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -70,7 +70,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The exponential remainder in Filmus, Oren and Soundararajan’s Conjecture 5.3 (November 2016)](results/median-voter/) | False for the lower median of normalized uniform draws. Every interior quota interval contains a fixed quota where the error fails to be $o(n^{-2})$ along even sizes. | [✅](lean/FosMedian.lean) | [Proof](results/median-voter/PROOF.md) |
 | [Wang and Cheng’s conjecture on the likelihood ratio of exponential maxima (2)](results/parallel-rates/) | False even when all rates increase by one. Counterexamples exist in every dimension $n\ge1\,166\,905$. | [✅](lean/UniformAnswer.lean) | [Proof](results/parallel-rates/PROOF.md) |
 | [Micha, Panda and Varsamis on fully dynamic clustering at the exact quota (§7)](results/exact-dynamic-clustering/) | At quota $\lceil n/k\rceil$, factor 190 with 15 exchanges per update is possible exactly when at least $k$ sites are feasible and every zero distance to the feasible set is attained. | [✅](lean/OnlineFairness.lean) | [Proof](results/exact-dynamic-clustering/PROOF.md) |
-| [The one-exchange question of Micha, Panda and Varsamis (§7)](results/one-exchange/) | One exchange suffices for constant-factor fairness under insertions. With one exchange per atomic replacement, the worst-case factor is unbounded. | [🟡](lean/InsertionBound.lean) | [Proof](results/one-exchange/PROOF.md) |
+| [The one-exchange question of Micha, Panda and Varsamis (§7)](results/one-exchange/) | Factor 126 for insertions whenever any finite factor is possible. Atomic replacements require $\Omega(\log^* k)$ even at quota two. | [🟡](lean/GrowingAnswer.lean) | [Proof](results/one-exchange/PROOF.md) |
 | [Lejeune, Rigo and Rosenfeld’s question on automaticity of binomial representatives (§6)](results/binomial-automaticity/) | State lower bounds grow at least as the fifth power of the length for ternary order two and the third power for binary order three. Both examples have polynomial upper bounds. | [🟡](lean/RowsBounds.lean) | [Proof](results/binomial-automaticity/PROOF.md) |
 | [Li and Song’s research direction on distinct rational powers (§6)](results/rational-power-factors/) | The maximum in a length-$n$ word differs from $(1+\sqrt5)n^2/28$ by at most $n$ for every alphabet of at least two letters. | [✅](lean/WheelResult.lean) | [Proof](results/rational-power-factors/PROOF.md) |
 | [Piciu, Dan and Chirteș’s open problem on residuated lattices (p. 217)](results/residuated-identities/) | The converse of Theorem 3 fails in a known six-element algebra. Six is the minimum, and all minimum witnesses are isomorphic. | [✅](lean/ResiduatedAnswer.lean) | [Proof](results/residuated-identities/PROOF.md) |
