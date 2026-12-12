@@ -2,7 +2,7 @@
 
 [Result and checks](README.md) · [Formal proof](../../lean/Equivalence.lean)
 
-This page treats the first tiling. The [second proof](THEOREM2.md) handles both orientations of the projective tiling.
+This page treats the first tiling. The [second proof](THEOREM2.md) handles both orientations of the projective tiling. See also the [switching proof](SWITCHING.md) for Schönheim and Phelps–Villanueva, and the [sharp bound on the translation kernel](TRADEOFF.md) for rank loss under relabeling.
 
 **Theorem.** Let $F=\mathbb F_q$, where $q=p^s$ for a prime $p$ and an integer $s\ge1$. Suppose $q\ge4$ and $m\ge3$. Construct $C$ by applying Proposition 1 to the explicit tiling in the proof of Theorem 1 of [Krotov](https://arxiv.org/pdf/2207.00105v2), with any allowed column representatives. Write $J$ for its coordinate set. For every permutation $\sigma$ of $J$ and every family of bijections $\pi_j:F\to F$, put
 

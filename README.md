@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **54** | 52 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 542 [modules](lean/README.md) · 3360 [declarations](lean/proofs.json) |
+| **54** | 52 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 575 [modules](lean/README.md) · 3454 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -63,7 +63,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Mercaş and Teh’s Question 5.2 on minimum Hamming distance](results/parikh-distance/) | No fixed bound exists. Over four letters there are entire Parikh classes consisting of just two words of arbitrarily large length that agree in exactly six positions. | [✅](lean/ParikhAnswer.lean) | [Proof](results/parikh-distance/PROOF.md) |
 | [Amir’s question on majorization by a probability vector](results/entropy-vector/) | A probability vector majorizes its normalized entropy vector whenever the entropy is positive. A symmetric averaging matrix works for every nonnegative concave transform with positive sum. | [✅](lean/EntropyAnswer.lean) | [Proof](results/entropy-vector/PROOF.md) |
 | [Barak-Pelleg and Berend’s research question on geometric coupon collection](results/steiner-collection/) | For all sufficiently large projective and affine planes of order $q$, sampling lines takes about $(\log n)^2/(6q^2)$ more draws on average than sampling arbitrary subsets of the same size, where $n$ is the number of points. | [✅](lean/PlaneTime.lean) | [Proof](results/steiner-collection/PROOF.md) |
-| [Krotov’s rank question for the two explicit tilings](results/perfect-code-rank/) | Equivalence preserves full affine rank for every choice of representatives in the first construction and both orientations of the second. | [✅](lean/Equivalence.lean) | [Proof](results/perfect-code-rank/PROOF.md) |
+| [Krotov’s rank question for explicit tilings and switching constructions](results/perfect-code-rank/) | Full rank survives both tilings. Equivalence cannot lower rank for the Schönheim recursion from linear seeds or the 2002 Phelps–Villanueva family. | [✅](lean/SchonRank.lean) | [Proof](results/perfect-code-rank/PROOF.md) |
 | [Leonardos, Koki and Melolidakis’s question on mixtures and residual life](results/dgmrl-mixtures/) | Every mixture of a finite family is DGMRL exactly when every mixture of each pair is. In the two-uniform example the lower weight must lie in $[0,7/13]\cup\{1\}$. | [✅](lean/MixtureWeights.lean) | [Proof](results/dgmrl-mixtures/PROOF.md) |
 | [The Kroer–Peters question on computing Lindahl equilibria for separable piecewise-linear utilities](results/splc-computation/) | The allocation and price problem is PPAD-complete for every fixed positive rational additive error. Reporting only funding levels to within $0.01$ is PPAD-hard. | [🟡](lean/SplcCopies.lean) | [Proof](results/splc-computation/PROOF.md) |
 | [Tie breaking in the reactive clustering rules of Micha, Panda and Varsamis (§3)](results/dynamic-fair-clustering/) | For each fixed $k\ge5$, adaptive insertions defeat every tie policy for LSC and the two GCCC rules under two specified triggers. | [🟡](lean/ClusterPlay.lean) | [Proof](results/dynamic-fair-clustering/PROOF.md) |
