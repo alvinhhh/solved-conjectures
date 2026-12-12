@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **28** | 28 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 219 [modules](lean/README.md) · 1486 [declarations](lean/proofs.json) |
+| **29** | 29 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 254 [modules](lean/README.md) · 1998 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -40,6 +40,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Prunescu–Shunia, Open Problem 11](results/recurrence-mod-div/) | Two quotient digits give an arithmetic proof of the remainder-first formula for recurrence terms. A common factor removes the correction for every $n\ge1$. | [✅](lean/ModDivOffset.lean) | [Proof](results/recurrence-mod-div/PROOF.md) |
 | [Gafni–Lavi–Tennenholtz on Deegan–Packel power](results/deegan-packel-ratio/) | The sharp ratio of aggregate power to weight share is $2$. The upper bound holds for every quota. | [✅](lean/PackelReal.lean) | [Proof](results/deegan-packel-ratio/PROOF.md) |
 | [Gafni–Lavi–Tennenholtz, Conjecture 6.1](results/weighted-voting-splits/) | Every simultaneous split preserves at least half the aggregate Shapley–Shubik power of the splitting voters. The factor is sharp. | [✅](lean/PivotUniform.lean) | [Proof](results/weighted-voting-splits/PROOF.md) |
+| [Aguech et al., Remark 2 on step-reinforced walks](results/reinforced-walk/) | At $\alpha=1$ and every exponent $a<1$ sufficiently close to $1$, a suitable symmetric innovation law of finite positive variance gives a standard normal limit. | [✅](lean/ElephantFinal.lean) | [Proof](results/reinforced-walk/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
