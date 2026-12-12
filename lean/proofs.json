@@ -14,5 +14,13 @@
   "SketchBudget": ["SketchLimit.Budget.extend_sketch", "SketchLimit.Budget.exists_greatest_iff", "SketchLimit.Budget.common_prefix_iff_greatest_noise", "SketchLimit.Budget.best_iff_smaller_best", "SketchLimit.Budget.Simulates.trans", "SketchLimit.Budget.from_left", "SketchLimit.Budget.from_right", "SketchLimit.Budget.smaller_simulates", "SketchLimit.Budget.decode_common", "SketchLimit.Budget.realize_noise", "SketchLimit.Budget.beats_pairs_iff", "SketchLimit.Budget.truncations_from_noise", "SketchLimit.Budget.best_iff_greatest_noise"],
   "SketchConvergence": ["SketchLimit.optimal_opposite", "SketchLimit.limit_region", "SketchLimit.convergence"],
   "SketchResults": ["SketchLimit.Budget.finite_criterion", "SketchLimit.Budget.outside_region", "SketchLimit.Budget.endpoint_choice", "SketchLimit.Budget.distributed_limit", "SketchLimit.Budget.distributed_convergence", "SketchLimit.Budget.extend_greatest"],
-  "GridUnique": ["Neighborhood.points_iff", "Neighborhood.allFlat", "Neighborhood.conjecture_5_11", "Neighborhood.unique_rank_grid"]
+  "GridUnique": ["Neighborhood.points_iff", "Neighborhood.allFlat", "Neighborhood.conjecture_5_11", "Neighborhood.unique_rank_grid"],
+  "GridBase": ["Grid.upper", "Grid.maximal_iff", "Grid.matching"],
+  "GridTests": ["Grid.test_layout", "Grid.test_matching"],
+  "GridSix": ["Grid.six", "Grid.good_six", "Grid.window"],
+  "GridSymmetry": ["Grid.oriented_max", "Grid.transpose_count", "Grid.transpose_max"],
+  "GridGlue": ["Grid.glue", "Grid.two_columns", "Grid.tall", "Grid.classification"],
+  "GridFibonacci": ["Grid.recurrence", "Grid.ways_fib", "Grid.count_up", "Grid.count_down"],
+  "GridPoints": ["Grid.pointEquiv", "Grid.pointCount_eq", "Grid.pointMaximal_iff"],
+  "GridCount": ["Grid.swap_classification", "Grid.permutation_count", "Grid.conjecture_6_15"]
 }
