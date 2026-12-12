@@ -291,5 +291,12 @@
   "NormFirst": ["InfinityGap.first"],
   "NormLower": ["InfinityGap.lower"],
   "NormNear": ["InfinityGap.near"],
-  "NormUpper": ["InfinityGap.lengthBound", "InfinityGap.gap_bound", "InfinityGap.eventual"]
+  "NormUpper": ["InfinityGap.lengthBound", "InfinityGap.gap_bound", "InfinityGap.eventual"],
+  "AffineDefs": ["AffineTiles.Packing", "AffineTiles.Covers", "AffineTiles.Avoid", "AffineTiles.HasRoom", "AffineTiles.CanExtend"],
+  "AffineExtension": ["AffineTiles.Avoid.notMem", "AffineTiles.Packing.swap", "AffineTiles.canExtend", "AffineTiles.seed"],
+  "AffineLow": ["AffineTiles.rank_ge_three"],
+  "AffinePartition": ["AffineTiles.Piece", "AffineTiles.piece", "AffineTiles.Factorization", "AffineTiles.factorization_iff"],
+  "AffineAvoidance": ["AffineTiles.hasRoom"],
+  "AffineRecursion": ["AffineTiles.completePacking"],
+  "AffineClassification": ["AffineTiles.third_scalar", "AffineTiles.necessary_rank", "AffineTiles.infinite_classification"]
 }
