@@ -9,4 +9,4 @@ rev = "v4.35.0"
 
 [[lean_lib]]
 name = "Proofs"
-roots = ["Periods", "Omissions", "MES", "FixedTree", "SketchLimit", "SketchExistence", "SketchEndpoint", "SketchBasis", "SketchMix", "SketchLift", "SketchMask", "SketchMatrix", "SketchBudget", "SketchConvergence", "SketchResults", "GridUnique", "GridBase", "GridTests", "GridSix", "GridSymmetry", "GridGlue", "GridFibonacci", "GridPoints", "GridCount", "BKKP", "AllIsotopes"]
+roots = ["Periods", "Omissions", "MES", "FixedTree", "SketchLimit", "SketchExistence", "SketchEndpoint", "SketchBasis", "SketchMix", "SketchLift", "SketchMask", "SketchMatrix", "SketchBudget", "SketchConvergence", "SketchResults", "GridUnique", "GridBase", "GridTests", "GridSix", "GridSymmetry", "GridGlue", "GridFibonacci", "GridPoints", "GridCount", "BKKP", "AllIsotopes", "CodeLoopTypes"]

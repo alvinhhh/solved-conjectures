@@ -17,6 +17,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Neighborhood grids · Conjecture 5.11](results/neighborhood-grid-uniqueness/) | The proposed three-column grid has a unique stable placement at every height. | [✅](lean/GridUnique.lean) | [Proof](results/neighborhood-grid-uniqueness/PROOF.md) |
 | [Neighborhood grids · Conjecture 6.15](results/neighborhood-grid-maximizers/) | Exactly $2F_{wh+1}$ normalized point sets maximize the stable-state count for $w,h>1$ and $wh>4$. | [✅](lean/GridCount.lean) | [Proof](results/neighborhood-grid-maximizers/PROOF.md) |
 | [Britten–Kinyon–Kunen–Phillips · Problem 7.5](results/universal-flexibility/) | Yes. A commutative universally flexible loop of order 1,024 satisfies AAIP and fails the middle Bol identity. | [✅](lean/AllIsotopes.lean) | [Proof](results/universal-flexibility/PROOF.md) |
+| [Code-loop representations of the same degree and type](results/code-loop-types/) | No. Two reduced codes of length 23 represent the same loop but have different weight distributions. | [✅](lean/CodeLoopTypes.lean) | [Proof](results/code-loop-types/PROOF.md) |
 
 ## Verification
 
