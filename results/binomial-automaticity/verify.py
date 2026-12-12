@@ -431,7 +431,67 @@ def binary_fooling_set(bound):
           f'{crosses} strict cross comparisons')
 
 
+def check_machines():
+    """Direct index-subset counts check padded states and ordered subalphabets."""
+    from collections import Counter
+    from math import comb, prod
+
+    words_checked = steps = restrictions = 0
+    for alphabet, cap in [('0', 7), ('01', 9), ('012', 6), ('0123', 5)]:
+        q = len(alphabet)
+        for k in range(1, 5):
+            minimum_by_length = []
+            for n in range(cap + 1):
+                first, compressed = {}, {}
+                for w in words(alphabet, n):
+                    counts = Counter(''.join(p) for j in range(1, k + 1)
+                                     for p in combinations(w, j))
+                    profile = frozenset(counts.items())
+                    first.setdefault(profile, w)
+                    if (q, k) == (2, 3):
+                        key = tuple(counts[p] for p in ('0', '01', '001', '011'))
+                        check(compressed.setdefault(key, profile) == profile, ('binary key', w))
+                    words_checked += 1
+                minima = set(first.values())
+                minimum_by_length.append(minima)
+                bound = prod((1 + comb(n, j)) ** (q ** j) for j in range(1, k + 1))
+                check(len(minima) <= bound, ('capacity', q, k, n))
+                if (q, k) == (2, 3):
+                    check(len(minima) <= (n+1)*(n*n+1)*(n**3+1)**2, ('binary', n))
+                if (q, k) == (3, 2):
+                    check(len(minima) <= (n+1)**2*(n*n+1)**3, ('ternary', n))
+                for size in range(1, q):
+                    base = alphabet[:size]
+                    selected = {v for v in minima if set(v) <= set(base)}
+                    for letters in combinations(alphabet, size):
+                        target = ''.join(letters)
+                        table = str.maketrans(base, target)
+                        check({v.translate(table) for v in selected} ==
+                              {v for v in minima if set(v) <= set(target)},
+                              ('restriction', alphabet, k, n, target))
+                        restrictions += 1
+            for horizon, states in enumerate(minimum_by_length):
+                current = {'': alphabet[0] * horizon}
+                check(current[''] in states, ('initial state', alphabet, k, horizon))
+                for n in range(1, horizon + 1):
+                    following = {}
+                    for w, s in current.items():
+                        for a in alphabet:
+                            candidate = None if s is None else s[1:] + a
+                            new = candidate if candidate in states else None
+                            u = w + a
+                            expected = (alphabet[0] * (horizon - n) + u
+                                        if u in minimum_by_length[n] else None)
+                            check(new == expected, ('state', alphabet, k, horizon, u))
+                            following[u] = new
+                            steps += 1
+                    current = following
+    print(f'Padded automata: {words_checked} profiles, {steps} steps, '
+          f'{restrictions} ordered subalphabet tests')
+
+
 def main():
+    check_machines()
     check_scattered_counts()
     check_tables()
     small_thresholds()

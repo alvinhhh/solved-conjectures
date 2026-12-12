@@ -130,15 +130,24 @@ There is also a deterministic automaton correct through length $H$ with at most 
 
 Indeed 2-binomial equivalence is preserved by adjoining a fixed word on either side, and the fixed word can be cancelled. For a pair of letters $x,y$, the scattered count in a concatenation $uv$ is the sum of the two internal counts and $|u|_x|v|_y$. This gives both properties by handling single letters first. A prefix outside $L$ has empty residual because a smaller equivalent prefix can replace it. Also $Cw\in L$ exactly when $w\in L$. A smaller competitor for $Cw$ must itself begin with the least letter $C$, which can be cancelled.
 
-We may thus discard all leading copies of $C$ without changing any residual. Among lengths at most $t$, the remaining accepted prefixes are in bijection with the accepted words of length exactly $t$, by padding on the left with $C$. This proves the first inequality. For the second, a class at length $t$ is determined by two letter counts and three pair counts. For the automaton, store the accepted prefix with all leading copies of $C$ removed. Start with the empty word, append each input letter and normalize again. Send a word outside $L$ or of normalized length greater than $H$ to a rejecting sink. All other states are accepting. This gives the claimed state bound.
+We may thus discard all leading copies of $C$ without changing any residual. Among lengths at most $t$, the remaining accepted prefixes are in bijection with the accepted words of length exactly $t$, by padding on the left with $C$. This proves the first inequality. For the second, a class at length $t$ is determined by two letter counts and three pair counts. Here is the equivalent [padded automaton](../../lean/RowsMachine.lean). Its states are the least words of length $H$ and a rejecting sink. Start with $C^H$. From a word state, remove the first letter, append the input letter and keep the result if it is a length-$H$ least word. Otherwise enter the sink and stay there. All word states accept. For $|u|\le H$, induction gives state $C^{H-|u|}u$ if $u\in L$, and the sink otherwise. Indeed, before each step up to the horizon the word state has a leading $C$ available, and deleting it preserves the test. The starting state is valid even at $H=0$.
 
-In particular, at $t=\lfloor H/2\rfloor$ the lower and upper estimates for the ternary least-representative residual count have exponents five and eight respectively. The exponent eight is also an upper bound for deterministic automaticity through length $H$. The cancellation and padding argument applies to least representatives for any fixed binomial order on a finite ordered alphabet, by splitting longer scattered patterns at the concatenation point and cancelling in increasing order of pattern length.
+In particular, at $t=\lfloor H/2\rfloor$ the lower and upper estimates for the ternary least-representative residual count have exponents five and eight respectively. The exponent eight is also an upper bound for deterministic automaticity through length $H$. The cancellation and padding argument applies to least representatives for any fixed positive binomial order on a nonempty finite ordered alphabet, by splitting longer scattered patterns at the concatenation point and cancelling in increasing order of pattern length.
 
 For any fixed order $k$ and alphabet size $Q$, counting possible values for each scattered count in a length-$t$ word gives
 $$
 G(t)\le\prod_{j=1}^k\left(1+\binom tj\right)^{Q^j}.
 $$
 For binary order three, let $p_i$ be the number of zeros before the $i$-th one. At fixed length it is enough to record the number of ones, $\sum_i p_i$, $\sum_i i p_i$ and $\sum_i p_i^2$, as shown in [the three-moment calculation](HIGHER.md#three-moments). With $N$ zeros and any $R$ ones indexed from $1$ through $R$, the counts of $011$ and $110$ are $\sum_i(R-i)p_i$ and $\sum_i(i-1)(N-p_i)$. The other formulas are unchanged, including when the sums are empty. Hence $G(t)\le(t+1)(t^2+1)(t^3+1)^2$. The same counting arguments with $H$ in place of $t$ bound the numbers of states in the respective automata.
+
+There is also a direct verification of the last bound using [products of scattered counts](../../lean/RowsShuffle.lean). Write $[p]$ for the number of occurrences of $p$ in the word. At fixed length, $[0]$ gives $[1]$. The identities
+$$
+[a][b]=[ab]+[ba]+\mathbf 1_{a=b}[a],
+$$
+$$
+[a][bc]=[abc]+[bac]+[bca]+(\mathbf 1_{a=b}+\mathbf 1_{a=c})[bc]
+$$
+follow by placing the singled-out position in a gap or on an already selected position. Thus $[01]$ fixes all remaining pair counts. The second identity with $a=b=c$ gives both constant triples. Given $[001]$ and $[011]$, the products $[0][01]$ and $[1][01]$ give $[010]$ and $[101]$. Finally $[0][10]$ and $[1][10]$ give $[100]$ and $[110]$. This proves that four counts suffice, with ranges bounded respectively by $t,t^2,t^3,t^3$ inclusive of both zero and the upper endpoint.
 
 ## 8. The two sample tables
 

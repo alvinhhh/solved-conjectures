@@ -1,10 +1,10 @@
 # Automaticity of binomial representatives
 
-[Catalogue](../../README.md) · [Order two and the sample tables](PROOF.md) · [Higher orders](HIGHER.md) · [Formal theorems](../../lean/RowsAnswer.lean) · [Finite checks](verify.py)
+[Catalogue](../../README.md) · [Order two and the sample tables](PROOF.md) · [Higher orders](HIGHER.md) · [Formal theorems](../../lean/RowsBounds.lean) · [Finite checks](verify.py)
 
 **🟡 Partial Lean · Unrefereed · 12 December 2026 UTC**
 
-The ternary order-two quintic bounds for both truncated residuals and deterministic automata are proved in Lean. The other estimates have written proofs.
+Lean verifies the quintic lower bounds at order two for every alphabet of size at least three and the deterministic upper bounds at every positive order. The higher-order lower bounds, including the binary cubic estimate, have written proofs.
 
 ## Question
 
@@ -49,12 +49,16 @@ Searches of the original manuscripts, citing work, preprints and public solution
 
 ## Verification
 
-[lean/RowsAnswer.lean](../../lean/RowsAnswer.lean) proves `TernaryRows.quintic` with exactly the two length budgets in the displayed relation. `TernaryRows.state_lower` gives the direct bound for every mathlib DFA correct through the horizon. [RowsSignature](../../lean/RowsSignature.lean) connects the ordered-pair calculations to all scattered counts of lengths one and two. The alphabet is represented by $0<1<2$. Relabelling preserves equivalence and lexicographic order.
+[RowsPatterns](../../lean/RowsPatterns.lean) defines scattered counts recursively, including the empty pattern. [RowsBounds](../../lean/RowsBounds.lean) connects this definition to [the ternary argument](../../lean/RowsAnswer.lean). The following declarations are in the `BinomialRows` namespace.
+
+- `quintic` and `state_lower` prove the order-two lower bounds for every finite linear order with at least three letters. [RowsRestriction](../../lean/RowsRestriction.lean) proves that every increasing embedding preserves the least-representative test at any positive order.
+- [RowsMachine](../../lean/RowsMachine.lean) gives a deterministic automaton for every nonempty finite ordered alphabet, positive order and horizon, including horizon zero. `machine_correct` proves agreement through the horizon. `row_upper` and `state_upper` use [the product bound](../../lean/RowsProfiles.lean) of §7.
+- `ternary_row_upper` and `ternary_state_upper` use [two letter counts and three pair counts](../../lean/RowsFixed.lean). [RowsBinary](../../lean/RowsBinary.lean) proves `binary_row_upper` and `binary_state_upper` from the counts of $0,01,001,011$ at fixed length.
 
 The pinned build uses Lean 4.35.0 with [these dependencies](../../lean/lake-manifest.json) and permits only `propext`, `Classical.choice` and `Quot.sound`. Follow the [setup instructions](../../lean/README.md) and run from the Lean directory
 
 ```sh
-lake env python3 -B check.py RowsAnswer
+lake env python3 -B check.py RowsBounds
 ```
 
 From this result directory run
@@ -63,6 +67,6 @@ From this result directory run
 python3 -B verify.py
 ```
 
-The script checks every binary word through length 15 and every ternary word through length 9, computes the two tables in two ways and tests the constructions at finite parameters. The universal estimates do not depend on the computations. The upper bounds, larger alphabets, higher orders, supplementary singleton and nondeterministic estimates, and alternative table convention are outside the formalization.
+The script checks every binary word through length 15 and every ternary word through length 9, computes the two tables in two ways and tests the constructions at finite parameters. It also checks padded automata and ordered subalphabets by enumerating scattered positions at orders one through four. The universal estimates do not depend on these computations. The higher-order lower bounds, supplementary singleton and nondeterministic estimates, and alternative table convention remain outside the formalization.
 
-AI systems derived and checked the estimates and formalized the ternary order-two lower bounds.
+AI systems derived and checked the estimates and formalized the deterministic upper bounds and the order-two lower bounds.
