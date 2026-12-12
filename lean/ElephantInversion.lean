@@ -17,7 +17,7 @@ theorem removed_small (hh : Weighted (3/2) h) (hl : l < 5/4) (hd : |d| < 1/16)
   have ht : |l-r| / (3/2-l) ≤ 1 := (div_le_one (sub_pos.mpr hbl)).mpr (by linarith)
   linarith
 
-/-- Combine (7) and (8) with the explicit density from the geometric series. -/
+/-- Extract the ratio of linear factors and expand the remaining reciprocal as a geometric series. -/
 theorem invert_at_root (hc : 3/4 ≤ c) (hr : |r-1| ≤ 1/8) (hd : |d| < 1/16)
     (hh : Weighted (3/2) h) (hs : wnorm (3/2) h < 1/16)
     (hl : l ∈ Ioo (3/4 : ℝ) (5/4)) (hroot : (r-l)*(c+lap h (-l))+d = 0)

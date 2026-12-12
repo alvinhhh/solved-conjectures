@@ -63,7 +63,7 @@ The intended innovation is $\xi=\varepsilon e^{-Y}/(\rho\sqrt 2)$ with an indepe
 
 ## 2. Deriving the limit moments from the finite walk
 
-We include a derivation of the known elephant-walk recurrence to specify exactly which limit is used. Compare [Guérin, Laulin and Raschel, Theorem 1.4](https://arxiv.org/pdf/2308.14630v2#page=4) and [Guérin, Laulin, Raschel and Simon, equations (2)–(4)](https://arxiv.org/pdf/2409.06836v1).
+We include a derivation of the known elephant-walk recurrence to specify exactly which limit is used. Compare [Guérin, Laulin and Raschel, Theorem 1.4](https://arxiv.org/pdf/2308.14630v2#page=4) and Guérin, Laulin, Raschel and Simon’s [moment formula (3)](https://arxiv.org/pdf/2409.06836v1#page=4) and [recurrence (12)](https://arxiv.org/pdf/2409.06836v1#page=10).
 
 For $n\ge0$ put $P_n f=\mathbb E f(S_{n+1})$. At position $x$ after $b$ steps, the next increment has conditional probabilities $(b\pm ax)/(2b)$ for the signs $\pm1$, since $(b\pm x)/2$ earlier steps have the corresponding sign. The conditioning is on the history **before** drawing the next parent and sign. Define
 
@@ -74,6 +74,8 @@ $$
 Thus $(n+1)P_{n+1} f=P_n K_{n+1} f$.
 
 ### A finite splitting identity
+
+The finite decomposition appears in [Guérin, Laulin and Raschel, p. 8](https://arxiv.org/pdf/2308.14630v2#page=8) and [Pemmasani, Appendix A, p. 18](https://arxiv.org/pdf/2611.14576v3#page=18). We derive it directly from the transition kernel.
 
 For independent copies of the two indicated positions and a fresh independent sign $B$ of mean $a$, put
 
@@ -156,7 +158,7 @@ For $j\ge2$ the coefficient remaining on the left after moving the two endpoints
 
 ## 3. Averaging on an interval
 
-We will encode (4) by a small signed perturbation of a point mass at 1. All measures in Sections 3–5 are supported on $[-1,1]$. For such a measure $M$ write $M_j=\int x^j\,dM(x)$.
+We will encode (4) by a small signed perturbation of a point mass at 1. The measures entering and leaving the averaging operations in the spatial variable in Sections 3–5 are supported on $[-1,1]$. The auxiliary densities after the logarithmic change of variables live on the half-line. For such a measure $M$ write $M_j=\int x^j\,dM(x)$.
 
 Let $\mathcal B(M,N)$ be the image of $M\otimes N\otimes du$ under $(x,z,u)\mapsto ux+(1-u)z$ with $0\le u\le1$. This operation is symmetric and bilinear. Write $T_x N=\mathcal B(\delta_x,N)$, $J$ for reflection, and $U_{xz}=\mathcal B(\delta_x,\delta_z)$. If $x\ne z$, then $U_{xz}$ has constant density $1/|x-z|$ on the open interval between $x$ and $z$, and zero elsewhere. If $x=z$, it is a point mass. The difference of powers identity, or direct evaluation on the diagonal, gives
 
@@ -219,7 +221,7 @@ $$
  (Vg)(y)=\frac1{(1-y)^2}\int_y^1(1-x)g(x)\,dx,\qquad S=I-2V.
 $$
 
-Kernels here are used almost everywhere. The column at $x$ of $V$ has integral $(1+x)/2\le1$. Its density is at most 2 on $|y|\le1/2$, since on its support $x\ge y$. Outside this interval the weight is at most 2. As the integral of the weight over $[-1,1]$ is 8, we have $\|V\|\le18$ and $\|S\|\le37<100$.
+Kernels here are used almost everywhere. For $-1\le x<1$, the column of $V$ at $x$ has integral $(1+x)/2\le1$. Its density is at most 2 on $|y|\le1/2$, since on its support $x\ge y$. Outside this interval the weight is at most 2. As the integral of the weight over $[-1,1]$ is 8, we have $\|V\|\le18$ and $\|S\|\le37<100$.
 
 The density of $T_1$ in the column at $x$ is $\mathbf1_{\{x<y<1\}}/(1-x)$. The kernel of $T_1 V$ is therefore
 

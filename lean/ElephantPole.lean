@@ -9,7 +9,7 @@ variable {b c r d : ℝ} {k h : ℝ → ℝ}
 /-- The density of the non-atomic part of the normalized inverse. -/
 def inverseTail (c : ℝ) (k : ℝ → ℝ) := series (fun t => (-1/c) * k t)
 
-/-- Equation (8), with a quantitative estimate at any admissible weight. -/
+/-- Normalize the reciprocal transform and bound the density of its non-atomic part in the weighted norm. -/
 theorem reciprocal (hk : Weighted b k) (hsmall : wnorm b k < c) :
     Weighted b (inverseTail c k) ∧
     wnorm b (inverseTail c k) ≤ wnorm b k / (c - wnorm b k) ∧

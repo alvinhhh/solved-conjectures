@@ -46,7 +46,7 @@ theorem limit_law {F : ℕ → ℝ → ℝ} {G : ℝ → ℝ}
   · rw [he]
     exact ((ht (2*s) h2).comp hφ.tendsto_atTop).congr fun n => (hP (φ n) (2*s) h2).2.symm
 
-/-- The Gamma factor in equation (9) of the product argument. -/
+/-- A probability law with the required ratio of Gamma functions as its transform. -/
 theorem gamma_law {a : ℝ} (ha : 3/4 ≤ a) (ha' : a ≤ 1) :
     ∃ μ : Measure ℝ, IsProbabilityMeasure μ ∧ ∀ s : ℝ, 0 ≤ s →
       Integrable (fun y => exp (-s*y)) μ ∧
