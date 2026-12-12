@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **30** | 30 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 255 [modules](lean/README.md) · 2031 [declarations](lean/proofs.json) |
+| **31** | 31 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 264 [modules](lean/README.md) · 2067 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -42,6 +42,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Gafni–Lavi–Tennenholtz, Conjecture 6.1](results/weighted-voting-splits/) | Every simultaneous split preserves at least half the aggregate Shapley–Shubik power of the splitting voters. The factor is sharp. | [✅](lean/PivotUniform.lean) | [Proof](results/weighted-voting-splits/PROOF.md) |
 | [Aguech et al., Remark 2 on step-reinforced walks](results/reinforced-walk/) | At $\alpha=1$ and every exponent $a<1$ sufficiently close to $1$, a suitable symmetric innovation law of finite positive variance gives a standard normal limit. | [✅](lean/ElephantFinal.lean) | [Proof](results/reinforced-walk/PROOF.md) |
 | [Kroer–Peters on merging segments of a public good](results/splc-layers/) | Even the unique optimal payments for the segments can give a core allocation that no personalized prices on the original goods support. | [✅](lean/SplcLayers.lean) | [Proof](results/splc-layers/PROOF.md) |
+| [Chu–Vasseur, Problem 7 on Schreier counts](results/schreier-shifts/) | For every positive rational parameter, either count determines the other by a finite sum of fixed shifts. The unshifted display as printed is impossible. | [✅](lean/SchreierAnswer.lean) | [Proof](results/schreier-shifts/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
