@@ -28,13 +28,15 @@ Searches through 12 December 2026 UTC covered article versions, citation indexes
 
 [Med.dichotomy](../../lean/MedGreatest.lean) gives a single greatest set for both definitions and proves the disjunction for any three even points, allowing repeated or collinear points. [MedSource](../../lean/MedSource.lean) uses the real convex hull and the integer lattice. [MedArea](../../lean/MedArea.lean), [MedRay](../../lean/MedRay.lean) and [MedRigidity](../../lean/MedRigidity.lean) contain the geometric argument. [MedFinite](../../lean/MedFinite.lean) proves containment for the finite definition.
 
+[MedExtra](../../lean/MedExtra.lean) formalizes both qualifications. `four_generator_example` proves that adding a fourth protected point can leave the triangular hull unchanged yet make both bounds strict. `four_generator_greatest` identifies the same greatest set for both definitions. `unrestricted_lattice` shows that dropping both restrictions allows the entire lattice.
+
 With the [pinned Lean 4.35.0 environment](../../lean/README.md), run
 
 ```sh
-(cd lean && lake env python3 -B check.py MedGreatest)
+(cd lean && lake env python3 -B check.py MedExtra)
 python3 -B results/planar-mediated-sets/verify.py
 ```
 
-The Lean check rebuilds and kernel-replays eight modules. Audited declarations use at most propositional extensionality, classical choice and quotient soundness. The Python check starts with all lattice points of the triangle and repeatedly deletes unsupported nonvertices until the set stabilizes. It checks all 2,148 noncollinear triples of the even grid $\{0,2,4,6,8\}^2$ and the extra-generator example. The proof is independent of this computation. The illustrative examples and observations about alternative definitions are outside the formal claim.
+The Lean check rebuilds and kernel-replays nine modules. Audited declarations use at most propositional extensionality, classical choice and quotient soundness. The Python check starts with all lattice points of the triangle and repeatedly deletes unsupported nonvertices until the set stabilizes. It checks all 2,148 noncollinear triples of the even grid $\{0,2,4,6,8\}^2$ and the extra-generator example. The proof is independent of this computation.
 
 AI systems developed and formalized this proof and checked it against the source.

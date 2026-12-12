@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **58** | 54 ✅ · 0 🟢 · 4 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 596 [modules](lean/README.md) · 3570 [declarations](lean/proofs.json) |
+| **58** | 54 ✅ · 0 🟢 · 4 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 597 [modules](lean/README.md) · 3593 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
