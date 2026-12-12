@@ -164,5 +164,6 @@
   "SliceAffine": ["TernarySlice.Vertices", "TernarySlice.Vertices.combine", "TernarySlice.vertices_far"],
   "SliceGeometry": ["TernarySlice.u_neg", "TernarySlice.w_neg", "TernarySlice.variance", "TernarySlice.sq_bound", "TernarySlice.u_mult", "TernarySlice.u_one", "TernarySlice.u_two", "TernarySlice.small_u", "TernarySlice.large_u"],
   "SliceLarge": ["TernarySlice.E_above", "TernarySlice.large_F", "TernarySlice.large_S", "TernarySlice.large_vertices"],
-  "TernaryFourier": ["Ternary.fourier_lower_bound"]
+  "TernaryFourier": ["Ternary.fourier_lower_bound"],
+  "GroupCaps": ["GroupCaps.Equilibrium.weakCore", "GroupCaps.EveryMarket.everyCore", "GroupCaps.Domain.axis_bound", "GroupCaps.BoxTest.everyMarket", "GroupCaps.set_geometry", "GroupCaps.axisCap", "GroupCaps.le_axisCap_iff", "GroupCaps.formula", "GroupCaps.split_failure", "GroupCaps.separate", "GroupCaps.obstruction", "GroupCaps.singleton_failure", "GroupCaps.core_iff", "GroupCaps.market_iff", "GroupCaps.group_caps"]
 }
