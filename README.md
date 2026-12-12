@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **53** | 51 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 515 [modules](lean/README.md) · 3290 [declarations](lean/proofs.json) |
+| **54** | 52 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 542 [modules](lean/README.md) · 3360 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -67,6 +67,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Leonardos, Koki and Melolidakis’s question on mixtures and residual life](results/dgmrl-mixtures/) | Every mixture of a finite family is DGMRL exactly when every mixture of each pair is. In the two-uniform example the lower weight must lie in $[0,7/13]\cup\{1\}$. | [✅](lean/MixtureWeights.lean) | [Proof](results/dgmrl-mixtures/PROOF.md) |
 | [The Kroer–Peters question on computing Lindahl equilibria for separable piecewise-linear utilities](results/splc-computation/) | The allocation and price problem is PPAD-complete for every fixed positive rational additive error. Reporting only funding levels to within $0.01$ is PPAD-hard. | [🟡](lean/SplcCopies.lean) | [Proof](results/splc-computation/PROOF.md) |
 | [Tie breaking in the reactive clustering rules of Micha, Panda and Varsamis (§3)](results/dynamic-fair-clustering/) | For each fixed $k\ge5$, adaptive insertions defeat every tie policy for LSC and the two GCCC rules under two specified triggers. | [🟡](lean/ClusterPlay.lean) | [Proof](results/dynamic-fair-clustering/PROOF.md) |
+| [The exponential remainder in Filmus, Oren and Soundararajan’s Conjecture 5.3 (November 2016)](results/median-voter/) | False for the lower median of normalized uniform draws. Every interior quota interval contains a fixed quota where the error fails to be $o(n^{-2})$ along even sizes. | [✅](lean/FosMedian.lean) | [Proof](results/median-voter/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
