@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **37** | 37 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 303 [modules](lean/README.md) · 2260 [declarations](lean/proofs.json) |
+| **38** | 38 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 311 [modules](lean/README.md) · 2288 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -49,6 +49,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Cyrusian, Domat, Ren and Ward, Conjecture 5](results/recurring-infinity-gaps/) | For a compound sequence, the gaps between successive maximum multiplicities that occur at infinitely many elements are exactly $1,\ldots,b_1$. | [✅](lean/NormAnswer.lean) | [Proof](results/recurring-infinity-gaps/PROOF.md) |
 | [Krotov, Problem 2 on affine factorizations](results/affine-lines/) | Yes in $\mathbb Q^3$. For infinite affine spaces over a field with more than two elements, existence is equivalent to dimension at least three. Finite existence remains separate. | [✅](lean/AffineClassification.lean) | [Proof](results/affine-lines/PROOF.md) |
 | [Kroer–Peters, nonlinear preferences under funding caps](results/capped-ces/) | One convex minimization gives a Lindahl equilibrium for mixed CES preferences, including linear, Cobb–Douglas and fixed-proportions participants in the same market. | [✅](lean/CappedCES.lean) | [Proof](results/capped-ces/PROOF.md) |
+| [Cyrusian, Domat, Ren and Ward, Conjecture 1](results/last-support-gap/) | No. A gap of three between consecutive support sizes occurs for the last time at $2541$, where the support sizes are $1,5,8$ and the largest gap is four. | [✅](lean/LastAnswer.lean) | [Proof](results/last-support-gap/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
