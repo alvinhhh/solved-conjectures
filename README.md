@@ -22,6 +22,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Britten–Kinyon–Kunen–Phillips, Problem 7.3](results/middle-automorphisms/) | A loop of order 256 fails the antiautomorphic inverse property even though every middle inner mapping in every loop isotope is an automorphism. | [✅](lean/Universal.lean) | [Proof](results/middle-automorphisms/PROOF.md) |
 | [Cazenave on Laplacian energy, N2b](results/laplacian-energy/) | A connected graph on 40 vertices has energy at most 64, below the proposed lower bound of 66. | [✅](lean/EnergyAnswer.lean) | [Proof](results/laplacian-energy/PROOF.md) |
 | [Rupnik Poklukar on maximizing tree diameters](results/inverse-diameters/) | For exact maximum degree $\Delta\ge4$, at most nine final scores determine all maximizing diameters, including ties. | [✅](lean/InverseSelection.lean) | [Proof](results/inverse-diameters/PROOF.md) |
+| [Brower et al. on the frequency of tasty and bland gluings](results/gluing-frequencies/) | The limiting proportions for ordered presentations follow from the maximum gaps, blandness and extreme generators of the two factors. | [✅](lean/GlueGeneral.lean) | [Proof](results/gluing-frequencies/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
