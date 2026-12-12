@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **57** | 54 ✅ · 0 🟢 · 3 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 594 [modules](lean/README.md) · 3539 [declarations](lean/proofs.json) |
+| **58** | 54 ✅ · 0 🟢 · 4 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 596 [modules](lean/README.md) · 3570 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -71,6 +71,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Conjecture 1.5 of Gomez et al. on optimal means after a permutation of geometric weights](results/dyadic-prefix/) | Every optimal set begins with $1,\ldots,n-3$ for $n\ge k+1$, one step earlier than conjectured. | [✅](lean/DyadicAnswer.lean) | [Proof](results/dyadic-prefix/PROOF.md) |
 | [Wang and Cheng’s conjecture on the likelihood ratio of exponential maxima (2)](results/parallel-rates/) | False even when all rates increase by one. This works in every dimension $n\ge9\,586\,982$. | [✅](lean/RateAnswer.lean) | [Proof](results/parallel-rates/PROOF.md) |
 | [Micha, Panda and Varsamis on fully dynamic clustering at the exact quota (§7)](results/exact-dynamic-clustering/) | For a fixed feasible set with attained enclosing minima, 15 exchanges per insertion or deletion suffice for factor 190 at the current quota $\lceil n/k\rceil$. | [🟡](lean/CommitteeSwitch.lean) | [Proof](results/exact-dynamic-clustering/PROOF.md) |
+| [The one-exchange question of Micha, Panda and Varsamis (§7)](results/one-exchange/) | One exchange suffices for constant-factor fairness under insertions. With one exchange per atomic replacement, the worst-case factor is unbounded. | [🟡](lean/InsertionBound.lean) | [Proof](results/one-exchange/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
