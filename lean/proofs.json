@@ -583,5 +583,12 @@
   "DyadicAnswer": ["DyadicMeans.total_mass", "DyadicMeans.permutation_prefix", "DyadicMeans.distortion", "DyadicMeans.initial_means"],
   "DyadicCompact": ["DyadicMeans.Box", "DyadicMeans.clipped", "DyadicMeans.small", "DyadicMeans.total", "DyadicMeans.small_sums", "DyadicMeans.compact_min"],
   "DyadicExistence": ["DyadicMeans.best_exists"],
-  "DyadicSorted": ["DyadicMeans.distinct", "DyadicMeans.sorted_exists"]
+  "DyadicSorted": ["DyadicMeans.distinct", "DyadicMeans.sorted_exists"],
+  "RateIndependence": ["ParallelRates.maximumCDF", "ParallelRates.maximum_cdf"],
+  "RateProduct": ["ParallelRates.productCDF", "ParallelRates.product_probability", "ParallelRates.product_cdf"],
+  "RateDerivative": ["ParallelRates.block", "ParallelRates.rate", "ParallelRates.ratePrime", "ParallelRates.score", "ParallelRates.block_pos", "ParallelRates.rate_pos", "ParallelRates.block_deriv", "ParallelRates.rate_deriv", "ParallelRates.density_pos", "ParallelRates.density_deriv"],
+  "RateBalance": ["ParallelRates.exp_nat_two", "ParallelRates.balance"],
+  "RateVector": ["ParallelRates.Basic", "ParallelRates.LLarger", "ParallelRates.rates", "ParallelRates.rates_pos", "ParallelRates.rates_sorted", "ParallelRates.common_basic", "ParallelRates.common_shift"],
+  "RateScore": ["ParallelRates.score_lt", "ParallelRates.densityRatio", "ParallelRates.ratio_deriv_neg", "ParallelRates.ratio_fails"],
+  "RateAnswer": ["ParallelRates.density", "ParallelRates.LR", "ParallelRates.rates_cdf", "ParallelRates.rates_density", "ParallelRates.counterexamples"]
 }
