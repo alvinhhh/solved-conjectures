@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **64** | 59 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 725 [modules](lean/README.md) · 4069 [declarations](lean/proofs.json) |
+| **64** | 59 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 729 [modules](lean/README.md) · 4124 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -66,7 +66,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Krotov’s rank question for explicit tilings and switching constructions](results/perfect-code-rank/) | Full rank survives both tilings. Equivalence cannot lower rank for the Schönheim recursion from linear seeds or the 2002 Phelps–Villanueva family. | [✅](lean/SchonRank.lean) | [Proof](results/perfect-code-rank/PROOF.md) |
 | [Leonardos, Koki and Melolidakis’s question on mixtures and residual life](results/dgmrl-mixtures/) | Every mixture of a finite family is DGMRL exactly when every mixture of each pair is. In the two-uniform example the lower weight must lie in $[0,7/13]\cup\{1\}$. | [✅](lean/MixtureWeights.lean) | [Proof](results/dgmrl-mixtures/PROOF.md) |
 | [The Kroer–Peters question on computing Lindahl equilibria for separable piecewise-linear utilities](results/splc-computation/) | The allocation and price problem is PPAD-complete for every fixed positive rational additive error. Reporting only funding levels to within $0.01$ is PPAD-hard. | [🟡](lean/SplcCopies.lean) | [Proof](results/splc-computation/PROOF.md) |
-| [Tie breaking in the reactive clustering rules of Micha, Panda and Varsamis (§3)](results/dynamic-fair-clustering/) | For each fixed $k\ge5$, adaptive insertions defeat every tie policy for LSC and the two GCCC rules under two specified triggers. | [🟡](lean/ClusterPlay.lean) | [Proof](results/dynamic-fair-clustering/PROOF.md) |
+| [Tie breaking in the reactive clustering rules of Micha, Panda and Varsamis (§3)](results/dynamic-fair-clustering/) | Adaptive insertions defeat all tie choices and even switching between the three deletion rules. Three centers suffice under the fresh exact trigger and five under the target trigger. | [🟡](lean/PaddedDefeat.lean) | [Proof](results/dynamic-fair-clustering/PROOF.md) |
 | [The exponential remainder in Filmus, Oren and Soundararajan’s Conjecture 5.3 (November 2016)](results/median-voter/) | False for the lower median of normalized uniform draws. Every interior quota interval contains a fixed quota where the error fails to be $o(n^{-2})$ along even sizes. | [✅](lean/FosMedian.lean) | [Proof](results/median-voter/PROOF.md) |
 | [Wang and Cheng’s conjecture on the likelihood ratio of exponential maxima (2)](results/parallel-rates/) | False even when all rates increase by one. Counterexamples exist in every dimension $n\ge1\,166\,905$. | [✅](lean/UniformAnswer.lean) | [Proof](results/parallel-rates/PROOF.md) |
 | [Micha, Panda and Varsamis on fully dynamic clustering at the exact quota (§7)](results/exact-dynamic-clustering/) | At quota $\lceil n/k\rceil$, factor 190 with 15 exchanges per update is possible exactly when at least $k$ sites are feasible and every zero distance to the feasible set is attained. | [✅](lean/OnlineFairness.lean) | [Proof](results/exact-dynamic-clustering/PROOF.md) |

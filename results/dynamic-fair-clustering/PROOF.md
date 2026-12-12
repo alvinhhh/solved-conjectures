@@ -1,4 +1,4 @@
-# Five centers suffice for unbounded loss
+# Unbounded loss with three or five centers
 
 [Question, sources and verification](README.md) · [Finite tests](verify.py)
 
@@ -21,9 +21,11 @@ The paper specifies the removal rules more precisely than the trigger. Here are 
 
 **Theorem 1 (target trigger).** Fix any $k\ge5$ and any finite $A\ge1$. Suppose a policy leaves the centers unchanged whenever they still satisfy $A$-PF. When they fail, allow **any** proposed site and any of the three rules, even switching between them. An adaptive insertion sequence in a fixed finite metric defeats the guarantee of $A$-PF at all times.
 
-**Theorem 2 (fresh exact trigger).** Suppose an arrival triggers a change precisely when it belongs to a blocking coalition at factor one. Add a site witnessing such a coalition and apply the specified rule. Old blocks caused by a previous removal need not trigger changes on unrelated arrivals. For each of LSC, growing GCCC and truncated GCCC separately, and every fixed $k\ge5$, the worst-case approximation factor is unbounded. At each triggered step the newly supported site is unique and its number of strict supporters rises from $h-1$ to $h$.
+**Theorem 2 (fresh exact trigger).** Fix any $k\ge3$ and finite $A\ge1$. Change the centers precisely when an arrival belongs to a blocking coalition at factor one. Add any site witnessing such a coalition and apply any of the three rules. The rule may change at every swap. Old blocks created by an earlier removal need no response on unrelated arrivals. An adaptive insertion sequence in a fixed finite metric forces a violation of $A$-PF. At each triggered step there is just one witness whose strict supporters include the arriving voter. Its support rises from $h-1$ to $h$ at unchanged quota.
 
-The two constructions allow distinct voter locations and force the initial set even under the claimed approximate guarantee. They address reactive updates. Neither proof imposes a restriction on other algorithms, such as those making proactive swaps. Intermediate triggers or a policy that reopens old exact blocks can require different arguments. The adversary observes center sets. Against any particular deterministic policy its choices give a fixed sequence. Against randomized choices it works path by path with feedback.
+Section 3 proves Theorem 1 using the five-center framework of Section 2. Sections 4–5 give alternative five-center constructions for the fresh exact trigger when the rule is fixed. Section 6 extends these examples to distinct locations and larger budgets. [Section 7](#7-three-centers-under-the-fresh-exact-trigger) proves Theorem 2 in full with a common construction for all three rules.
+
+Both theorems allow distinct voter locations and force the initial set even under the claimed approximate guarantee. They address reactive updates. Neither proof imposes a restriction on other algorithms, such as those making proactive swaps. Intermediate triggers or a policy that reopens old exact blocks can require different arguments. The adversary observes center sets. Against any particular deterministic policy its choices give a fixed sequence. Against randomized choices it works path by path with feedback.
 
 ## 2. The two copies
 
@@ -83,7 +85,7 @@ At termination the ready copy has only $z_m,z_{m+1}$ locally. Its whole core, a 
 
 An arrival can strictly prefer a site even when the improvement falls far short of the target. For this reason the fresh exact rule needs a different construction. We put the entire core in place **before** any swap. The later arrivals never want the origin, even if old voters do.
 
-In both remaining constructions fix any integer $m\ge1$, let $R=20(m+2)$ and $e=1/(8(m+2))$. Cross distances are $100R$. Preparation ends at $5H$ voters. Each stage $t=1,2,\ldots$ adds five voters, so its quota is $h=H+t$ throughout. The last addition triggers the swap.
+In Sections 4–5 fix any integer $m\ge1$, let $R=20(m+2)$ and $e=1/(8(m+2))$. Cross distances are $100R$. Preparation ends at $5H$ voters. Each stage $t=1,2,\ldots$ adds five voters, so its quota is $h=H+t$ throughout. The last addition triggers the swap.
 
 For LSC take $H=4m+6$, $c=H/2-1$ and $r_i=3/4+i/8$. Use a shortest-path metric with the following local edges. The remainder modulo three is taken in $\{0,1,2\}$.
 
@@ -162,6 +164,126 @@ In Sections 4–5 choose $m$ large enough for the required ratio, then take $\et
 
 For $k>5$ add $k-5$ mutually distant isolated feasible sites, each with one initial seed. Immediately after **every** base arrival increasing the five-site quota, starting with the sixth base voter, add one voter at each extra site. If the base population is $5q+j$, $1\le j\le5$, then immediately after the first arrival of that block the padded population is $kq+1$. After padding it is $kq+(k-5)+j$. The quota throughout is $q+1$. All padding arrivals have selected favorites, and no cross-component improvement arises. During a swap the base size is a multiple of five, and each extra site has a quota of its own voters, uniquely assigned and protected by radius $\eta$. Thus all extra sites survive. The five-center arguments apply unchanged.
 
-## 7. What the finite tests check
+### A second proof for the target trigger
 
-[The checker](verify.py) uses integer shortest paths and exact fractions. For the target trigger it tests both orders of paired arrivals and branches over every choice of ready copy and surviving extra. Within repeated batches the quantity $5s-n$ for a fixed site's strict support $s$ is affine in the repetition count, so checking the endpoints of each phase suffices. For fresh exact triggers it checks every arriving voter's improving alternatives, counts unique assignments or follows the capture radii, and explores both possible extras after the four necessary survivors are certified. This can explore responses broader than a specific implementation allows. The general results follow from the arguments above.
+The [formal proof](../../lean/PaddedDefeat.lean) uses a different way to separate voters and schedule extra arrivals. It is useful because a response in the larger instance can be compared with the five-center game after **every** base insertion.
+
+In the integer metric of [ClusterGame.lean](../../lean/ClusterGame.lean), distances are twice those of §3. Write $t=k-5$, $N=m+1>A$, and let $L$ be twice the cross distance in integer units. Every valid base distance is at most $L$. Add $t$ extra sites, setting every distance involving an extra site and a different point to $L+1$. Denote the resulting metric by $\delta$. Replace each location $p$ by copies $(p,i)$ for $0\le i\le H$, with distance
+$$
+ d'((p,i),(q,j))=\max\{N\delta(p,q),{\bf1}_{i\ne j}\}.
+$$
+This is a metric by the coordinatewise triangle inequalities. Only the tag-zero copies of feasible sites can be centers. Start all seeds at tag zero and give each later arrival a fresh positive tag.
+
+Suppose the committee consists of the five old centers and all extras. For a base voter, every positive distance to an old site is multiplied by $N$ and a zero distance becomes at most one. Thus strict comparisons at factor $A$ are preserved. In the zero cases use $1\le A<N$. Extra sites are farther than all old ones. An extra voter already has a nearest site selected and contributes to no block. A protected base group at integer radius $r$ stays protected at radius $\max\{1,N\min(r,L)\}$ because every rival old site was strictly farther and every extra site is at distance $N(L+1)$.
+
+At base population $n$ give every extra site $q=\lceil n/5\rceil$ voters. The new population $n+tq$ has quota $q$. Before a base insertion that raises the quota, first add one voter at each extra site. These steps leave all earlier support counts unchanged while increasing the population, so the target trigger forces the policy to keep its centers. At the next base response each extra site again has a full quota. Omitting it would leave all its voters paying at least $N$ instead of at most one. Hence a fair response contains every extra site. Removing them gives a fair five-center response satisfying the protected-site condition of §3. The proof only needs this condition and does not require reconstructing an assignment or capture trace in the smaller game. A proposal at an extra site already in the committee can only keep the old set. For any other proposal every protected base site survives by the radius argument.
+
+For completeness, one finite tag bound $H$ works for **all** responses. Call a base position sustainable if for arbitrarily large $H$ there is a representation with distinct voters, tags at most the represented population size and no finite adversarial defeat. A sustainable position is legal and fair. For any next base voter, request representations with $H\ge n+tq+t+1$. The old tags are at most $n+tq$, so this leaves room for all $t+1$ possible new tags. At each insertion a response avoiding finite defeat exists, since otherwise that insertion witnesses defeat. The projected replies range over a finite set of five-center committees. Some reply works for arbitrarily large $H$, so its successor is sustainable too. This would give a winning collection of base positions if the initial position were sustainable, contradicting §3. Thus for all sufficiently large $H$ the forced initial position admits a finite defeat. The adversary can use feedback, while the finite metric is fixed in advance.
+
+### From the deletion rules to the formal game
+
+The [padded game](../../lean/PaddedGame.lean) permits a superset of the stated responses. Every LSC deletion supplies a nearest assignment under which the dropped center has fewer than a quota of assignments. Every GCCC execution supplies a trace of removed voter groups with their capturing centers. Each such center is kept. Immediately before a capture at radius $r$, no omitted site has a quota among the remaining voters at a radius strictly smaller than $r$. Otherwise it would already have opened. This remains true as voters are removed during a tie. In the growing version record later captures by already open sites as additional steps. As distances are integers, one may use the greatest distance of a captured voter in each nonempty step. Any uncaptured residue has fewer than a quota of voters, including after $k$ openings since each opening captures at least one quota. The formal retention argument uses only these conditions, allowing ties and arbitrary completion.
+
+## 7. Three centers under the fresh exact trigger
+
+We prove Theorem 2 independently of Sections 2–6. Fix any finite $A\ge1$. Start with $k=3$. Two copies each need one center, leaving one spare. In each copy three of four groups favor the next site. The identities of those three groups rotate for LSC. For both versions of GCCC the same three groups supply the opening at every step. We prove both retention bounds at every swap, so the policy can switch rules after seeing the proposal.
+
+### The metric
+
+Set
+$$
+m=\lfloor101A\rfloor,\qquad c=10m+1,\qquad H=3c+1,\qquad
+r_i=60+i,\qquad R=100(m+2).
+$$
+Each copy has feasible sites $o,z_0,\ldots,z_m$. A third component consists of a single feasible site $b$. In a copy use indices $0\le i,d,w\le m$ and phases $p\in\{0,1,2,3\}$. Write
+$$
+L_p(i)=r_i+2((p-i)\bmod 4)
+$$
+with residues in $\{0,1,2,3\}$. From $i$ to $i+1$ the value falls by one in the three phases $p\not\equiv i\pmod4$. In the remaining phase it equals $r_i$ at $i$, strictly below its value at every later index.
+
+Use shortest paths in an undirected graph in each copy. Join $z_0$ to each $z_i$ for $i>0$ by an edge of length $r_i$. Join each of four core locations $x_p$ to $o$ by an edge of length 100. The table gives all remaining edges, one from each listed location to each $z_i$.
+
+| Location | Edge length to $z_i$ |
+| --- | --- |
+| Core $x_p$ | $L_p(i)+10\mathbf 1_{\{p=3\}}$ |
+| Helper $y_{p,d}$ | $L_p(\max\{i,d\})$ |
+| Special $f_w$ | $r_w+7$ if $i<w$, $r_w$ if $i=w$, $r_i+6$ if $i>w$ |
+| Remote $u$ | $R-i/(m+1)$ |
+
+Every edge entering $z_i$ costs at least $r_i$, which proves the $z_0$ links are shortest. A detour to $z_i$ from $x_p,y_{p,d},f_w,u$ costs at least $r_i$ plus $60,r_d,r_w,R-1$, respectively, by its last and first edges. These bounds exceed the corresponding direct lengths, which are at most $r_i+16,\max\{r_i,r_d\}+6,\max\{r_i,r_w\}+7,R$. Every path to $o$ from another vertex ends with an edge of length 100. Thus the core edges to $o$ are shortest, and distances to $o$ from $y_{p,d},f_w,u$ are at least $r_d+100,r_w+100,R+99$, respectively. Every vertex lies within $R$ of $z_0$ (use $x_0$ for $o$). Hence setting every distance between different components to $100R$ gives a metric.
+
+### Preparation and choice of copy
+
+Start with one seed at each $z_0$ and one at $b$. Quota one forces all three sites even for $A$-PF, since each seed can obtain cost zero. Bring $b$ to $c+1$ voters. Place $c$ voters at each $x_p$ in each copy, filling both phase-zero groups first. These first groups and the voters at $b$ have selected favorites. Insert the remaining core voters in $3c$ paired rounds, one per copy per round. Each core voter pays at most $76<100$ at $z_0$. During round $i$ at most $i$ voters per copy can support a missing local site, and the first arrival brings the population to $3c+2+2i>3i$. Thus no change occurs. The population is now $9c+3=3H$.
+
+In each copy maintain a progress index $a$, initially zero, with $z_a$ selected. The spare is $b$ or the immediate predecessor $z_{a-1}$ in one copy with $a>0$. Call a copy **ready** if it has no selected predecessor. At least one is ready. Stop as soon as a ready copy has progress $m$. Otherwise choose one ready copy to advance. In each copy let $j$ be its planned index, equal to $a+1$ in the advancing copy and $a$ in the waiting copy. We will force retention of both planned sites.
+
+### The unique fresh witness
+
+Stage $t\ge1$ starts at population $3(h-5)$ and ends at $3h$, where $h=H+5t$. After insertion $\ell$ of this stage the quota is $h-5+\lceil\ell/3\rceil$. In each copy let $d$ be the least selected index at the start, equal to $a$ if ready and $a-1$ otherwise. Call $d$ the anchor of this stage's helper batch. Insert one voter at a time in the following order.
+
+1. Add one voter at $b$.
+2. In four paired rounds add one voter per copy per round, visiting each $y_{p,d}$ once in that copy. Start each copy with $p\equiv a\pmod4$.
+3. Add one voter at $f_j$ in the waiting copy.
+4. In two paired rounds add one voter at $u$ per copy per round.
+5. Add one voter at $f_j$ in the advancing copy.
+
+Voters in a copy always have a closer local center than any outside site. If $b$ is missing, its residents tie at all outside sites and only they want $b$. Even after the first insertion their count $c+1+t$ falls short of $h-5$ by $2c+4t-5>0$.
+
+A new helper pays at most $r_d+6$ at the selected $z_d$. Every earlier index ties $z_d$ for this helper, and there is no index strictly between $d$ and $a$. The waiting special has its favorite selected. The remote arrivals pay at most $R$ and can improve only at indices above $a$. By the distance bounds none of these arrivals wants $o$. Older voters may already form exact blocks there. Only witnesses whose strict supporters include the arrival matter here.
+
+In each copy consider any index above $a$. At most $3c$ core voters and three helpers from each earlier batch support it. Indeed every old anchor is at most $a$ by monotonicity of progress, so phase $a\bmod 4$ in each batch cannot improve over $z_a$. Every earlier special has label $w\le a$ and pays at most $r_a$ if $w=a$ or $r_a+6$ if $w<a$. A later index costs more. The seed at $z_0$ cannot improve either. Counting all earlier remote voters gives the upper bound
+$$
+3c+3(t-1)+2(t-1)=h-6.
+$$
+During helper round $s$ at most $s-1$ new helpers per copy can join, since the first phase cannot improve at any later index. Thus the four successive upper bounds are $h-6,h-5,h-4,h-3$, strictly below the respective minimum quotas $h-4,h-3,h-3,h-2$. The waiting special at insertion 10 adds no later support. During the two remote rounds the bounds rise to $h-2$ and $h-1$ against quotas $h-1$ and $h$. No fresh block has occurred.
+
+The advancing copy still has only $z_{j-1}$. Its final arrival pays $r_j+7$ there. All earlier indices tie that cost, all indices above $j$ cost at least as much, and $o$ costs at least $r_j+100$. Only $z_j$ improves, at cost $r_j$. Just before this arrival exactly three phases in the core and in each of the $t$ helper batches prefer $z_j$, since all anchors are at most $j-1$. Together with the remote voters these give exactly
+$$
+3(c+t)+2t=h-1
+$$
+supporters. Insertion 15 raises this to $h$ at unchanged quota $h$. The unique fresh witness is therefore the proposed $z_j$ in the advancing copy.
+
+### Retention in both copies
+
+Fix either copy. The only possible local competitor of $z_j$ in the pool is its predecessor, which can occur only for $j>0$.
+
+**LSC.** Without a competitor all $1+4c+7t$ local voters are uniquely assigned to $z_j$, more than a quota. With a competitor, every helper batch has anchor at most $j-1$. For the advancing copy this follows from its starting progress. For the waiting copy, batches formed below progress $j$ satisfy the bound automatically. At progress $j$ an anchor of $j$ would mean the predecessor had already disappeared. It could never reenter while progress stayed at $j$, since each earlier proposal added only the next site in the copy then advancing. This proves the bound for old batches as well as the current one. Thus three phases of the core and of every batch strictly prefer $z_j$ to its predecessor. All $2t$ remote voters and at least the current special also strictly prefer $z_j$. These $3(c+t)+2t+1=h$ unique assignments force retention.
+
+**Growing and truncated GCCC.** Use radius $\rho_j=r_j+6$. At $z_j$ this ball contains the seed, the $3c$ core voters of phases $0,1,2$, all $4t$ helpers and all $t$ specials. Indeed every anchor and every special label is at most $j$, and older specials with smaller labels lie exactly on the boundary. The seed is at distance zero for $j=0$ and $r_j$ otherwise. Phase 3 and the remote voters lie outside. The count is exactly
+$$
+1+3c+4t+t=h.
+$$
+A predecessor misses phase 3 even at this radius, since $r_{j-1}+10=r_j+9$. It also misses the remote voters and at least this stage's special, at distance $r_j+7$. Thus its ball has at most $h-1$ voters even before any removals.
+
+Consequently in any capture trace the predecessor cannot open through radius $\rho_j$, and no outside site can reach a local voter through that radius. Until $z_j$ opens, its entire quota remains available up to and including $\rho_j$, even during ties or further captures by already open sites. A first capture at a strictly larger radius with $z_j$ still unopened would therefore pass over a full quota at a smaller radius. The process cannot stop earlier with fewer than a quota left. Nor can it exhaust the budget while these voters remain, since each opening removes at least $h$ distinct remaining voters and the population is $kh$. Hence $z_j$ opens by $\rho_j$ and survives every completion.
+
+### Termination, larger budgets and distinct voters
+
+Both planned sites survive. The remaining place goes to the previous spare or to the old site of the advancing copy, preserving the invariant. Each stage increases the sum of the progress indices by one. By stage $2m$ both would have reached $m$ and at least one would be ready, so termination occurs by then. In the terminal ready copy the only local center is $z_m$. There are
+$$
+4c=H+10m\ge h
+$$
+core voters in this copy, each paying at least $60+m$ with the option of paying 100 at $o$.
+
+For $k>3$ add $k-3$ singleton components like $b$, each with one feasible site and one seed. Start with all $k$ seeds, again forcing the initial set. Group the subsequent base arrivals in triples. Starting from base size $3q$ and total size $kq$, the first base arrival gives total size $kq+1$. Immediately insert one voter at each extra site. After padding and at each position $s=1,2,3$ of this triple the total is $kq+(k-3)+s$. Throughout the triple, including the padding, the quota is $q+1$. Each padding voter has a selected favorite. Every swap occurs at the end of a triple, with exactly $h$ voters at each extra site. They uniquely select that site under LSC and force it to open at radius zero under either capture rule. Thus all extra sites stay selected, and the two-copy argument applies at every stage.
+
+Finally take $\eta=1/2$ for distinct voter locations, or $\eta=0$ to leave the construction unchanged. In the distinct version keep all seeds fixed and attach a private leaf of length $\eta$ for each possible postseed arrival time and listed location through population $k(H+10m)$. Leave the feasible set unchanged. This fixes a finite metric before any response. Each nonseed voter gains $\eta$ in distance to every candidate, preserving all exact comparisons. Extra sites open by radius $\eta$. In each copy use radius $\rho_j+\eta$ for capture. Both local candidates, when present, already counted the only local seed at $\rho_j$, and no outside seed enters. All nonseed memberships at the shifted radius are unchanged, so the same capture argument holds. The terminal core voters obtain a ratio of at least
+$$
+\frac{60+m+\eta}{100+\eta}>A,
+$$
+since $m=\lfloor101A\rfloor>101A-1$ and $100+\eta\le101$. Thus $o$ blocks at factor $A$ after the update even with distinct voters and arbitrary switching.
+
+### Formal scope of the three-center proof
+
+[ThreeCenters.lean](../../lean/ThreeCenters.lean) establishes the phase inequalities, the support and opening counts, and the quota margins. The two local retention tests require a quota of unique nearest assignments, and a ball reaching quota such that each rival ball at the same radius either falls short or is disjoint. The capture proof permits later sweeps by an opened center. All distances used at a swap are rational and can be multiplied by $2(m+1)$ to use integer radii for $\eta=0$ or $1/2$. In particular every capture can be recorded at the largest distance it takes, as in Section 6.
+
+The theorem `ThreeCenters.reduced_loss` gives a finite adaptive strategy against every response satisfying these tests on the three-center state space. It chooses $m$ before any response and includes the terminal quota and strict loss. Theorem `Position.certified_reply` projects a retained triple to a legal step. The two possible spare choices are both defined by `Position.replies`. Neither needs to be attainable for a particular tie policy.
+
+The construction of the graph and arrival sequence, the proof that their actual populations realize the counts and tests, the translation of the paper's algorithms into response traces and the extension to distinct voters and extra sites in this section are written arguments. They are needed for the full statement of Theorem 2.
+
+## 8. What the finite tests check
+
+[The checker](verify.py) uses integer shortest paths and exact fractions. For the target trigger it tests both orders of paired arrivals and branches over every choice of ready copy and surviving extra. Within repeated batches the quantity $5s-n$ for a fixed site's strict support $s$ is affine in the repetition count, so checking the endpoints of each phase suffices. For the five-center fresh exact examples it checks every arriving voter's improving alternatives, counts unique assignments or follows the capture radii, and explores both possible extras after the four necessary survivors are certified. This can explore responses broader than a specific implementation allows. The general results follow from the arguments above.
+
+For Section 7 the checker computes shortest paths and tests the strict support of every improving alternative for the arriving voter. It tests the two retention bounds and branches over each ready copy and both spare choices. The default covers $m=1,2,3,4$ for three centers with and without distinct leaves and for five centers with leaves. In each layout this visits 9, 65, 361 and 1,793 history nodes respectively, counting initial and terminal nodes. A separate $m=42$ check follows just one path through the enlarged set of replies and verifies the terminal lower bound $205/201$. Three negative controls change an edge, an arrival and a capture radius. These are finite tests of the construction. No conclusion about unbounded loss depends on extrapolating them.

@@ -1,8 +1,9 @@
-"""Finite tests of two update conventions on five-center instances.
+"""Finite tests of two update conventions on three- and five-center instances.
 
 Run python3 verify.py. With no arguments this checks m = 1 through 4, both
 with repeated locations and with separate leaves for the nonseed arrivals.
-Supply positive integer sizes to change the range. The number of histories
+A single larger path at size 42 is always checked for the three-center construction.
+Supply positive integer sizes to change the exhaustive range. The number of histories
 can grow exponentially. All comparisons use integers or exact fractions.
 """
 import argparse
@@ -619,7 +620,235 @@ def check_fresh(sizes):
                 stats = check(m, rule, leaves)
                 print(f"fresh m={m} {rule} {layout} " +
                       " ".join(f"{key}={stats[key]}" for key in sorted(stats)), flush=True)
-    print("All checks and negative controls passed.")
+    print("Five-center checks and negative controls passed.")
+
+
+def check_three(sizes=(1, 2, 3, 4)):
+    from collections import Counter
+    from fractions import Fraction
+    from functools import cache
+
+    def require(ok, reason):
+        if not ok:
+            raise ValueError(reason)
+
+    def run(m, k, leaves, single=False, fault=None):
+        unit = 2 * (m + 1)
+        eta = unit // 2 if leaves else 0
+        c = 10 * m + 1
+        H, R = 3 * c + 1, 100 * (m + 2)
+        copies, phases = range(2), range(4)
+        indices = range(m + 1)
+        roots = (["o"] + [f"z{i}" for i in indices] + [f"x{p}" for p in phases]
+                 + [f"y{p},{a}" for p in phases for a in indices]
+                 + [f"f{j}" for j in indices] + ["u"])
+        ids = {v: i for i, v in enumerate(roots)}
+        cross = 100 * R * unit
+        D = [[cross] * len(roots) for _ in roots]
+        for i, row in enumerate(D):
+            row[i] = 0
+
+        def edge(v, w, length):
+            i, j = ids[v], ids[w]
+            require(int(length * unit) == length * unit, "scale")
+            D[i][j] = D[j][i] = int(length * unit)
+
+        def phase(p, i):
+            return 60 + i + 2 * ((p - i) % 4)
+
+        for p in phases:
+            edge(f"x{p}", "o", 100)
+        for i in indices:
+            site = f"z{i}"
+            if i:
+                edge("z0", site, 60 + i)
+            for p in phases:
+                edge(f"x{p}", site, phase(p, i) + 10 * (p == 3))
+                for a in indices:
+                    edge(f"y{p},{a}", site, phase(p, max(i, a)))
+            for j in indices:
+                edge(f"f{j}", site, 60 + max(i, j) + (7 if i < j else 6 if i > j else 0))
+            edge("u", site, R - Fraction(i, m + 1))
+        if fault == "edge":
+            edge("x0", "z0", 500)
+
+        # Floyd-Warshall on one copy. A constant cross distance larger
+        # than the diameter extends this metric to both copies and isolates.
+        direct = [row[:] for row in D]
+        for j, via in enumerate(D):
+            for row in D:
+                start = row[j]
+                for i, tail in enumerate(via):
+                    if start + tail < row[i]:
+                        row[i] = start + tail
+        for i, row in enumerate(D):
+            require(max(row) + 2 * eta < cross, "diameter")
+            for j, d in enumerate(row):
+                require((d == 0) == (i == j) and d >= 0 and d == D[j][i], "metric")
+                require(direct[i][j] == cross or direct[i][j] == d, "shortened edge")
+                require(all(x <= d + y for x, y in zip(row, D[j])), "triangle")
+
+        # Site order in a copy is o,z0,...,zm. A private leaf attaches
+        # to its own root by one edge, so every site distance gains eta.
+        # Group equal distance rows by multiplicity, including distinct leaves.
+        def origin(s):
+            return s * (m + 2)
+
+        def z(s, i):
+            return origin(s) + i + 1
+
+        b = origin(2)
+        pads = tuple(range(b + 1, b + k - 2))
+        sites = range(b + k - 2)
+
+        @cache
+        def voter(s, name=None, seed=False):
+            row = [cross] * len(sites)
+            if name is None:
+                row[s] = 0
+            else:
+                row[origin(s):origin(s + 1)] = D[ids[name]][:m + 2]
+            return tuple(d + (0 if seed else eta) for d in row)
+
+        def quota(n):
+            return (n + k - 1) // k
+
+        @cache
+        def wants(row, chosen):
+            cost = min(row[a] for a in chosen)
+            return tuple(i for i, d in enumerate(row) if d < cost)
+
+        def insert(pop, chosen, new, target=None):
+            n = pop.total()
+            q = quota(n + 1)
+            better = wants(new, chosen)
+            before = {i: sum(count for row, count in pop.items() if i in wants(row, chosen))
+                      for i in better}
+            fresh = [i for i in better if before[i] + 1 >= q]
+            require(fresh == ([] if target is None else [target]), "fresh witness")
+            if target is not None:
+                require(better == (target,) and before[target] == q - 1, "one below quota")
+            pop[new] += 1
+            if q > quota(n):
+                for pad in pads:
+                    extra = voter(pad)
+                    require(quota(pop.total() + 1) == q and not wants(extra, chosen), "padding")
+                    pop[extra] += 1
+            require(q == (pop.total() - len(pads) * q + 2) // 3, "base quota")
+
+        initial = (z(0, 0), z(1, 0), b, *pads)
+        start = Counter([voter(s, "z0", True) for s in copies]
+                        + [voter(i, seed=True) for i in (b, *pads)])
+        require(start.total() == k and all(sum(row[i] == 0 for row in start) == 1
+                                          for i in initial), "forced seeds")
+        for _ in range(c):
+            insert(start, initial, voter(b))
+        for s in copies:
+            for _ in range(c):
+                insert(start, initial, voter(s, "x0"))
+        for p in (1, 2, 3):
+            for _ in range(c):
+                for s in copies:
+                    insert(start, initial, voter(s, f"x{p}"))
+        require(start.total() == k * H, "preparation")
+
+        def survival(pop, pool, current, h):
+            # Unique nearest assignments and disjoint capture balls.
+            for site in current + pads:
+                assigned = sum(n for row, n in pop.items()
+                               if all(row[site] < row[i] for i in pool if i != site))
+                require(assigned >= h, "unique assignments")
+                radius = eta if site in pads else (65 + site % (m + 2)) * unit + eta
+                if fault == "radius":
+                    radius -= unit
+                inside = sum(n for row, n in pop.items() if row[site] <= radius)
+                require(inside == h, "capture count")
+                for other in pool:
+                    if other == site:
+                        continue
+                    if site not in pads and other == site - 1:
+                        count = sum(n for row, n in pop.items() if row[other] <= radius)
+                        require(count < h, "predecessor opened")
+                    else:
+                        require(all(max(row[site], row[other]) > radius for row in pop),
+                                "overlapping capture")
+
+        nodes = terminals = 0
+        floor = Fraction((60 + m) * unit + eta, 100 * unit + eta)
+
+        def visit(pop, progress, spare):
+            nonlocal nodes, terminals
+            nodes += 1
+            t = sum(progress)
+            h = H + 5 * t
+            current = tuple(z(s, progress[s]) for s in copies)
+            chosen = (*current, spare, *pads)
+            ready = [s for s in copies if current[s] - 1 != spare]
+            require(ready and len(set(chosen)) == k and pop.total() == k * h, "state")
+            for s in ready:
+                if progress[s] == m:
+                    terminals += 1
+                    core = [voter(s, f"x{p}") for p in phases]
+                    ratios = [Fraction(min(row[i] for i in chosen), row[origin(s)])
+                              for row in core]
+                    require(sum(pop[row] for row in core) == 4 * c >= h and
+                            min(ratios) >= floor and t <= 2 * m, "terminal loss")
+                    return
+            for advance in ready[:1] if single else ready:
+                waiting = 1 - advance
+                planned = tuple(progress[s] + (s == advance) for s in copies)
+                next_sites = tuple(z(s, planned[s]) for s in copies)
+                updated = pop.copy()
+
+                def add(s, label=None, target=None):
+                    insert(updated, chosen, voter(s, label), target)
+
+                add(b)
+                for shift in phases:
+                    for s, a in enumerate(progress):
+                        d = a - (s not in ready)
+                        add(s, f"y{(a + shift) % 4},{d}")
+                add(waiting, f"f{planned[waiting]}")
+                for _ in range(2):
+                    for s in copies:
+                        add(s, "u")
+                target = next_sites[advance]
+                add(advance, "x0" if fault == "arrival" else f"f{planned[advance]}", target)
+                require(updated.total() == k * (h + 5), "stage size")
+                survival(updated, chosen + (target,), next_sites, h + 5)
+                for leftover in (spare,) if single else (spare, current[advance]):
+                    visit(updated, planned, leftover)
+
+        visit(start, (0, 0), b)
+        require(terminals > 0, "no terminal history")
+        return nodes, terminals, floor
+
+    sizes = sorted(set(sizes))
+    require(sizes and all(isinstance(m, int) and m > 0 for m in sizes), "positive sizes")
+    for fault, diagnostic in (("edge", "shortened edge"), ("arrival", "fresh witness"),
+                              ("radius", "capture count")):
+        try:
+            run(2, 3, True, fault=fault)
+        except ValueError as error:
+            if str(error) != diagnostic:
+                raise
+        else:
+            raise ValueError(f"undetected fault: {fault}")
+    print("Rejected altered edge, arrival, and capture radius.")
+    for k, leaves in ((3, False), (3, True), (5, True)):
+        previous = 0
+        for m in sizes:
+            nodes, ends, ratio = run(m, k, leaves)
+            require(ratio > previous, "growth")
+            previous = ratio
+            print(f"m={m} k={k} eta={Fraction(int(leaves), 2)} "
+                  f"histories={nodes} terminal={ends} core_ratio_bound={ratio}")
+    # For eta = 1/2 the terminal lower bound is (121+2m)/201.
+    # The small examples do not violate factor one. Retaining b and
+    # advancing copy 0 every time gives one explicit larger example.
+    nodes, ends, ratio = run(42, 5, True, single=True)
+    require(nodes == 43 and ends == 1 and ratio > 1, "long route")
+    print(f"Single path m=42 k=5 eta=1/2 core_ratio_bound={ratio}")
 
 
 if __name__ == "__main__":
@@ -631,3 +860,4 @@ if __name__ == "__main__":
         parser.error("all sizes must be positive")
     check_target(sizes)
     check_fresh(sizes)
+    check_three(sizes)
