@@ -433,5 +433,10 @@
   "DisjointOrdinary": ["DisjointFactors.ordinary"],
   "DisjointCollision": ["DisjointFactors.collision"],
   "DisjointTriple": ["DisjointFactors.triple"],
-  "DisjointUnique": ["DisjointFactors.unique_of_cover"]
+  "DisjointUnique": ["DisjointFactors.unique_of_cover"],
+  "SplineModel": ["SplineBounds.I", "SplineBounds.Four", "SplineBounds.poly", "SplineBounds.Cubic", "SplineBounds.Space", "SplineBounds.Geometry", "SplineBounds.lift", "SplineBounds.reference", "SplineBounds.nodes", "SplineBounds.Interpolates", "SplineBounds.Unisolvent", "SplineBounds.Exact", "SplineBounds.Oscillates", "SplineBounds.normOne", "SplineBounds.uniform", "SplineBounds.total", "SplineBounds.Instance", "SplineBounds.UpperBound"],
+  "SplineInterpolation": ["SplineBounds.lift_eq", "SplineBounds.ordered_nodes", "SplineBounds.unisolvent", "SplineBounds.exact_unique"],
+  "SplineIntegral": ["SplineBounds.integrate_cubic"],
+  "SplineAffine": ["SplineBounds.ordinaryW", "SplineBounds.ordinaryS", "SplineBounds.identity_geometry", "SplineBounds.total_one", "SplineBounds.ordinary_exact", "SplineBounds.ordinary_oscillates", "SplineBounds.ordinary_norm", "SplineBounds.ordinary_variation", "SplineBounds.ordinary_instance", "SplineBounds.ordinary_violation", "SplineBounds.identity_counterexample"],
+  "SplineMapped": ["SplineBounds.warp", "SplineBounds.cheb", "SplineBounds.mappedS", "SplineBounds.mappedW", "SplineBounds.warp_deriv", "SplineBounds.warp_geometry", "SplineBounds.mapped_exact", "SplineBounds.mapped_at", "SplineBounds.mapped_oscillates", "SplineBounds.mapped_norm", "SplineBounds.mapped_coordinates", "SplineBounds.mapped_instance", "SplineBounds.mapped_answer"]
 }
