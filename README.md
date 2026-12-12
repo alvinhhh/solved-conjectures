@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **51** | 51 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 509 [modules](lean/README.md) · 3161 [declarations](lean/proofs.json) |
+| **52** | 51 ✅ · 0 🟢 · 1 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 513 [modules](lean/README.md) · 3256 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -65,6 +65,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Barak-Pelleg and Berend’s research question on geometric coupon collection](results/steiner-collection/) | For all sufficiently large projective and affine planes of order $q$, sampling lines takes about $(\log n)^2/(6q^2)$ more draws on average than sampling arbitrary subsets of the same size, where $n$ is the number of points. | [✅](lean/PlaneTime.lean) | [Proof](results/steiner-collection/PROOF.md) |
 | [Krotov’s rank question for the two explicit tilings](results/perfect-code-rank/) | Equivalence preserves full affine rank for every choice of representatives in the first construction and both orientations of the second. | [✅](lean/Equivalence.lean) | [Proof](results/perfect-code-rank/PROOF.md) |
 | [Leonardos, Koki and Melolidakis’s question on mixtures and residual life](results/dgmrl-mixtures/) | Every mixture of a finite family is DGMRL exactly when every mixture of each pair is. In the two-uniform example the lower weight must lie in $[0,7/13]\cup\{1\}$. | [✅](lean/MixtureWeights.lean) | [Proof](results/dgmrl-mixtures/PROOF.md) |
+| [The Kroer–Peters question on computing Lindahl equilibria for separable piecewise-linear utilities](results/splc-computation/) | The allocation and price problem is PPAD-complete for every fixed positive rational additive error. Reporting only funding levels to within $0.01$ is PPAD-hard. | [🟡](lean/SplcCopies.lean) | [Proof](results/splc-computation/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
