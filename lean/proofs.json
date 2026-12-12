@@ -640,5 +640,10 @@
   "RowsBounds": ["BinomialRows.occ_pair", "BinomialRows.ternary_equivalent", "BinomialRows.ternary_least", "BinomialRows.ternary_rows", "BinomialRows.ternary_classes", "BinomialRows.ternary_row_upper", "BinomialRows.ternary_state_upper", "BinomialRows.example_rows", "BinomialRows.quintic", "BinomialRows.state_lower"],
   "ClusterStrategy": ["MovingCenters.Attains.zero", "MovingCenters.finite_attains", "MovingCenters.ZeroAttained.balls", "MovingCenters.singleton_necessity", "MovingCenters.Packing.complete", "MovingCenters.Packing.budget", "MovingCenters.Saturated.cover", "MovingCenters.Saturated.refill_site", "MovingCenters.online_fixed"],
   "ClusterSchedules": ["MovingCenters.online_omissions", "MovingCenters.online_plan", "MovingCenters.online_small", "MovingCenters.online_switch"],
-  "OnlineFairness": ["MovingCenters.winning_rule", "MovingCenters.WinningRule.policy", "MovingCenters.exact_dynamic_clustering", "MovingCenters.finite_dynamic_clustering", "MovingCenters.dynamic_criterion"]
+  "OnlineFairness": ["MovingCenters.winning_rule", "MovingCenters.WinningRule.policy", "MovingCenters.exact_dynamic_clustering", "MovingCenters.finite_dynamic_clustering", "MovingCenters.dynamic_criterion"],
+  "InnerDefs": ["InnerMatrix.Graph.ext", "InnerMatrix.IsRF", "InnerMatrix.IsFG", "InnerMatrix.phi", "InnerMatrix.Inn"],
+  "InnerGraph": ["InnerMatrix.obstruction"],
+  "InnerMatrix": ["InnerMatrix.Mat.ext", "InnerMatrix.Mat.reduce_mul", "InnerMatrix.Mat.submonoid_rf", "InnerMatrix.TU", "InnerMatrix.UT", "InnerMatrix.fg", "InnerMatrix.t_pow", "InnerMatrix.u_pow", "InnerMatrix.domain_form", "InnerMatrix.fix_zero", "InnerMatrix.separation", "InnerMatrix.q_ne_zero", "InnerMatrix.p_fixes_q", "InnerMatrix.p_fixes_zero"],
+  "InnerResult": ["InnerMatrix.not_rf_inner", "InnerMatrix.problem_7_3"],
+  "InnerSemantics": ["InnerMatrix.reverse_generator", "InnerMatrix.reverse_mem", "InnerMatrix.inner_hom", "InnerMatrix.partial_isomorphism"]
 }
