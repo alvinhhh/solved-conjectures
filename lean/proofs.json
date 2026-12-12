@@ -488,5 +488,12 @@
   "PlaneTransfer": ["SteinerTime.transfer_bound"],
   "PlaneTrunc": ["SteinerTime.saving_z", "SteinerTime.saving_bounds", "SteinerTime.trunc_L1", "SteinerTime.trunc_bound"],
   "PlaneWindow": ["SteinerTime.window"],
-  "PlaneWords": ["SteinerTime.tail_hasSum", "SteinerTime.exact_bounds"]
+  "PlaneWords": ["SteinerTime.tail_hasSum", "SteinerTime.exact_bounds"],
+  "Equivalence": ["Krotov.representatives_exist", "Krotov.Representatives.covers", "Krotov.Representatives.length", "Krotov.factor", "Krotov.make_check", "Krotov.rigid", "Krotov.full_rank", "Krotov.pull_bijective", "Krotov.prime_dimension", "Krotov.theoremA"],
+  "KrotovTwoGeneral": ["KrotovTwo.generates", "KrotovTwo.no_checks", "KrotovTwo.full_rank"],
+  "KrotovTileU": ["KrotovTwo.zero_mem_tileU", "KrotovTwo.smul_mem_tileU", "KrotovTwo.span_tileU", "KrotovTwo.twoBlocks_tileU"],
+  "KrotovTileV": ["KrotovTwo.zero_mem_tileV", "KrotovTwo.smul_mem_tileV", "KrotovTwo.span_tileV", "KrotovTwo.twoBlocks_tileV"],
+  "KrotovTwoCard": ["KrotovTwo.card_tileU", "KrotovTwo.card_tileV"],
+  "KrotovTwoAnswer": ["KrotovTwo.Representatives.covers", "KrotovTwo.representatives_exist", "KrotovTwo.Representatives.card", "KrotovTwo.no_checks_relabel", "KrotovTwo.no_checks_U", "KrotovTwo.no_checks_V", "KrotovTwo.no_checks_equiv_U", "KrotovTwo.no_checks_equiv_V", "KrotovTwo.full_rank_U", "KrotovTwo.full_rank_V", "KrotovTwo.rank_U", "KrotovTwo.rank_V", "KrotovTwo.Representatives.length_U", "KrotovTwo.Representatives.length_V"],
+  "KrotovTwoConstruction": ["KrotovTwo.family_U", "KrotovTwo.family_V", "KrotovTwo.theorem2_U", "KrotovTwo.theorem2_V", "KrotovTwo.constructed_U", "KrotovTwo.constructed_V", "KrotovTwo.constructed_U_no_checks", "KrotovTwo.constructed_V_no_checks"]
 }
