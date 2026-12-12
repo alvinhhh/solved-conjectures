@@ -10,7 +10,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Foster–Saarela–Vanhatalo’s linear growth conjecture](results/mapped-critical-exponent/) | The supremum satisfies $F(n)=2n+O(1)$. | ⬜ | [Proof](results/mapped-critical-exponent/PROOF.md) |
 | [Baxter–Shattuck’s vincular patterns](results/vincular-wilf/) | The four avoidance classes are equinumerous. Two legal insertion statistics have the same distribution. | ⬜ | [Proof](results/vincular-wilf/PROOF.md) |
 | [Optimal binary linear sketches](results/binary-linear-sketches/) | Sharp compressed limit and a finite classification of when a best sketch exists. | ⬜ | [Proof](results/binary-linear-sketches/PROOF.md) |
-| [Lee–O’Neill–Van Over on restoring generators](results/restoring-generators/) | No. Restoring a single generator can remove a length set or create a new one. | ⬜ | [Proof](results/restoring-generators/PROOF.md) |
+| [Lee–O’Neill–Van Over on restoring generators](results/restoring-generators/) | No. Restoring 34 removes the length set $\{4\}$ from an otherwise unchanged system. | [✅](lean/Omissions.lean) | [Proof](results/restoring-generators/PROOF.md) |
 | [Dailly–Moncel–Parreau on path periods](results/attachment-periods/) | No. One nine-vertex path with a growing arm doubles the least period from 8 to 16. | [✅](lean/Periods.lean) | [Proof](results/attachment-periods/PROOF.md) |
 
 ## Verification

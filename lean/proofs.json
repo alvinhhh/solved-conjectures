@@ -1,5 +1,4 @@
 {
-  "Periods": ["Periods.grundy_mex", "Periods.star_move", "Periods.tripod_value",
-              "Periods.base_path", "Periods.attached_spec", "Periods.path_least",
-              "Periods.attached_least", "Periods.mismatch", "Periods.negative_answer"]
+  "Periods": ["Periods.grundy_mex", "Periods.star_move", "Periods.tripod_value", "Periods.base_path", "Periods.attached_spec", "Periods.path_least", "Periods.attached_least", "Periods.mismatch", "Periods.negative_answer"],
+  "Omissions": ["Omissions.counts", "Omissions.unique_four", "Omissions.admissible_failure", "Omissions.same_system", "Omissions.restored_system", "Omissions.problem_3_4"]
 }
