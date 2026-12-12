@@ -1,10 +1,10 @@
 # The sharp leading coefficient for distinct rational powers
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Binary construction](lower.md) · [Upper bound](upper.md) · [Lean lower bound](../../lean/PowerAnswer.lean) · [Exact checks](verify.py)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Binary construction](lower.md) · [Upper bound](upper.md) · [Periodic classes](BALANCE.md) · [Rank and disappearance](CIRCUITS.md) · [Lean lower bound](../../lean/PowerAnswer.lean) · [Exact checks](verify.py)
 
 **🟡 Partial Lean · Unrefereed · 12 December 2026 UTC**
 
-The binary lower bound at every length is proved in Lean. The matching upper bound and the resulting limit have written proofs.
+Lean proves the binary lower bound at every length. It also proves the sharp upper estimate from a certificate of local period data and establishes two of the required graph inequalities. The construction of a certificate for every word and the resulting limit have written proofs.
 
 ## Problem and result
 
@@ -32,20 +32,24 @@ The [Huang–Wen count](https://arxiv.org/pdf/1811.11444#page=14) concerns speci
 
 ## Verification
 
-[lean/PowerAnswer.lean](../../lean/PowerAnswer.lean) proves `RationalPower.binary_lower` for every natural length. It counts distinct finite lists in the first $n$ entries of a function from the natural numbers to two symbols. [PowerBasic](../../lean/PowerBasic.lean) defines the factor set and period predicate. [PowerWitness](../../lean/PowerWitness.lean) proves the explicit count in the construction. [PowerCut](../../lean/PowerCut.lean) separately verifies elementary graph facts used in the upper proof. The rest of the upper argument, the limit, the discussion of arbitrary rotations and the comparison with the fixed experimental family are outside the formal statement.
+[lean/PowerAnswer.lean](../../lean/PowerAnswer.lean) proves `RationalPower.binary_lower` for every natural length. It counts distinct finite lists in the first $n$ entries of a function from the natural numbers to two symbols. [PowerBasic](../../lean/PowerBasic.lean) defines the factor set and period predicate. [PowerWitness](../../lean/PowerWitness.lean) proves the explicit count in the construction. [PowerCut](../../lean/PowerCut.lean) separately verifies elementary graph facts used in the upper proof.
+[PowerConclusion](../../lean/PowerConclusion.lean) proves `RationalPower.Balance.conditional_upper`. Given a [certificate](BALANCE.md) for a word, the number of distinct rational powers is at most $\frac{\varphi}{14}(n+1)^2+\frac{n-C(1)}2$, where $C(1)$ counts distinct letters in the word.
+
+[TraceOrders](../../lean/TraceOrders.lean) proves `RationalPower.Circuits.order_bounds`. For a list of periodic classes satisfying the [three hypotheses](CIRCUITS.md), it bounds the number of active classes at each order. Once factor complexity decreases, no class can be active then or later. This also rules out a class becoming active for the first time after the decrease.
+
+The general construction of the covering list, its endpoints and the prefix and tail estimates needed for the certificate remain written. The limiting argument, discussion of arbitrary rotations and comparison with the experimental family also remain outside the formal results.
 
 Lean 4.35.0 uses [pinned dependencies](../../lean/lake-manifest.json). Only `propext`, `Classical.choice` and `Quot.sound` are permitted. After [setup](../../lean/README.md), run from the Lean directory
 
 ```sh
-lake env python3 -B check.py PowerAnswer
+lake env python3 -B check.py PowerAnswer PowerConclusion TraceOrders
 ```
 
 From this result directory run
 
 ```sh
 python3 -B verify.py
+python3 -B check_certificate.py
 ```
 
-The checker uses exact arithmetic. It tests all equality patterns through length 8, all binary words of lengths 9 through 12, rotations of the constructions, parameter choices through length 100,000 and finite ranges of the upper-bound inequalities. The proofs do not depend on extrapolating these tests.
-
-AI systems developed and checked the estimates and formalized the binary lower bound.
+The first checker uses exact arithmetic. It tests all equality patterns through length 8, all binary words of lengths 9 through 12, rotations of the constructions, parameter choices through length 100,000 and finite ranges of the upper-bound inequalities. The [second checker](check_certificate.py) tests the periodic profiles and upper estimates on short words and selected longer constructions. The proofs do not depend on extrapolating these tests.
