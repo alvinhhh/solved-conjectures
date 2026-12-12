@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **24** | 24 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 167 [modules](lean/README.md) · 1217 [declarations](lean/proofs.json) |
+| **25** | 25 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 177 [modules](lean/README.md) · 1360 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -36,6 +36,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Knapp on the Tutte convolution of interval greedoids](results/knapp-convolution/) | The convolution identity forces a matroid. Equality as polynomials in $x$ at $y=1$ already suffices. | [✅](lean/KnappAnswer.lean) | [Proof](results/knapp-convolution/PROOF.md) |
 | [Johnson–Ravi on mixed additive triples](results/ternary-triples/) | The proposed construction maximizes the number of ordered triples $a+b=b'$ for every pair of set sizes in $\mathbb F_3^n$. | [✅](lean/JohnsonRavi.lean) | [Proof](results/ternary-triples/PROOF.md) |
 | [Kroer–Peters on caps for groups of public goods](results/group-caps/) | For any fixed population of at least two, the original price rules guarantee equilibrium for every positive budget split and supported valuation profile exactly when the individual limits and total budget imply all group caps. | [✅](lean/GroupCaps.lean) | [Proof](results/group-caps/PROOF.md) |
+| [Dailly on global reduction of subdivided stars](results/star-reduction/) | For connected subtraction with moves of sizes $1$ through $N$, reducing every arm modulo $N+1$ preserves the Grundy number for all stars exactly when $1\le N\le5$. | [✅](lean/StarReduction.lean) | [Proof](results/star-reduction/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
