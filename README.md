@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **31** | 31 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 264 [modules](lean/README.md) · 2067 [declarations](lean/proofs.json) |
+| **32** | 32 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 268 [modules](lean/README.md) · 2109 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -43,6 +43,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Aguech et al., Remark 2 on step-reinforced walks](results/reinforced-walk/) | At $\alpha=1$ and every exponent $a<1$ sufficiently close to $1$, a suitable symmetric innovation law of finite positive variance gives a standard normal limit. | [✅](lean/ElephantFinal.lean) | [Proof](results/reinforced-walk/PROOF.md) |
 | [Kroer–Peters on merging segments of a public good](results/splc-layers/) | Even the unique optimal payments for the segments can give a core allocation that no personalized prices on the original goods support. | [✅](lean/SplcLayers.lean) | [Proof](results/splc-layers/PROOF.md) |
 | [Chu–Vasseur, Problem 7 on Schreier counts](results/schreier-shifts/) | For every positive rational parameter, either count determines the other by a finite sum of fixed shifts. The unshifted display as printed is impossible. | [✅](lean/SchreierAnswer.lean) | [Proof](results/schreier-shifts/PROOF.md) |
+| [Cyrusian, Domat, Ren and Ward, Conjecture 2](results/betti-catenary/) | The two $p$-catenary degrees of $18$ in $\langle4,6,7,9\rangle$ differ for every parameter except $p=1$. The element is Betti. | [✅](lean/BettiAnswer.lean) | [Proof](results/betti-catenary/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
