@@ -1,6 +1,6 @@
 # The complexity of Lindahl equilibrium with separable piecewise-linear utilities
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Graph reduction](../../lean/SplcReduction.lean) · [Fixed error](../../lean/SplcCopies.lean) · [Exact checks](verify.py)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Finite certificates](FINITE.md) · [Search reductions](../../lean/SplcSearch.lean) · [Exact checks](verify.py)
 
 **🟡 Partial Lean · Unrefereed · 12 December 2026 UTC**
 
@@ -30,15 +30,21 @@ Searches on 11 December 2026 (Pacific time) covered arXiv versions, author pages
 
 ## Verification
 
-[SplcMap](../../lean/SplcMap.lean) proves the prefix representation, continuous update bounds and recovery of solutions from small residuals. [SplcBids](../../lean/SplcBids.lean) proves the supporting-line and spending estimates. [SplcReduction](../../lean/SplcReduction.lean) connects the constructions and proves the graph decoder, including coarse reports. [SplcCopies](../../lean/SplcCopies.lean) proves the quantitative replication argument and the fixed $10^{-70}$ specialization. The complexity theorems, encoding and graph preprocessing are [outside Lean](PROOF.md#10-scope-of-verification).
+[SplcMap](../../lean/SplcMap.lean) proves the prefix representation, continuous update bounds and recovery of solutions from small residuals. [SplcBids](../../lean/SplcBids.lean) proves the supporting-line and spending estimates. [SplcReduction](../../lean/SplcReduction.lean) connects the constructions and proves the graph decoder, including coarse reports. [SplcCopies](../../lean/SplcCopies.lean) proves the quantitative replication argument and the fixed $10^{-70}$ specialization. The [finite certificate proof](FINITE.md) extends these results to buyer-specific schedules. Lean proves the common subdivision, exact real existence, finite grid recovery, a rational demand test against all real alternatives, and explicit bounds on the size of each answer coordinate.
 
-All 95 registered declarations passed a clean Lean 4.35.0 build, fresh import and kernel replay. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. From the repository root with [the pinned dependencies](../../lean/README.md) and Python 3.10 or later, run
+- [Schedule.Valid.search](../../lean/SplcSegments.lean) proves totality and exact agreement with the equilibrium and fraction-size conditions.
+- [Table.Valid.certificate](../../lean/SplcCertificate.lean) computes an accepted report from any completely labeled cell and proves such a certificate exists.
+- [Game.sparse_search and Game.fixed_search](../../lean/SplcSearch.lean) prove valid instances, existence and decoding from every accepted answer, including graph preprocessing. The [allocation-only estimates](../../lean/SplcExtract.lean) use a single underlying real pair.
+- The [PPAD classification](PROOF.md#10-scope-of-verification), including the external complexity theorems, string encoding and running-time arguments, remains a written proof.
+
+All 536 registered declarations in 53 modules passed a clean Lean 4.35.0 build, fresh import and kernel replay. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. From the repository root with [the pinned dependencies](../../lean/README.md) and Python 3.10 or later, run
 
 ```sh
-(cd lean && lake env python3 -B check.py SplcMap SplcBids SplcReduction SplcCopies)
+(cd lean && lake env python3 -B check.py SplcSearch SplcSize)
 python3 -B results/splc-computation/verify.py
+python3 -B results/splc-computation/check_grid.py
 ```
 
-The optional checker tests six graph markets, six independent fixed-point examples, 113 residual readouts, 16 rejection controls and an asymmetric replication example where the unscaled mean exceeds a personal budget. Use `--show` for the graph witnesses. The proof does not rely on sampling.
+The optional checker tests six graph markets, six independent fixed-point examples, 113 residual readouts, 16 rejection controls and an asymmetric replication example where the unscaled mean exceeds a personal budget. Use `--show` for the graph witnesses. The [grid checker](check_grid.py) evaluates a complete cell and an example where a repeated breakpoint changes the output size test. The proof does not rely on sampling.
 
 AI systems derived the argument, formalized it and independently checked the result.

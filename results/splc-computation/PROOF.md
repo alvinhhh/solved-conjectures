@@ -1,6 +1,6 @@
 # Computing Lindahl prices for separable piecewise-linear public goods
 
-[Question, prior work and checks](README.md)
+[Question, prior work and checks](README.md) · [Finite certificates](FINITE.md)
 
 ## 1. Problem and theorem
 
@@ -10,7 +10,7 @@ $$
 u_i(x)=\sum_j f_{ij}(x_j),\qquad 0\le x_j\le B,
 $$
 
-where each component starts at zero and has finitely many nonnegative, nonincreasing slopes. Budgets, lengths and slopes are explicit rationals. Encode rationals as reduced fractions with a binary integer numerator and a positive binary denominator, without redundant padding. For each project take the union of its breakpoints over all participants. This gives common segment lengths, with the original slopes repeated as necessary.
+where each component starts at zero and has finitely many nonnegative, nonincreasing slopes. Budgets, lengths and slopes are explicit rationals. Encode rationals as reduced fractions with a binary integer numerator and a positive binary denominator, without redundant padding. For each project take the sorted distinct positive right endpoints of the supplied segments over all participants, including $B$. Keep an endpoint even when two consecutive slopes agree. This fixes the [common table](FINITE.md#1-fixing-the-common-table) for the size limits below. Individual lists may be padded by zero lengths at the end.
 
 We apply [Kroer and Peters, Definition 6](https://arxiv.org/pdf/2503.16414v3#page=28) on the component domains of [§5.6](https://arxiv.org/pdf/2503.16414v3#page=32). Given a positive rational $\varepsilon$ whose encoding counts toward the input length, find a rational allocation and price pair $(x,p)$ subject to the numerator and denominator bounds of §4 and the following conditions.
 
@@ -31,7 +31,7 @@ The lower bound encodes a threshold game. At an edge from $u$ to $v$, one buyer'
 
 ## 2. A continuous map with one price per project
 
-Write $k$ for the largest segment count. Pad shorter lists with zero lengths and zero slopes at the end. Denote the lengths by $\ell_{jt}$ and slopes by $w_{ijt}$, where $\sum_t\ell_{jt}=B$. Put
+Write $k$ for the largest segment count. After subdivision, pad shorter project lists by repeating $B$ with zero lengths and the final left slope. Compute $W$ on this common table. Denote the lengths by $\ell_{jt}$ and slopes by $w_{ijt}$, where $\sum_t\ell_{jt}=B$. Put
 
 $$
 b=\min_i b_i,\quad W=\max_{ijt}w_{ijt},\quad
@@ -126,7 +126,19 @@ The common subdivision and the product in §2 have polynomial description length
 
 Apply the weak fixed-point theorem of [Chen, Paparas and Yannakakis, Definitions 6.4, 6.6–6.7 and Theorem 6.8](https://www.cs.columbia.edu/~paparas/a20-chen.pdf#page=44), following [Etessami and Yannakakis, §2.3, Proposition 2(2)](https://www.pure.ed.ac.uk/ws/portalfiles/portal/14011363/nash_focs07_full_j_spec_issue_sub.pdf#page=17). The grid reduction supplies a polynomial-bit rational point in the product. The retraction can change the denominators. We need a point of residual at most $\rho/2$, with no bound on its distance to a particular fixed point.
 
-For clarity the reduction also works directly on a cube. Let $H=\max(1,B,L)$ and let $d_0$ be the number of state coordinates. Retract $[0,H]^{d_0}$ onto the product by clipping fill and multiplier coordinates. For each nonnegative price column $v$, set $a_0=0$, $a_i=\min(1,a_{i-1}+v_i)$ for $1\le i<N$, $a_N=1$, and return $a_i-a_{i-1}$. This retraction $P$ fixes the product and is $2N$-Lipschitz by the partial sums. The unit cube map $w\mapsto T(P(Hw))/H$ has Lipschitz bound $2N\Lambda$. A sup-norm residual at most $\rho/(4NH)$ gives the desired product residual at $P(Hw)$ by applying $P$ to both sides after rescaling. Changes between the usual finite-dimensional norms cost at most a polynomial dimension factor.
+For clarity the reduction also works directly on a cube. Let $H=\max(1,B,L)$ and let $d_0$ be the number of state coordinates. Retract $[0,H]^{d_0}$ onto the product by clipping fill and multiplier coordinates. For each nonnegative price column $v$, put $S=\sum_i v_i$ and $D=\max(1,S)$. Return
+
+$$
+P_i(v)=v_i/D+(D-S)/N.
+$$
+
+This fixes unit columns and always gives nonnegative entries summing to one. Comparing two columns $v,w$, the difference of the quotient terms is at most $|v_i-w_i|+|D-D'|$ because $w_i\le D'$ and $D\ge1$. The identity
+
+$$
+|D-D'|+|(D-S)-(D'-S')|=|S-S'|
+$$
+
+follows by splitting at one. Thus the full retraction $P$ is $(1+N)$-Lipschitz. The unit cube map $w\mapsto T(P(Hw))/H$ has Lipschitz bound $(1+N)\Lambda$. Applying $P$ to both sides after rescaling shows that a sup-norm residual at most $\rho/(4NH)$ gives product residual at most $\rho/2$, since $1+N\le 2N$. Changes between the usual finite-dimensional norms cost at most a polynomial dimension factor. The [finite certificate](FINITE.md#3-a-finite-witness) gives a second proof of the residual guarantee.
 
 Here is one explicit output convention. Take
 
@@ -134,9 +146,9 @@ $$
 Q=\left\lceil\frac{2N(1+\Lambda)}{\rho}\right\rceil.
 $$
 
-Round fills, multipliers and the first $N-1$ prices of each column down to multiples of $1/Q$. Complete the last price by subtraction from one. This stays in the product and moves by at most $N/Q$, so the residual rises by at most $(1+\Lambda)N/Q\le\rho/2$. Apply §3. If $\beta=a/e$ in lowest terms, the reduced output denominators are at most $eQ$ and numerators at most $\lceil\max(1,B)eQ\rceil$. These bounds have polynomially many bits and are the output limits in §1. Well-formedness is polynomial-time decidable. If the search relation is defined on all strings, assign a fixed dummy answer to malformed inputs. The same rounding applied to an exact fixed point proves existence of a short rational answer independently of the complexity theorem.
+Round fills, multipliers and every price down to multiples of $1/Q$. Add each column’s shortfall from one to the price of a designated buyer. This stays in the product and moves by at most $N/Q$, so the residual rises by at most $(1+\Lambda)N/Q\le\rho/2$. Apply §3. If $\beta=a/e$ in lowest terms, the reduced output denominators are at most $eQ$ and numerators at most $\lceil\max(1,B)eQ\rceil$. These bounds have [polynomially many bits](FINITE.md#4-sizes-and-reductions) and are the output limits in §1. Well-formedness is polynomial-time decidable. If the search relation is defined on all strings, assign a fixed dummy answer to malformed inputs. The same rounding applied to an exact fixed point proves existence of a short rational answer independently of the complexity theorem.
 
-Given a proposed rational pair, verify demand by fractional knapsack. Take free segments first, then spend the individual budget by decreasing slope divided by price. Within a project the segments have the same price, so ties can be resolved in prefix order. Moving spending from a lower ratio to any available higher ratio strictly increases utility, proving optimality. This verifies all inequalities exactly in polynomial time. It completes the membership argument, including for $\varepsilon=10^{-40}/N$.
+Given a proposed rational pair, verify demand by fractional knapsack. Take free segments first, then spend the individual budget by decreasing slope divided by price. Within a project the segments have the same price, so ties can be resolved in prefix order. Moving spending from a lower ratio to any available higher ratio strictly increases utility, proving optimality. Equivalently, the [finite dual test](FINITE.md#2-an-exact-demand-test) compares a list of rational bounds, one for each positive-price ratio and one for zero. This verifies all inequalities exactly in polynomial time. It completes the membership argument, including for $\varepsilon=10^{-40}/N$.
 
 ## 5. Encoding a threshold game
 
@@ -149,7 +161,7 @@ $$
 
 This is the $0.1$ threshold game of [Deligkas, Fearnley, Hollender and Melissourgos, Definition 6](https://arxiv.org/pdf/2209.15149v3#page=40) and [Theorem 4.23](https://arxiv.org/pdf/2209.15149v3#page=41). Their theorem gives unconditional PPAD-completeness with both degree bounds.
 
-Ensure that there are at least two vertices by adjoining a disjoint directed two-cycle if necessary. For every sink $v$ add fresh vertices $a,b$ and edges $v\to a$, $a\to b$, $b\to a$. This preserves both degree bounds, creates no sinks and leaves every original incoming neighborhood unchanged. A solution restricts to the original graph.
+Index edges by ordered pairs. For every original vertex $v$ add a fresh directed two-cycle $a_v\leftrightarrow b_v$. Add $v\to a_v$ precisely when $v$ is a sink. Include one extra disjoint two-cycle, giving $3|V|+2$ vertices even if the original vertex set $V$ is empty. This preserves both degree bounds, creates no sinks and leaves every original incoming neighborhood unchanged. A solution restricts to the original graph.
 
 Let $n$ and $l$ be the numbers of vertices and edges after padding. There are $N=n+2l$ buyers and $2n+l$ projects. Denote the levels of two projects at $v$ by $x_v,r_v$ and the level of an edge project by $q_e$. The large project $r_v$ will absorb spending. Write $z$ for the full allocation. Use constants
 
@@ -357,4 +369,6 @@ For fixed $e$ the replication count is polynomial in $N$, with a potentially ver
 
 [SplcMap.lean](../../lean/SplcMap.lean) proves the prefix formula, self-map, Lipschitz and perturbation bounds, and the transfers from zero and small residuals. [SplcBids.lean](../../lean/SplcBids.lean) defines the graph family and proves the budget supporting-line and payment estimates. [SplcReduction.lean](../../lean/SplcReduction.lean) proves the edge inequalities, the robust decoder and the identification with the same market used by the upper bound. [SplcCopies.lean](../../lean/SplcCopies.lean) proves the transfer from replicated solutions to the base problem, including averaging, the affordability repair, the error budget, robust reporting and the fixed $10^{-70}$ specialization. The Lean statements quantify over real market data where appropriate.
 
-The graph padding, support counts, finite lists of coefficients, common subdivision, finite encodings, retraction, rounding algorithm, rational verification algorithm, applications of Brouwer and of the two external PPAD theorems, and the complexity conclusions are written arguments. The [exact examples](verify.py) are supplementary. No finite simulation is used in the proof.
+The [finite proof](FINITE.md) also covers graph padding and restriction, [support counts](../../lean/SplcSupport.lean), [finite lists of coefficients](../../lean/SplcAlphabet.lean), subdivision of the original schedules, cubical Brouwer, retraction, rounding, a finite certificate and its decoder, the rational verifier, answer sizes, and the two reductions from the neighbor-set game to the accepted-report relation.
+
+The string representation and malformed inputs, bit-operation costs, applications of the external PPAD theorems and resulting complexity classification remain written arguments. Neither the [market examples](verify.py) nor the [grid examples](check_grid.py) are used to prove the general results.
