@@ -93,5 +93,10 @@
   "GlueScaling": ["Gluing.dilate_dvd", "Gluing.normalize", "Gluing.dilate_mem", "Gluing.dilate_atom", "Gluing.Extremes.dilate_ext", "Gluing.dilate_L", "Gluing.dilate_gap", "Gluing.dilate_sharp", "Gluing.dilate_density", "Gluing.dilate_bland", "Gluing.dilate_tasty", "Gluing.dilate_glue"],
   "GlueScaleRegion": ["Gluing.dilate_valid", "Gluing.Valid.dilate_tasty", "Gluing.large_dilate_valid", "Gluing.large_dilate_region"],
   "ScaledWedge": ["Gluing.scaled_primitive_inversion", "Gluing.scaled_wedge_discrepancy", "Gluing.scaledTotal_lower", "Gluing.scaled_ratio_of_discrepancy", "Gluing.scaled_wedge_frequency", "Gluing.scaled_gluing_wedge_frequency"],
-  "GlueGeneral": ["Gluing.dilated_limits", "Gluing.valid_count_positive", "Gluing.gluing_frequency_all"]
+  "GlueGeneral": ["Gluing.dilated_limits", "Gluing.valid_count_positive", "Gluing.gluing_frequency_all"],
+  "TransportModel": ["Transport.Margins", "Transport.Optimal", "Transport.Rectangles", "Transport.Free", "Transport.degree"],
+  "TransportUpper": ["Transport.optimal_free", "Transport.degree_bound"],
+  "TransportCost": ["Transport.exposingCost_nonneg", "Transport.exposingCost_rectangles", "Transport.exposingCost_optimal"],
+  "TransportCoupling": ["Transport.leafMass_row", "Transport.leafMass_col", "Transport.leafMass_free", "Transport.starMass_free", "Transport.starMass_degree", "Transport.coupling"],
+  "TransportExact": ["Transport.Uniform", "Transport.Minimizes", "Transport.rescale", "Transport.attained", "Transport.upper", "Transport.exact_maximum"]
 }
