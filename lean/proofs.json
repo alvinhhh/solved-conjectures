@@ -693,5 +693,15 @@
   "IVPhi": ["Inverse.phi_integral", "Inverse.phi_sum", "Inverse.raw_sum_pos"],
   "IVRatio": ["Inverse.ratio_one", "Inverse.ratio_floor", "Inverse.ratio_upper", "Inverse.rounded_bound"],
   "IVShapley": ["Inverse.curve_event", "Inverse.shapley_bound"],
-  "IVSlices": ["Inverse.curve_insert", "Inverse.split_influence", "Inverse.curve_grid", "Inverse.raw_grid"]
+  "IVSlices": ["Inverse.curve_insert", "Inverse.split_influence", "Inverse.curve_grid", "Inverse.raw_grid"],
+  "AEApprox": ["AERound.majority_bound", "AERound.small_tail", "AERound.alon_edelman"],
+  "AEIndividual": ["AERound.individual"],
+  "AETail": ["AERound.tail_eq"],
+  "AEDefs": ["AERound.slice", "AERound.majority", "AERound.rounded", "AERound.tail", "AERound.factor"],
+  "AEDecomp": ["AERound.split_curve", "AERound.curve_deriv", "AERound.curve_cont"],
+  "AERetained": ["AERound.retained"],
+  "AEAbs": ["AERound.round_abs"],
+  "AEIntegral": ["AERound.round_low"],
+  "AEPower": ["Inverse.Event.cont_deriv", "Inverse.Event.deriv_nonneg", "Inverse.Event.monotoneOn", "Inverse.Event.variance"],
+  "AEGlobal": ["AERound.global_bound", "AERound.simple_of_error"]
 }
