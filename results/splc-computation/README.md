@@ -1,6 +1,6 @@
 # The complexity of Lindahl equilibrium with separable piecewise-linear utilities
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Finite certificates](FINITE.md) · [Search reductions](../../lean/SplcSearch.lean) · [Exact checks](verify.py)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Finite certificates](FINITE.md) · [Directed search](LINE.md) · [Lean theorem](../../lean/LineAnswer.lean) · [Exact checks](verify.py)
 
 **🟡 Partial Lean · Unrefereed · 12 December 2026 UTC**
 
@@ -35,16 +35,19 @@ Searches on 11 December 2026 (Pacific time) covered arXiv versions, author pages
 - [Schedule.Valid.search](../../lean/SplcSegments.lean) proves totality and exact agreement with the equilibrium and fraction-size conditions.
 - [Table.Valid.certificate](../../lean/SplcCertificate.lean) computes an accepted report from any completely labeled cell and proves such a certificate exists.
 - [Game.sparse_search and Game.fixed_search](../../lean/SplcSearch.lean) prove valid instances, existence and decoding from every accepted answer, including graph preprocessing. The [allocation-only estimates](../../lean/SplcExtract.lean) use a single underlying real pair.
-- The [PPAD classification](PROOF.md#10-scope-of-verification), including the external complexity theorems, string encoding and running-time arguments, remains a written proof.
+- [Binary.directed](../../lean/LineInterface.lean) gives predecessor and successor functions on bit strings. Every permitted endpoint yields an accepted market report. [Binary.sizes](../../lean/LineCost.lean) bounds vertex and report lengths by explicit polynomials in the original request length.
+- [Wire.both](../../lean/LineAnswer.lean) composes this search with both graph reductions. The [four-bit answer](../../lean/LineDigits.lean) gives a threshold-game solution even at ties.
+- The [direct membership proof](LINE.md#5-length-and-construction-cost) gives the uniform Boolean circuit construction and bit costs in writing. The external threshold-game hardness theorem and the [PPAD classification](PROOF.md#10-scope-of-verification) remain outside Lean.
 
-All 536 registered declarations in 53 modules passed a clean Lean 4.35.0 build, fresh import and kernel replay. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. From the repository root with [the pinned dependencies](../../lean/README.md) and Python 3.10 or later, run
+All 955 registered declarations in 105 modules passed a clean Lean 4.35.0 build, fresh import and kernel replay. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. From the repository root with [the pinned dependencies](../../lean/README.md) and Python 3.10 or later, run
 
 ```sh
-(cd lean && lake env python3 -B check.py SplcSearch SplcSize)
+(cd lean && lake env python3 -B check.py LineAnswer)
 python3 -B results/splc-computation/verify.py
 python3 -B results/splc-computation/check_grid.py
+python3 -B results/splc-computation/check_line.py
 ```
 
-The optional checker tests six graph markets, six independent fixed-point examples, 113 residual readouts, 16 rejection controls and an asymmetric replication example where the unscaled mean exceeds a personal budget. Use `--show` for the graph witnesses. The [grid checker](check_grid.py) evaluates a complete cell and an example where a repeated breakpoint changes the output size test. The proof does not rely on sampling.
+The optional checker tests six graph markets, six independent fixed-point examples, 113 residual readouts, 16 rejection controls and an asymmetric replication example where the unscaled mean exceeds a personal budget. Use `--show` for the graph witnesses. The [grid checker](check_grid.py) evaluates a complete cell and an example where a repeated breakpoint changes the output size test. The [circuit checker](check_line.py) compares both neighbors with a geometric construction on small grids and reproduces the [72-bit example](LINE.md#6-reproduction). The proof does not rely on sampling.
 
 AI systems derived the argument, formalized it and independently checked the result.

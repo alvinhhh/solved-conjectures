@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **65** | 64 ✅ · 0 🟢 · 1 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 984 [modules](lean/README.md) · 5713 [declarations](lean/proofs.json) |
+| **65** | 64 ✅ · 0 🟢 · 1 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1036 [modules](lean/README.md) · 6132 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -65,7 +65,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Barak-Pelleg and Berend’s research question on geometric coupon collection](results/steiner-collection/) | For all sufficiently large projective and affine planes of order $q$, sampling lines takes about $(\log n)^2/(6q^2)$ more draws on average than sampling arbitrary subsets of the same size, where $n$ is the number of points. | [✅](lean/PlaneTime.lean) | [Proof](results/steiner-collection/PROOF.md) |
 | [Krotov’s rank question for explicit tilings and switching constructions](results/perfect-code-rank/) | Full rank survives both tilings. Equivalence cannot lower rank for the Schönheim recursion from linear seeds or the 2002 Phelps–Villanueva family. | [✅](lean/SchonRank.lean) | [Proof](results/perfect-code-rank/PROOF.md) |
 | [Leonardos, Koki and Melolidakis’s question on mixtures and residual life](results/dgmrl-mixtures/) | Every mixture of a finite family is DGMRL exactly when every mixture of each pair is. In the two-uniform example the lower weight must lie in $[0,7/13]\cup\{1\}$. | [✅](lean/MixtureWeights.lean) | [Proof](results/dgmrl-mixtures/PROOF.md) |
-| [The Kroer–Peters question on computing Lindahl equilibria for separable piecewise-linear utilities](results/splc-computation/) | The allocation and price problem is PPAD-complete for every fixed positive rational additive error. Reporting only funding levels to within $0.01$ is PPAD-hard. | [🟡](lean/SplcSearch.lean) | [Proof](results/splc-computation/PROOF.md) |
+| [The Kroer–Peters question on computing Lindahl equilibria for separable piecewise-linear utilities](results/splc-computation/) | The allocation and price problem is PPAD-complete for every fixed positive rational additive error. Reporting only funding levels to within $0.01$ is PPAD-hard. | [🟡](lean/LineAnswer.lean) | [Proof](results/splc-computation/PROOF.md) |
 | [Tie breaking in the reactive clustering rules of Micha, Panda and Varsamis (§3)](results/dynamic-fair-clustering/) | Adaptive insertions defeat any switching and tie choices among the three rules. Three centers suffice under the fresh exact trigger and five under the target trigger. | [✅](lean/CaptureGames.lean) | [Proof](results/dynamic-fair-clustering/PROOF.md) |
 | [The exponential remainder in Filmus, Oren and Soundararajan’s Conjecture 5.3 (November 2016)](results/median-voter/) | False for the lower median of normalized uniform draws. Every interior quota interval contains a fixed quota where the error fails to be $o(n^{-2})$ along even sizes. | [✅](lean/FosMedian.lean) | [Proof](results/median-voter/PROOF.md) |
 | [Wang and Cheng’s conjecture on the likelihood ratio of exponential maxima (2)](results/parallel-rates/) | False even when all rates increase by one. Counterexamples exist in every dimension $n\ge1\,166\,905$. | [✅](lean/UniformAnswer.lean) | [Proof](results/parallel-rates/PROOF.md) |

@@ -1,6 +1,6 @@
 # Computing Lindahl prices for separable piecewise-linear public goods
 
-[Question, prior work and checks](README.md) · [Finite certificates](FINITE.md)
+[Question, prior work and checks](README.md) · [Finite certificates](FINITE.md) · [Directed search](LINE.md)
 
 ## 1. Problem and theorem
 
@@ -10,7 +10,7 @@ $$
 u_i(x)=\sum_j f_{ij}(x_j),\qquad 0\le x_j\le B,
 $$
 
-where each component starts at zero and has finitely many nonnegative, nonincreasing slopes. Budgets, lengths and slopes are explicit rationals. Encode rationals as reduced fractions with a binary integer numerator and a positive binary denominator, without redundant padding. For each project take the sorted distinct positive right endpoints of the supplied segments over all participants, including $B$. Keep an endpoint even when two consecutive slopes agree. This fixes the [common table](FINITE.md#1-fixing-the-common-table) for the size limits below. Individual lists may be padded by zero lengths at the end.
+where each component starts at zero and has finitely many nonnegative, nonincreasing slopes. Budgets, lengths and slopes are explicit rationals. Encode rationals as reduced fractions with a binary integer numerator and a positive binary denominator, without redundant padding. For each project take the sorted distinct positive right endpoints of the supplied segments over all participants, including $B$. Keep an endpoint even when two consecutive slopes agree. This fixes the [common table](FINITE.md#1-fixing-the-common-table) for the size limits below. Individual lists may be padded by zero lengths at the end. The [complete string format](LINE.md#1-which-strings-count) fixes the field order, decoding and behavior on malformed inputs.
 
 We apply [Kroer and Peters, Definition 6](https://arxiv.org/pdf/2503.16414v3#page=28) on the component domains of [§5.6](https://arxiv.org/pdf/2503.16414v3#page=32). Given a positive rational $\varepsilon$ whose encoding counts toward the input length, find a rational allocation and price pair $(x,p)$ subject to the numerator and denominator bounds of §4 and the following conditions.
 
@@ -140,7 +140,7 @@ $$
 
 follows by splitting at one. Thus the full retraction $P$ is $(1+N)$-Lipschitz. The unit cube map $w\mapsto T(P(Hw))/H$ has Lipschitz bound $(1+N)\Lambda$. Applying $P$ to both sides after rescaling shows that a sup-norm residual at most $\rho/(4NH)$ gives product residual at most $\rho/2$, since $1+N\le 2N$. Changes between the usual finite-dimensional norms cost at most a polynomial dimension factor. The [finite certificate](FINITE.md#3-a-finite-witness) gives a second proof of the residual guarantee.
 
-Here is one explicit output convention. Take
+Alternatively, [the oriented grid construction](LINE.md#2-a-directed-graph-of-simplices) gives an explicit End-of-Line reduction. Each solution produces a completely labeled cell at the required resolution. Both upper arguments use the same output convention. Take
 
 $$
 Q=\left\lceil\frac{2N(1+\Lambda)}{\rho}\right\rceil.
@@ -371,4 +371,6 @@ For fixed $e$ the replication count is polynomial in $N$, with a potentially ver
 
 The [finite proof](FINITE.md) also covers graph padding and restriction, [support counts](../../lean/SplcSupport.lean), [finite lists of coefficients](../../lean/SplcAlphabet.lean), subdivision of the original schedules, cubical Brouwer, retraction, rounding, a finite certificate and its decoder, the rational verifier, answer sizes, and the two reductions from the neighbor-set game to the accepted-report relation.
 
-The string representation and malformed inputs, bit-operation costs, applications of the external PPAD theorems and resulting complexity classification remain written arguments. Neither the [market examples](verify.py) nor the [grid examples](check_grid.py) are used to prove the general results.
+The [directed construction](LINE.md) formalizes the request and report strings, handling of malformed inputs, adjacency and signs on nested cube faces, integer color comparisons, polynomial vertex and report length bounds and the recovery of an accepted pair from every End-of-Line answer. [The composition](../../lean/LineAnswer.lean) recovers a threshold-game answer for either accuracy family.
+
+Uniform Boolean circuit generation, polynomial-time bounds, external complexity results and the resulting PPAD classification remain written arguments. The [market](verify.py), [grid](check_grid.py) and [circuit](check_line.py) checks illustrate the constructions.

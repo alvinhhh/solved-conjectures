@@ -1,6 +1,6 @@
 # From buyer schedules to finite certificates
 
-[Question and commands](README.md) · [Complexity proof](PROOF.md) · [Exact examples](check_grid.py)
+[Question and commands](README.md) · [Complexity proof](PROOF.md) · [Directed search](LINE.md) · [Exact examples](check_grid.py)
 
 Consider the [additive search problem](PROOF.md#1-problem-and-theorem). The input gives a separate list of segment lengths and slopes for each buyer and project. The answer quotes a single price per buyer and project. Can a test on rational numbers certify demand against **all real affordable alternatives**? And does the same test accept an answer obtained from a finite grid?
 
@@ -77,4 +77,4 @@ Alternatively let $R\ge4$ bound the original buyer, project and slot counts and 
 
 The [neighbor-set game](../../lean/SplcNeighbors.lean) uses each incoming neighbor once. [Padding](../../lean/SplcPadding.lean) preserves every original incoming set and creates a sink-free graph, including for an empty input. The [rational construction](../../lean/SplcInstance.lean) uses two pieces of lengths $1,B-1$. The [utility identity](../../lean/SplcJoin.lean) connects these schedules to the real market for all alternatives. The sparse reduction uses one copy and error $10^{-40}/N$. The fixed-error reduction uses exactly $\lceil 10^{70}e\rceil N^3$ copies for positive rational $e$, with $N$ measured before replication. Only the former has the stated three and five support bounds. Both [robust decoders](../../lean/SplcExtract.lean) need just the vertex levels within $1/100$ of those of one qualifying real pair.
 
-The Lean statements operate on parsed data. The [complexity proof](PROOF.md) separately accounts for input strings, bit operations, the external PPAD results and the complexity classification. Existence of a completely labeled cell by itself would not prove PPAD membership.
+These statements operate on parsed data. The [directed search](LINE.md) extends them to binary strings and constructs local predecessor and successor functions. Its incidence proof explains why **every** End-of-Line answer supplies the required cell. Uniform circuit generation, bit costs and the external hardness theorem enter the [complexity proof](PROOF.md) separately.
