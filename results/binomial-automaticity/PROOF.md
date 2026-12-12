@@ -1,4 +1,10 @@
-# A quintic lower bound on distinguishable prefixes for ternary 2-binomial representatives
+# Automaticity estimates for binomial representatives
+
+[Statement and sources](README.md) · [All orders at least three](STREAM.md) · [Cubic bound](CUBIC.md) · [Verification](README.md#verification)
+
+The [higher-order proof](STREAM.md) uses a finite grid of rounded polynomial positions and proves the general bound for every ordered alphabet with at least two letters. At order three the [common-cut construction](CUBIC.md) gives a further cubic estimate without a logarithmic denominator. This page gives the quintic estimate at order two, the deterministic upper bounds and the comparison with the published tables.
+
+## Ternary order two
 
 Use the ordered alphabet $C<B<A$ (respectively $1,2,3$). Two words are 2-binomially equivalent if all scattered-subword counts of length at most two agree. Equivalently one needs the three letter counts and one count for each unordered pair of distinct letters, with an order chosen for each pair. Indeed, the two orders sum to the product of the letter counts, and the equal-letter counts are binomial coefficients.
 
@@ -165,6 +171,6 @@ $$
  B(H,1)=1\quad (H\ge1),\qquad
  B(H,t)=1+A_L(H-1,t-1)\quad(2\le t<H).
 $$
-Indeed the prefix and suffix sets in the second identity agree. Removing $\varepsilon$ changes only the row of the empty prefix. Its old row remains present at the least letter. Its new row contains the least letter and excludes $\varepsilon$, whereas every nonempty prefix has an empty row or accepts $\varepsilon$. This proves the identity. The two conventions have the same growing-order estimates in the interior. Their numerical agreement under this change does not establish which computation produced the original tables.
+Indeed the prefix and suffix sets in the second identity agree. Removing $\varepsilon$ changes only the row of the empty prefix. Its old row remains present at the least letter. Its new row contains the least letter and excludes $\varepsilon$, whereas every nonempty prefix has an empty row or accepts $\varepsilon$. This proves the identity. The [formal identity](../../lean/StreamConvention.lean) gives the same growth estimates under the two conventions in the interior. Their numerical agreement under this change does not establish which computation produced the original tables.
 
 [The finite checker](verify.py) generates every word up to each horizon, retaining the lexicographically first word for each complete signature. It counts continuation sets both by explicit splitting of words and by recursively assigning identical labels to equal truncated subtrees. The tests also check the second convention. These calculations are independent of the universal bounds.

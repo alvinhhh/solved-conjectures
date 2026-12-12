@@ -1,10 +1,10 @@
 # Automaticity of binomial representatives
 
-[Catalogue](../../README.md) · [Order two and the sample tables](PROOF.md) · [Higher orders](HIGHER.md) · [Cubic bound](CUBIC.md) · [Finite counting proof](EXACT.md) · [Formal theorems](../../lean/RowsBounds.lean) · [Finite checks](verify.py)
+[Catalogue](../../README.md) · [Order two and the sample tables](PROOF.md) · [All higher orders](STREAM.md) · [Entropy proof](HIGHER.md) · [Cubic bound](CUBIC.md) · [Finite counting proof](EXACT.md) · [State bounds](../../lean/StreamMinimum.lean) · [Finite checks](verify.py)
 
-**🟡 Partial Lean · Unrefereed · 12 December 2026 UTC**
+**✅ Fully Lean verified · Unrefereed · 12 December 2026 UTC**
 
-Lean verifies the quintic lower bounds at order two for every alphabet of size at least three and the deterministic upper bounds at every positive order. At order three it also verifies the cubic lower bound over every finite ordered alphabet with at least two letters. Both named examples now have upper and lower bounds in Lean. The general higher-order estimate still uses a written construction.
+Lean proves the state and row estimates below, including the general bound for every fixed order $k\ge3$ and alphabet size $q\ge2$. The general higher-order lower bound also applies to nondeterministic automata tested only at the last length. The [rounded-position proof](STREAM.md) gives the construction and all constants.
 
 ## Question
 
@@ -43,7 +43,7 @@ At higher orders, rounded polynomial positions give many words uniquely determin
 
 ## Earlier work
 
-The row lower-bound method is already in the question. For background on automaticity see [Shallit and Breitbart](https://www.sciencedirect.com/science/article/pii/S002200009690046X). [Lejeune, Rigo and Rosenfeld, Proposition 13](https://arxiv.org/pdf/2001.11732v1#page=10) give the order-two class growth $\Theta(n^{q^2-1})$ at fixed length. [Nilforoushan and Parvaresh, Theorems 6.2 and 7.12](https://arxiv.org/pdf/2609.23106#page=12) recover this and prove growth $\Theta(n^9)$ for binary order three. These results cover the counting part of the two upper bounds. A count of different classes need not give that many different rows. [Angal et al., Theorem 1.2](https://arxiv.org/pdf/2610.41110v1#page=3) prove a reconstruction theorem for exact polynomial supports. The [higher-order proof](HIGHER.md) uses their moment argument with rounding.
+The row lower-bound method is already in the question. For background on automaticity see [Shallit and Breitbart](https://www.sciencedirect.com/science/article/pii/S002200009690046X). [Lejeune, Rigo and Rosenfeld, Proposition 13](https://arxiv.org/pdf/2001.11732v1#page=10) give the order-two class growth $\Theta(n^{q^2-1})$ at fixed length. [Nilforoushan and Parvaresh, Theorems 6.2 and 7.12](https://arxiv.org/pdf/2609.23106#page=12) recover this and prove growth $\Theta(n^9)$ for binary order three. These results cover the counting part of the two upper bounds. A count of different classes need not give that many different rows. [Angal et al., Theorem 1.2](https://arxiv.org/pdf/2610.41110v1#page=3) prove a reconstruction theorem for exact polynomial supports. The [rounded-position proof](STREAM.md) uses their moment argument with rounding.
 
 Searches of the original manuscripts, citing work, preprints and public solution repositories through 12 December 2026 UTC found no prior bounds matching the distinguishable families or the entropy estimate. Citation indexes and repository searches have incomplete coverage. No priority claim is made for class counting, polynomial-support reconstruction or standard automata methods.
 
@@ -55,12 +55,14 @@ Searches of the original manuscripts, citing work, preprints and public solution
 - [RowsMachine](../../lean/RowsMachine.lean) gives a deterministic automaton for every nonempty finite ordered alphabet, positive order and horizon, including horizon zero. `machine_correct` proves agreement through the horizon. `row_upper` and `state_upper` use [the product bound](../../lean/RowsProfiles.lean) of §7.
 - `ternary_row_upper` and `ternary_state_upper` use [two letter counts and three pair counts](../../lean/RowsFixed.lean). [RowsBinary](../../lean/RowsBinary.lean) proves `binary_row_upper` and `binary_state_upper` from the counts of $0,01,001,011$ at fixed length.
 - [CubicAnswer](../../lean/CubicAnswer.lean) proves the order-three lower bounds for rows, deterministic and nondeterministic automata, and a layer of a graph. The [construction](CUBIC.md) uses a common cut. The formal inclusion hypotheses for the general language variant apply to every word of the chosen length.
-- [WeightedAnswer](../../lean/WeightedAnswer.lean) proves the finite reduction for rows and both types of automaton from a family of samples satisfying the stated bounds. The [finite counting proof](EXACT.md) constructs the samples for general orders in writing.
+- [WeightedAnswer](../../lean/WeightedAnswer.lean) proves the finite reduction for rows and both types of automaton from a family of samples satisfying the stated bounds. [StreamAnswer](../../lean/StreamAnswer.lean) supplies the samples with no remaining existence hypothesis and proves the finite bounds for all higher orders.
+- [`Stream.higher_orders`](../../lean/StreamMinimum.lean) takes the minimum over all correct deterministic automata. The state and row lower bounds have a common positive constant and cutoff. [`Stream.polynomial`](../../lean/StreamPolynomial.lean) proves the row, NFA and reachable layer width estimates for languages containing all singleton classes and having polynomially many words per length.
+- [`Stream.shorter_shift`](../../lean/StreamConvention.lean) proves the general identity for the second table convention. The numerical tables are reproduced separately by the finite checker.
 
-The combined check covers 62 modules and 202 named declarations. The pinned build uses Lean 4.35.0 with [these dependencies](../../lean/lake-manifest.json) and permits only `propext`, `Classical.choice` and `Quot.sound`. Follow the [setup instructions](../../lean/README.md) and run from the Lean directory
+The combined check covers 101 modules and 420 named declarations. The pinned build uses Lean 4.35.0 with [these dependencies](../../lean/lake-manifest.json) and permits only `propext`, `Classical.choice` and `Quot.sound`. Follow the [setup instructions](../../lean/README.md) and run from the Lean directory
 
 ```sh
-lake env python3 -B check.py RowsBounds CubicAnswer WeightedAnswer
+lake env python3 -B check.py RowsBounds CubicAnswer StreamPolynomial StreamConvention
 ```
 
 From this result directory run
@@ -69,6 +71,9 @@ From this result directory run
 python3 -B verify.py
 python3 -B check_cubic.py
 python3 -B check_weighted.py
+python3 -B check_stream.py
 ```
 
-The first script checks every binary word through length 15 and every ternary word through length 9, computes the two tables in two ways and tests the constructions at finite parameters. It also checks padded automata and ordered subalphabets by enumerating scattered positions at orders one through four. The universal estimates do not depend on these computations. The all-orders asymptotic lower bound, the binary-only inclusion variant for the cubic construction, the separate order-two singleton argument and the alternative table convention remain written. The other two scripts test the cubic family and the finite counting inequalities.
+The first script checks every binary word through length 15 and every ternary word through length 9, computes the two tables in two ways and tests the constructions at finite parameters. It also checks padded automata and ordered subalphabets by enumerating scattered positions at orders one through four. The universal estimates do not depend on these computations. The remaining scripts check the cubic family, the finite counting inequalities, and the rounded rank grid. The grid checker compares 13,600 parameter arrays with 9,900 ambient words in four small cases.
+
+The entropy proof and the grid with different constants in [the finite alternative](EXACT.md) are separate written proofs. The binary-only inclusion variant of the cubic construction, the additional order-two singleton and nondeterministic estimates in §§5–6 of [the ternary proof](PROOF.md), and the discussion of possible table conventions are supplements. The general estimates above use the [Lean construction](STREAM.md).
