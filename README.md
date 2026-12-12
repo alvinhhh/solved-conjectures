@@ -14,6 +14,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Dailly–Moncel–Parreau on path periods](results/attachment-periods/) | No. One nine-vertex path with a growing arm doubles the least period from 8 to 16. | [✅](lean/Periods.lean) | [Proof](results/attachment-periods/PROOF.md) |
 | [Chandak–Goel–Peters on completing equal shares](results/temporal-mes/) | No. Every completion of a forced seven-round prefix violates even JR. | [✅](lean/MES.lean) | [Proof](results/temporal-mes/PROOF.md) |
 | [Dailly’s fixed-size subtraction on trees](results/fixed-size-trees/) | Yes for every positive move size. All maximal plays have the same length. | [✅](lean/FixedTree.lean) | [Proof](results/fixed-size-trees/PROOF.md) |
+| [Neighborhood grids · Conjecture 5.11](results/neighborhood-grid-uniqueness/) | The proposed three-column grid has a unique stable placement at every height. | [✅](lean/GridUnique.lean) | [Proof](results/neighborhood-grid-uniqueness/PROOF.md) |
 
 ## Verification
 
