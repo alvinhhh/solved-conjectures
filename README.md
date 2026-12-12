@@ -2,6 +2,12 @@
 
 Original, unrefereed proofs and counterexamples. Each entry links to the question, the complete argument, the closest prior work located, and instructions for reproducing its checks.
 
+<!-- catalogue-counter:start -->
+| Original entries | Verification | Excluded | Repository-wide Lean audit |
+| :---: | :---: | :---: | :---: |
+| **19** | 19 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 116 [modules](lean/README.md) · 855 [declarations](lean/proofs.json) |
+<!-- catalogue-counter:end -->
+
 ## Catalogue
 
 | Problem | Answer | Verification | Proof |
@@ -24,6 +30,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Rupnik Poklukar on maximizing tree diameters](results/inverse-diameters/) | For exact maximum degree $\Delta\ge4$, at most nine final scores determine all maximizing diameters, including ties. | [✅](lean/InverseSelection.lean) | [Proof](results/inverse-diameters/PROOF.md) |
 | [Brower et al. on the frequency of tasty and bland gluings](results/gluing-frequencies/) | The limiting proportions for ordered presentations follow from the maximum gaps, blandness and extreme generators of the two factors. | [✅](lean/GlueGeneral.lean) | [Proof](results/gluing-frequencies/PROOF.md) |
 | [Johnson–Steinerberger on optimal transport](results/transport-degree/) | Under the rectangle cost condition, the largest possible source degree is $\lceil n/m\rceil + m-2$ for $2\le m\le n$, allowing tied optima. | [✅](lean/TransportExact.lean) | [Proof](results/transport-degree/PROOF.md) |
+| [Kroer–Peters on first-order methods for capped public goods](results/capped-dynamics/) | Explicit updates keep the reported allocation feasible and converge in both funding and personalized prices to a Lindahl equilibrium. | [✅](lean/CappedDynamics.lean) | [Proof](results/capped-dynamics/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
