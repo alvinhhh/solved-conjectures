@@ -57,5 +57,9 @@
   "WordRelabel": ["WordSupremum.transport"],
   "WordSupremum": ["WordSupremum.inner_supremum", "WordSupremum.problem_two", "WordSupremum.F_exact", "WordSupremum.upper_F_exact", "WordSupremum.exact_for_alphabets"],
   "WordZone": ["WordsLower.single"],
-  "CappedUtilities": ["CapProgram.fund_mid", "CapProgram.spend_mid", "CapProgram.Feasible.mid", "CapProgram.Feasible.entry_le", "CapProgram.Feasible.fund_nonneg", "CapProgram.optimal_mid", "CapProgram.col_gain", "CapProgram.Optimal.exhaust", "CapProgram.Optimal.transfer", "CapProgram.changed_interior", "CapProgram.Optimal.pays", "CapProgram.cross", "CapProgram.unchanged", "CapProgram.conversion", "CapProgram.utility_unique", "CapProgram.Admissible.fund_le_total", "CapProgram.admissible_iff", "CapProgram.Solves.optimal", "CapProgram.unique_utilities"]
+  "CappedUtilities": ["CapProgram.fund_mid", "CapProgram.spend_mid", "CapProgram.Feasible.mid", "CapProgram.Feasible.entry_le", "CapProgram.Feasible.fund_nonneg", "CapProgram.optimal_mid", "CapProgram.col_gain", "CapProgram.Optimal.exhaust", "CapProgram.Optimal.transfer", "CapProgram.changed_interior", "CapProgram.Optimal.pays", "CapProgram.cross", "CapProgram.unchanged", "CapProgram.conversion", "CapProgram.utility_unique", "CapProgram.Admissible.fund_le_total", "CapProgram.admissible_iff", "CapProgram.Solves.optimal", "CapProgram.unique_utilities"],
+  "Fiber": ["BKKP73.symbolic"],
+  "Sound": ["BKKP73.dotL", "BKKP73.dotR", "BKKP73.pickAdd", "BKKP73.dotPick", "BKKP73.plug_act", "BKKP73.eval_act", "BKKP73.unbox", "BKKP73.preserved"],
+  "Loop": ["BKKP73.addcancel", "BKKP73.addcomm", "BKKP73.wCancel", "BKKP73.bit1", "BKKP73.bit2", "BKKP73.reversed", "BKKP73.undo", "BKKP73.solve", "BKKP73.units", "BKKP73.laws", "BKKP73.inverses", "BKKP73.witness", "BKKP73.failure"],
+  "Universal": ["BKKP73.bijective", "BKKP73.universal", "BKKP73.problem73"]
 }
