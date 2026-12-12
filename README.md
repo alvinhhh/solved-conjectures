@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **60** | 54 ✅ · 0 🟢 · 6 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 626 [modules](lean/README.md) · 3692 [declarations](lean/proofs.json) |
+| **61** | 55 ✅ · 0 🟢 · 6 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 631 [modules](lean/README.md) · 3758 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -74,6 +74,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The one-exchange question of Micha, Panda and Varsamis (§7)](results/one-exchange/) | One exchange suffices for constant-factor fairness under insertions. With one exchange per atomic replacement, the worst-case factor is unbounded. | [🟡](lean/InsertionBound.lean) | [Proof](results/one-exchange/PROOF.md) |
 | [Lejeune, Rigo and Rosenfeld’s question on automaticity of binomial representatives (§6)](results/binomial-automaticity/) | State lower bounds grow at least as the fifth power of the length for ternary order two and the third power for binary order three. Both examples have polynomial upper bounds. | [🟡](lean/RowsAnswer.lean) | [Proof](results/binomial-automaticity/PROOF.md) |
 | [Li and Song’s research direction on distinct rational powers (§6)](results/rational-power-factors/) | The largest number of distinct rational powers in a length-$n$ word is $(\varphi/14)n^2+O(n)$ for every alphabet of size at least two, where $\varphi$ is the golden ratio. | [🟡](lean/PowerAnswer.lean) | [Proof](results/rational-power-factors/PROOF.md) |
+| [Piciu, Dan and Chirteș’s open problem on residuated lattices (p. 217)](results/residuated-identities/) | The converse of Theorem 3 fails in a known six-element algebra. Six is the minimum, and all minimum witnesses are isomorphic. | [✅](lean/ResiduatedAnswer.lean) | [Proof](results/residuated-identities/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
