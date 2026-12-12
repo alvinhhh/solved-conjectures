@@ -1,10 +1,10 @@
 # Automaticity of binomial representatives
 
-[Catalogue](../../README.md) · [Order two and the sample tables](PROOF.md) · [Higher orders](HIGHER.md) · [Formal theorems](../../lean/RowsBounds.lean) · [Finite checks](verify.py)
+[Catalogue](../../README.md) · [Order two and the sample tables](PROOF.md) · [Higher orders](HIGHER.md) · [Cubic bound](CUBIC.md) · [Finite counting proof](EXACT.md) · [Formal theorems](../../lean/RowsBounds.lean) · [Finite checks](verify.py)
 
 **🟡 Partial Lean · Unrefereed · 12 December 2026 UTC**
 
-Lean verifies the quintic lower bounds at order two for every alphabet of size at least three and the deterministic upper bounds at every positive order. The higher-order lower bounds, including the binary cubic estimate, have written proofs.
+Lean verifies the quintic lower bounds at order two for every alphabet of size at least three and the deterministic upper bounds at every positive order. At order three it also verifies the cubic lower bound over every finite ordered alphabet with at least two letters. Both named examples now have upper and lower bounds in Lean. The general higher-order estimate still uses a written construction.
 
 ## Question
 
@@ -19,11 +19,11 @@ For the two examples we obtain
 $$
 \begin{aligned}
 (q,k)=(3,2)&:\qquad \lfloor H/204\rfloor^5\le D_L(H)\le1+(H+1)^2(H^2+1)^3 &&(H\ge612),\\
-(q,k)=(2,3)&:\qquad cH^3\le D_L(H)\le1+(H+1)(H^2+1)(H^3+1)^2 .
+(q,k)=(2,3)&:\qquad \frac{H^3}{128\cdot160^3}\le D_L(H)\le1+(H+1)(H^2+1)(H^3+1)^2 &&(H\ge323).
 \end{aligned}
 $$
 
-The second line holds for some $c>0$ and all sufficiently large $H$. More generally the quintic lower bound holds for every $q\ge3$ at order two. For every fixed $q\ge2$ and $k\ge3$ we prove
+The [cubic lower bound](CUBIC.md) also holds at order three for larger alphabets, for the language of words alone in their classes, and even for nondeterministic automata tested only at length $H$. The quintic lower bound holds for every $q\ge3$ at order two. For every fixed $q\ge2$ and $k\ge3$ we prove
 
 $$
 D_L(H)=\Omega_{k,q}\left(
@@ -54,19 +54,21 @@ Searches of the original manuscripts, citing work, preprints and public solution
 - `quintic` and `state_lower` prove the order-two lower bounds for every finite linear order with at least three letters. [RowsRestriction](../../lean/RowsRestriction.lean) proves that every increasing embedding preserves the least-representative test at any positive order.
 - [RowsMachine](../../lean/RowsMachine.lean) gives a deterministic automaton for every nonempty finite ordered alphabet, positive order and horizon, including horizon zero. `machine_correct` proves agreement through the horizon. `row_upper` and `state_upper` use [the product bound](../../lean/RowsProfiles.lean) of §7.
 - `ternary_row_upper` and `ternary_state_upper` use [two letter counts and three pair counts](../../lean/RowsFixed.lean). [RowsBinary](../../lean/RowsBinary.lean) proves `binary_row_upper` and `binary_state_upper` from the counts of $0,01,001,011$ at fixed length.
+- [CubicAnswer](../../lean/CubicAnswer.lean) proves the order-three lower bounds for rows, deterministic and nondeterministic automata, and a layer of a graph. The [construction](CUBIC.md) uses a common cut. The formal inclusion hypotheses for the general language variant apply to every word of the chosen length.
+- [WeightedAnswer](../../lean/WeightedAnswer.lean) proves the finite reduction for rows and both types of automaton from a family of samples satisfying the stated bounds. The [finite counting proof](EXACT.md) constructs the samples for general orders in writing.
 
-The pinned build uses Lean 4.35.0 with [these dependencies](../../lean/lake-manifest.json) and permits only `propext`, `Classical.choice` and `Quot.sound`. Follow the [setup instructions](../../lean/README.md) and run from the Lean directory
+The combined check covers 62 modules and 202 named declarations. The pinned build uses Lean 4.35.0 with [these dependencies](../../lean/lake-manifest.json) and permits only `propext`, `Classical.choice` and `Quot.sound`. Follow the [setup instructions](../../lean/README.md) and run from the Lean directory
 
 ```sh
-lake env python3 -B check.py RowsBounds
+lake env python3 -B check.py RowsBounds CubicAnswer WeightedAnswer
 ```
 
 From this result directory run
 
 ```sh
 python3 -B verify.py
+python3 -B check_cubic.py
+python3 -B check_weighted.py
 ```
 
-The script checks every binary word through length 15 and every ternary word through length 9, computes the two tables in two ways and tests the constructions at finite parameters. It also checks padded automata and ordered subalphabets by enumerating scattered positions at orders one through four. The universal estimates do not depend on these computations. The higher-order lower bounds, supplementary singleton and nondeterministic estimates, and alternative table convention remain outside the formalization.
-
-AI systems derived and checked the estimates and formalized the deterministic upper bounds and the order-two lower bounds.
+The first script checks every binary word through length 15 and every ternary word through length 9, computes the two tables in two ways and tests the constructions at finite parameters. It also checks padded automata and ordered subalphabets by enumerating scattered positions at orders one through four. The universal estimates do not depend on these computations. The all-orders asymptotic lower bound, the binary-only inclusion variant for the cubic construction, the separate order-two singleton argument and the alternative table convention remain written. The other two scripts test the cubic family and the finite counting inequalities.
