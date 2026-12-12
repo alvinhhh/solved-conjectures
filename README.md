@@ -7,7 +7,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | Problem | Answer | Verification | Proof |
 | --- | --- | :---: | --- |
 | [Wang’s balanced spider threshold](results/wang-spider-threshold/) | For every $p\ge5$, the last tie occurs at $p\lfloor(p-2)^2/4\rfloor+2$. | ⬜ | [Proof](results/wang-spider-threshold/PROOF.md) |
-| [Foster–Saarela–Vanhatalo’s linear growth conjecture](results/mapped-critical-exponent/) | The supremum satisfies $F(n)=2n+O(1)$. | ⬜ | [Proof](results/mapped-critical-exponent/PROOF.md) |
+| [Foster–Saarela–Vanhatalo on mapped exponents](results/mapped-critical-exponent/) | The exact supremum is $F(n)=2n-2$ for every $n\ge2$. | ⬜ | [Proof](results/mapped-critical-exponent/PROOF.md) |
 | [Baxter–Shattuck’s vincular patterns](results/vincular-wilf/) | The four avoidance classes are equinumerous. Two legal insertion statistics have the same distribution. | ⬜ | [Proof](results/vincular-wilf/PROOF.md) |
 | [Optimal binary linear sketches](results/binary-linear-sketches/) | Sharp compressed limit and a finite classification of when a best sketch exists. | ⬜ | [Proof](results/binary-linear-sketches/PROOF.md) |
 | [Lee–O’Neill–Van Over on restoring generators](results/restoring-generators/) | No. Restoring 34 removes the length set $\{4\}$ from an otherwise unchanged system. | [✅](lean/Omissions.lean) | [Proof](results/restoring-generators/PROOF.md) |

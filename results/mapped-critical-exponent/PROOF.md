@@ -1,84 +1,151 @@
-# A linear bound with sharp leading coefficient for the mapped asymptotic critical exponent
+# The exact mapped asymptotic critical exponent ratio
 
 [Result and references](README.md) · 11 December 2026 · Unrefereed
 
-Eva Foster, Aleksi Saarela and Aleksi Vanhatalo, [Mapped Exponent and Asymptotic Critical Exponent of Words](https://arxiv.org/pdf/2506.04091v2), §4, p. 25, Open problem 2, ask for the supremum below and conjecture linear growth. We prove the conjectured asymptotic growth and determine its leading coefficient. The exact value for general alphabet size remains undetermined here.
+Eva Foster, Aleksi Saarela and Aleksi Vanhatalo ask for the following supremum in [*Mapped Exponent and Asymptotic Critical Exponent of Words*, Open problem 2, p. 25](https://arxiv.org/pdf/2506.04091v2#page=25).
 
-For a nonempty finite word let its exponent be length divided by least period. For a right-infinite word let $A(w)$ be the limsup, over lengths tending to infinity, of the largest exponent of a factor of that length. Over an alphabet of size $n\ge2$ put
+The exponent of a nonempty finite word is its length divided by its least positive period. A period need not divide the length. For a right-infinite word $w$ let $A(w)$ be the limsup, over lengths tending to infinity, of the largest exponent of a contiguous factor of that length. Fix a source alphabet of size $n\ge2$ and a finite target alphabet with at least two letters. Write $h$ for an injective free monoid morphism, with injectivity required on finite words. Then
+
 $$
-F(n)=\sup_{w:A(w)<\infty}\frac{\sup_h A(h(w))}{A(w)},
+\boxed{F(n)=\sup_{w:A(w)<\infty}\frac{\sup_h A(h(w))}{A(w)}=2n-2.}
 $$
-where $h$ ranges over injective free monoid morphisms to a fixed finite alphabet with at least two letters. The notation in the source is $\mathrm{ACE}$ and $\mathrm{ACE}_I$. For each fixed morphism the length limsup is taken first. No recurrence or frequency hypothesis is imposed. Then
+
+The source uses $\mathrm{ACE}$ for $A$ and $\mathrm{ACE}_I$ for the inner supremum. The length limsup is taken with the morphism fixed. We prove an upper bound for each word and morphism, then construct ratios approaching it. We make no assertion that the supremum is attained.
+
+## 1. The upper bound
+
+### A tiling lemma
+
+Let $X$ consist of $n$ nonempty words over an ordered finite alphabet. In a bi-infinite output word mark $q\ge1$ labelled tilings by $X$. Each tiling partitions all integer positions into consecutive copies of tiles in $X$. Tracks may coincide. Encode a tiling by the identity of the covering tile and the offset of each symbol in it, starting with offset zero.
+
+Consider a nonempty closed family of these decorated words invariant under every integer shift. Use the product topology on the finite symbols and tile records. Suppose that
+
+* at each position of each point, at most $c$ tracks have a tile starting there, counted with multiplicity, and
+* no output has a periodic right tail.
+
+Then $q\le(n-1)c$.
+
+**Proof.** The family is compact. Take its lexicographically greatest output ray $W$ starting at zero. Also take the greatest such ray $B$ subject to at least one track having a tile starting at zero. The second condition is closed and attainable by shifting. Both greatest rays exist by successively choosing the greatest possible next symbol in nested nonempty compact sets. They may come from different decorated words.
+
+For each used tile $X_i$ let $D_i$ be the greatest ray immediately after an occurrence of this tile in any track. This maximum exists by the same argument. For a fixed offset $s$ in $X_i$, the greatest ray starting at that offset is $X_i[s:]D_i$, where the suffix includes the symbol at $s$. Indeed, the occurrence attaining $D_i$ can be shifted to place the offset at zero.
+
+Now look at a point attaining $W$. **Every** tile $X_i$ covering the symbol at zero has continuation $D_i$, since a larger continuation would give a larger ray from the same offset. If the same tile covered zero at two offsets $s<t$, then $W=X_i[s:t]W$. This makes $W$ periodic, since the intervening word is nonempty. Equal offsets put tile starts at the same position, so each type covers zero on at most $c$ tracks.
+
+Suppose $q>(n-1)c$. Every tile type must then occur at zero. Split each at its unique covering offset as $X_i=L_iR_i$, where $R_i$ includes the symbol at zero. We have
+
 $$
-\boxed{2n-3\le F(n)\le 2n},\qquad \lim_{n\to\infty}F(n)/n=2.
+W=R_iD_i,\qquad X_iD_i=L_iW.
 $$
-The source's Theorems 3.11 and 3.13 give a quadratic upper bound and a lower bound of $n/2$ for even $n$. The upper and lower estimates below are independent. For $n=2$, Theorem 3.19 gives an upper bound of two on the ratio. Theorem 3.22 with integer parameter one gives ratios at least $(2-\delta)/(1+\lambda)$ for arbitrarily small positive $\delta,\lambda$, so $F(2)=2$ is already known.
 
-## 1. Upper bound
+In a point realizing $B$ choose a track with a boundary at zero. Let $X_j$ be the tile immediately before it and $X_k$ the one starting there. Then
 
-Fix an injective morphism $h$, let $M=\max_a |h(a)|$, and write $A=A(w)<\infty$. Every image is nonempty. Mark the cuts between successive letter images in $h(w)$.
-
-**A bounded-period observation.** Arbitrarily long factors of bounded least period cannot occur in $h(w)$. Indeed, for a periodic interval of period $p$, classify the cuts in the interval by their residue modulo $p$. Between consecutive cuts of one residue, the source blocks have images that are positive integer powers of the same length-$p$ word. These images commute, so injectivity implies the source blocks commute pairwise. Hence they are powers of a common nonempty word. To see this, fix one block $D$. Every nonempty word commuting with $D$ is a prefix of the infinite repetition of $D$, by commuting it past enough copies. A shortest nonempty word commuting with $D$ thus prefixes every other one. Cancelling this prefix leaves a word still commuting with $D$. Iteration gives the assertion. With $r\ge2$ such cuts their concatenation has exponent at least $r-1$. If $p$ stays bounded and interval length diverges, some residue has unboundedly many cuts since successive cuts have distance at most $M$. This contradicts finite $A$. This also proves the observation for any sequence of subintervals with lengths tending to infinity. Compare the source's Lemma 3.4.
-
-Set $B=n(\lfloor A\rfloor+1)$. Suppose $A(h(w))>B$. There are factors of lengths $L\to\infty$ and least periods $p$ with $L>(B+\delta)p$ for a fixed $0<\delta<1$. By the observation $p\to\infty$. The prefix of length $\lfloor\delta p\rfloor$ occurs at offsets $0,p,\ldots,Bp$ in each such factor. Trim $M$ letters from both ends of each of these identical windows, leaving copies of a word $v$. The least period of $v$ eventually exceeds $M$.
-
-By the [critical factorization theorem](https://igm.univ-mlv.fr/~berstel/Mps/Travaux/A/1983-2CriticalFactLothaire.pdf), Lothaire, Ch. 8, Thm. 8.2.1, there is an internal cut of $v$ whose shortest cross factor has length equal to its least period. A cross factor is a nonempty word suffix-comparable with the part on the left and prefix-comparable with the part on the right. Thus no cross factor at this cut has length at most $M$.
-
-The use of a critical position to distinguish coverings is classical (Lothaire §8.3, Theorem 8.3.1 and Lemma 8.3.2, also Foster–Saarela–Vanhatalo, Theorem 3.7). We will collect all the aligned starts simultaneously.
-
-At this cut in each copy, record the source letter whose image covers the first symbol to the right, and the offset of the cut from the beginning of that image. **Equal letters force equal offsets.** In fact, if the same image $H$ occurs at offsets $s<t$, the nonempty segment $H[s:t]$ (zero-based, end excluded) is immediately to the right of the cut in the first copy and immediately to its left in the second. The untrimmed windows agree and have the necessary margins. That segment is a cross factor even if it extends past an edge of $v$, a contradiction.
-
-Of $B+1$ recorded letters at least $\lfloor A\rfloor+2$ are equal. Their tile starts are cuts inside the periodic factor, all congruent modulo $p$. Applying the commuting-block argument to these cuts gives a source factor of exponent at least $\lfloor A\rfloor+1$, of length at least $p/M\to\infty$. This contradicts $A$. We have proved
 $$
-A(h(w))\le n(\lfloor A(w)\rfloor+1).
+B\le D_j\le B,\qquad B\le X_kD_k\le B.
 $$
-Since $A\ge1$, taking suprema gives $F(n)\le 2n$. The bound is uniform in $h$ even though the window length at which the argument applies depends on $h$.
 
-## 2. Lower bound
+In each chain the first inequality follows by using the chosen occurrence, and the second holds because the middle ray is attained at a tile boundary. Consequently $W=R_j B=R_jL_k W$, again impossible since $R_j$ is nonempty. This proves the lemma.
 
-For $n=2$ even a renaming into two target symbols gives the required lower bound one. Otherwise let $d=n-1\ge2$ and choose an arbitrary positive integer $T$. Use letters $x,y_0,\ldots,y_{d-1}$ and the binary morphism
-$$
-h(x)=a^d,\qquad h(y_i)=a^i b a^{d-1-i+dT\,\mathbf1_{i\ne0}}.
-$$
-It is injective. The length of the initial run of $a$'s before the first $b$, divided by $d$, gives the number of leading $x$'s as quotient and the index $i$ as remainder. Remove these letters' complete images and repeat. A remaining unary tail decodes uniquely.
+### Long factors and natural cuts
 
-Choose a binary infinite sequence $u$ with $A(u)=1$ by [Cassaigne, Theorem 2.4](https://www.numdam.org/article/ITA_2008__42_4_701_0.pdf), also the source's Theorem 3.12. Split it into successive chunks $U_j$ of lengths $j=1,2,\ldots$. Form the source word $w_T$ by concatenating stages in increasing order of $j$. Stage $j$ consists of $2d-1$ blocks with indices
-$$
-1,2,\ldots,d-1,0,1,2,\ldots,d-1.
-$$
-For each index $i$, encode the bits $e$ of $U_j$ in order by
-$$
-y_i x^{e+T\,\mathbf1_{i=0}}.
-$$
-Append one extra $x$ at the end of **each** block of index $d-1$. Call the $y_i$ letters markers.
+Fix $w,h$ and put $k=\lfloor A(w)\rfloor$, $c=k+1$ and $M=\max_a |h(a)|$. The $n$ images of letters are nonempty and distinct by injectivity. They tile $h(w)$ and we mark their starts as natural cuts.
 
-For $Q_j=(\prod_{e\text{ in }U_j} b a^{d-1+dT+de})a$ (product in reading order), the image of stage $j$ is exactly
+In a half-open factor interval of period $p$, allow cuts at either endpoint. Choose $r\ge2$ cuts congruent modulo $p$ and list them in order. The image blocks between successive chosen cuts are positive powers of the same length-$p$ word. Thus they commute pairwise. By injectivity the source blocks commute pairwise as well, so they are positive powers of a common word.
+
+For detail, fix the first source block $v$. Every nonempty word commuting with $v$ prefixes $v^\omega$, by commuting it past sufficiently many copies. Choose a shortest nonempty word among **all** words commuting with $v$. It prefixes every other such word. Cancelling this prefix leaves a word still commuting with $v$. Iteration proves the assertion.
+
+The concatenated source factor has exponent at least $r-1$ and length at least $(r-1)p/M$. Two consequences follow.
+
+1. Arbitrarily long image factors of bounded period are impossible. The number of cuts would tend to infinity, so one residue would support arbitrarily many of them. This contradicts finite $A(w)$.
+2. For every sufficiently large $p$, each residue contains at most $c$ cuts. Otherwise $c+1$ cuts would give arbitrarily long source factors of exponent at least $c>A(w)$.
+
+### Passing to two-sided tilings
+
+Put $b=(n-1)c$. If $A(h(w))>b$, choose $0<\delta<1$ with $b+\delta<A(h(w))$. Take image factors of lengths tending to infinity with least periods $p$ and lengths at least $(b+\delta)p$. The first consequence forces $p\to\infty$.
+
+At offsets $0,p,\ldots,bp$ in each factor, take the $b+1$ identical windows of length $\lfloor\delta p\rfloor$. On every window retain the actual tiling, including tile identities and offsets for fragments at the ends. At a given relative coordinate the marked cuts are distinct absolute cuts of one residue, so at most $c$ tracks have a boundary there for all sufficiently large $p$.
+
+Center these decorated windows. Pass to a subsequence constant on each fixed central interval by diagonal extraction. This gives one bi-infinite output with $b+1$ tilings. Validity of the tile records and the boundary multiplicity bound depend on finitely many adjacent coordinates, so they hold both in this limit and throughout the closure of its two-sided shift orbit.
+
+Every finite output factor in this closure occurs in $h(w)$, first by the definition of closure and then by stabilization on finite intervals. A periodic right tail would therefore give arbitrarily long image factors with a fixed period. This is excluded above. The tiling lemma now gives $b+1\le(n-1)c=b$, a contradiction.
+
+We have proved
+
 $$
-a Q_j^{2d-1}.
+ A(h(w))\le (n-1)(\lfloor A(w)\rfloor+1).
 $$
-Indeed, the trailing run after the $b$ for bit $e$ has length $d-1+dT+de-i$ before any extra $x$. Within a block the next marker contributes $i$ leading $a$'s. At a block change this contribution increases by one, with the extra $x$ compensating the wrap from $d-1$ to zero. The final extra $x$ gives the same total for the last gap, and the first marker contributes one leading $a$. This proves $A(h(w_T))\ge 2d-1$.
 
-### Bounding the input exponent
+Since $A(w)\ge1$, taking the two suprema gives $F(n)\le2(n-1)$.
 
-For $p\ge1$ let $R(p)$ be the maximum length of equal factors of $u$ starting at distinct positions at distance at most $p$, allowing length zero. Then $R(p)$ is finite and $R(p)=o(p)$. Indeed a match of length $m$ at distance $q$ gives a factor of length $m+q$ and period $q$. Unbounded matches at bounded $q$, or $m\ge\epsilon p$ along unbounded $p$ with $q\le p$, contradict $A(u)=1$.
+## 2. The lower bound
 
-Consider a match of length $m$ in $w_T$ at positive distance $p$, with overlaps allowed. The two matched intervals have identical marker lists, including all indices and relative positions.
+### Code and stages
 
-* Neither interval can meet markers $y_0$ from two different stages. Otherwise it contains the last $y_0$ of a stage $j$ and first $y_0$ of stage $j+1$. The positive number of intervening nonzero markers is $(d-1)(2j+1)$, unique to that transition. The translated pair would therefore be the identical pair, impossible at positive distance.
-* Consequently each interval meets markers in at most three stages. Four stages would contain two complete middle stages. Split the matched marker lists at every block boundary of either list. There are at most $6(2d-1)$ pieces. In each piece, the two runs have the same index $i$ and correspond to consecutive bit positions of $u$. Discard the last marker of each piece for the comparison of bits. For every other marker the number of $x$'s up to the next marker gives its bit after subtracting $T\mathbf1_{i=0}$. No end correction affects this comparison.
-* For a piece starting at **distinct** bit positions, their distance in $u$ is at most $p$. Within one stage this holds within the same block by counting markers. In distinct blocks of the same index in one stage the entire zero block intervenes, so $p\ge Tj$ while the bit distance is below $j$. Across stages $j<k$, count the remaining markers from the first position through its block end, at least one full block for every intermediate stage, and the markers preceding the second position in its block. Their total is at least the forward distance in $u$ and at most $p$. Thus each such piece has at most $R(p)+1$ markers.
-* A piece starting at **identical** bit positions must compare the two copies of a nonzero index in a single stage $j$. The full zero block lies between them, so $p\ge Tj$ and the piece has at most $j\le p/T$ markers. These markers have at most two following $x$'s apiece, even with the correction.
+Put $d=n-1\ge1$. Choose an integer $K\ge3$ and set $T=K^3$. Write $B=b^T$ for a block of the output letter $b$. Use the following morphism into a binary alphabet, which embeds into any allowed target.
 
-The first interval has at most $T+2$ initial $x$'s and every marker has at most $T+2$ following $x$'s. Consequently
 $$
-m\le T+2+6(2d-1)\left[(T+3)(R(p)+1)+3p/T\right].
+h(x)=a,\qquad h(z)=B^d,\qquad
+h(y_i)=B^i a^T B^{d-i}\quad(1\le i<d).
 $$
-This also bounds matches for each fixed $p$. For factors with lengths tending to infinity their least periods $p$ therefore tend to infinity. Using $m=L-p$ for length $L$ and then taking a limsup for fixed $d,T$ proves
-$$
-A(w_T)\le 1+18(2d-1)/T.
-$$
-For each fixed $d,T$ this gives $F(n)\ge (2d-1)/(1+18(2d-1)/T)$. Letting $T\to\infty$ gives $F(n)\ge2d-1=2n-3$. No exchange of a limit in factor length with a supremum over morphisms is needed.
 
-## Checks and scope
+This is a prefix code. The initial $a$ distinguishes $x$, and the different initial runs of $b$ distinguish all other images before or at the end of the shorter image. When $d=1$ there are no $y_i$.
 
-The accompanying [verification program](verify.py) tests the exact stage identity and decoding (including doubled stages) on all 7,112 combinations of $2\le d\le8$, $T\in\{1,2,5,11\}$ and nonempty binary chunks of length at most seven. The asymptotic statements use the proof above.
+Take a binary infinite word $u$ with $A(u)=1$ by [Cassaigne, Theorem 2.4](https://www.numdam.org/article/ITA_2008__42_4_701_0.pdf#page=4), also [Theorem 3.12 in the question paper](https://arxiv.org/pdf/2506.04091v2#page=16). Use two partitions of this same word $u=U_1 U_2\cdots=V_1 V_2\cdots$ with $|U_j|=j$ and $|V_j|=Kj$ for $j\ge1$. For a bit $e$ define $C_N(e)=B^d a^T B^{d(N+e)}$ and extend by concatenation. Set
+
+$$
+P_j=C_{K^2}(U_j),\qquad Q_j=C_1(V_j).
+$$
+
+Let $D_0=B$ if $d>1$, and let $D_0$ be empty if $d=1$. Form the output stage
+
+$$
+S_j=(D_0 P_j Q_j)^{2d-1}D_0 P_j .
+$$
+
+To decode it, count all $B$ blocks cumulatively from the stage origin, ignoring $a$ letters, and group consecutive blocks in batches of $d$. The total number of blocks is divisible by $d$, since the extra blocks from $D_0$ number $2d$ or zero. Consecutive $a^T$ runs have at least $2d$ intervening blocks, so a batch has at most one run in its interior. An internal run after $i$ blocks gives a single $y_i$. An uninterrupted batch gives $z$. A run between batches gives $x^T$. This constructs a decoding, unique by the prefix property. Let $w$ be the concatenation of the decoded stages.
+
+With $H_j=|D_0P_jQ_j|$, stage $S_j$ has period $H_j$ and length $2dH_j-|Q_j|$. As $|P_j|\ge TdK^2j$ and $|Q_j|\le T(3d+1)Kj$, these growing factors give
+
+$$
+A(h(w))\ge 2d-\frac{3d+1}{dK}.
+$$
+
+### Markers and gaps in the source
+
+Call the letters $y_i$ and the maximal runs $x^T$ the **markers**. Each corresponds to a bit by its output run $a^T$. Assign it to the $P_j$ or $Q_j$ block producing the bit, even when the boundary between blocks falls inside a tile. Number the copies of $D_0P_j$ from $1$ to $2d$. In copy $r$ the phase of every marker in $P_j$ and its following $Q_j$, if present, is $i=r\bmod d$. Phase zero means $x^T$. In particular, just one $Q_j$ has phase zero, in copy $d$.
+
+The following gap formula includes changes of phase and of stage. If $e$ is the bit of a marker with phase $i$ and parameter $N$, put $\epsilon=1$ if an extra $B$ from $D_0$ intervenes before the next run, and zero otherwise. The next phase is $i'=(i+\epsilon)\bmod d$. There are $d(N+e+1)+\epsilon$ intervening $B$ blocks. The marker on the left consumes $d-i$ of them if $i>0$, and zero otherwise. The marker on the right consumes $i'$. Dividing the remainder by $d$, the intervening number of $z$ letters is
+
+$$
+ g=N+e+\mathbf{1}_{i=0}+\left\lfloor\frac{i+\epsilon}{d}\right\rfloor.
+$$
+
+Thus $1\le g\le K^2+2$. Partition $w$ into cells consisting of a marker and its outgoing gap, preceded by an initial $z$. Each cell has length at most $D=T+K^2+4$. In a block of type $Q$ and nonzero phase each cell has length at most four, including the last cell.
+
+### Bounding matches in the source
+
+Let $R(p)$ be the greatest length of a match in $u$ at any positive separation at most $p$, allowing zero length. This is finite and $R(p)=o(p)$. A match of length $m$ at distance $q$ gives a factor of length $m+q$ with period $q$, even for overlapping matches. Unbounded matches at bounded separation, or matches of length at least $\eta p$ for some fixed $\eta>0$ along unbounded $p$ with $q\le p$, contradict $A(u)=1$.
+
+Consider two equal intervals of length $m$ in $w$ at positive separation $p$. Retain the markers whose entire marker and immediate $z$ neighbors on both sides are visible in each interval. Translation identifies these lists exactly. Charge each retained marker its cell. At most $4D$ extra letters suffice to cover the whole interval, counting the initial prefix, two possible partially intersected cells and a possible marker at the left endpoint without its preceding $z$.
+
+**A match meets at most five stages.** Call a link short when it joins two consecutive phase-zero markers separated by two or three $z$ letters. For $d>1$ the only maximal nonempty strings of short links are internal to the phase-zero $Q_j$ of each stage. Each has $Kj-1$ links. The preceding $P_j$ ends with a large gap, and the following copy has nonzero phase. For $d=1$ the last link from $Q_j$ to the second $P_j$ is short as well, giving $Kj$ links. Every outgoing $P$ gap is large in this case. In either case the length identifies the stage and there is just one such string there. Four full stages inside a match would put one entire string, together with the witnesses to nonextension on both ends, strictly inside it. A witness may lie in the next stage. Translation would have to take that string to itself, contradicting $p>0$. This leaves at most three full stages and two end stages.
+
+Split the two marker lists together at every change of block in either list. Each stage has $4d-1$ blocks, so there are at most $40d$ pieces. A singleton costs at most $D$. In a piece with $s\ge2$ markers, the phase agrees by marker identity. The internal gap formula with $\epsilon=0$ gives disjoint ranges for $P$ and $Q$, so the types agree, as do the first $s-1$ bits of the two pieces. Use the partition of $u$ corresponding to their common type.
+
+We first record a separation estimate. Distinct copies in the same stage and phase have indices $r,r+d$. For $P$ one has $r\le d$ and for $Q$ one has $r<d$. Thus the entire phase-zero $Q_j$ in copy $d$ lies between the matched starts. It contains $Kj$ markers of length $T$, so $p\ge TKj$ even if the offsets in the chunks differ.
+
+* **Distinct starting indices in $u$.** Their absolute difference is at most $p$. In the same copy count the intervening marker starts, including the earlier start. Across stages count the tail of the earlier chunk starting with the earlier marker, one full chunk of this type per intermediate stage, and the prefix before the later marker. These disjoint counts equal the difference of indices and all counted starts lie in a half-open interval of length $p$. In distinct copies of the same stage the difference is at most $Kj\le p$ by the separation estimate. Thus $s\le R(p)+1$.
+* **Equal starting indices in $u$.** These must be distinct copies of the same chunk in the same stage. A $P$ piece costs at most $jD\le5p/K$, since $p\ge TKj$ and $D\le5T$. A $Q$ piece has nonzero phase since the second phase-zero copy is missing. It costs at most $4Kj\le5p/K$.
+
+Combining the estimates,
+
+$$
+m\le 4D+40d\left[D(R(p)+1)+5p/K\right].
+$$
+
+For a factor of length $L$ with least period $p$, set $m=L-p$. The inequality forces $p\to\infty$ as $L\to\infty$. Dividing by $p$ and taking a limsup at fixed $d,K$ gives $A(w)\le1+200d/K$. In particular $w$ is admissible. Together with the output estimate this gives
+
+$$
+F(n)\ge\frac{2d-(3d+1)/(dK)}{1+200d/K}.
+$$
+
+Letting $K$ tend to infinity yields $F(n)\ge2d$. This proves the exact formula.
