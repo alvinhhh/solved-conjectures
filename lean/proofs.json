@@ -1,5 +1,6 @@
 {
   "Periods": ["Periods.grundy_mex", "Periods.star_move", "Periods.tripod_value", "Periods.base_path", "Periods.attached_spec", "Periods.path_least", "Periods.attached_least", "Periods.mismatch", "Periods.negative_answer"],
   "Omissions": ["Omissions.counts", "Omissions.unique_four", "Omissions.admissible_failure", "Omissions.same_system", "Omissions.restored_system", "Omissions.problem_3_4"],
-  "MES": ["Temporal.Figure7.counterexample", "Temporal.not_always_completable"]
+  "MES": ["Temporal.Figure7.counterexample", "Temporal.not_always_completable"],
+  "FixedTree": ["FixedTree.move_empty_iff", "FixedTree.Move.tree_or_empty", "FixedTree.wellFounded_move", "FixedTree.diamond", "FixedTree.unique_length", "FixedTree.value_of_maximal", "FixedTree.dailly_537", "FixedTree.forest_sum"]
 }

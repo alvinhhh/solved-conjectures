@@ -13,6 +13,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Lee–O’Neill–Van Over on restoring generators](results/restoring-generators/) | No. Restoring 34 removes the length set $\{4\}$ from an otherwise unchanged system. | [✅](lean/Omissions.lean) | [Proof](results/restoring-generators/PROOF.md) |
 | [Dailly–Moncel–Parreau on path periods](results/attachment-periods/) | No. One nine-vertex path with a growing arm doubles the least period from 8 to 16. | [✅](lean/Periods.lean) | [Proof](results/attachment-periods/PROOF.md) |
 | [Chandak–Goel–Peters on completing equal shares](results/temporal-mes/) | No. Every completion of a forced seven-round prefix violates even JR. | [✅](lean/MES.lean) | [Proof](results/temporal-mes/PROOF.md) |
+| [Dailly’s fixed-size subtraction on trees](results/fixed-size-trees/) | Yes for every positive move size. All maximal plays have the same length. | [✅](lean/FixedTree.lean) | [Proof](results/fixed-size-trees/PROOF.md) |
 
 ## Verification
 
