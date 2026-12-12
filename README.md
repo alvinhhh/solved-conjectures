@@ -16,7 +16,6 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Neighborhood grids · Conjecture 5.11](results/neighborhood-grid-uniqueness/) | The proposed three-column grid has a unique stable placement at every height. | [✅](lean/GridUnique.lean) | [Proof](results/neighborhood-grid-uniqueness/PROOF.md) |
 | [Neighborhood grids · Conjecture 6.15](results/neighborhood-grid-maximizers/) | Exactly $2F_{wh+1}$ normalized point sets maximize the stable-state count for $w,h>1$ and $wh>4$. | [✅](lean/GridCount.lean) | [Proof](results/neighborhood-grid-maximizers/PROOF.md) |
 | [Britten–Kinyon–Kunen–Phillips · Problem 7.5](results/universal-flexibility/) | Yes. A commutative universally flexible loop of order 1,024 satisfies AAIP and fails the middle Bol identity. | [✅](lean/AllIsotopes.lean) | [Proof](results/universal-flexibility/PROOF.md) |
-| [Code-loop representations of the same degree and type](results/code-loop-types/) | No. Two reduced codes of length 23 represent the same loop but have different weight distributions. | [✅](lean/CodeLoopTypes.lean) | [Proof](results/code-loop-types/PROOF.md) |
 | [Goel–Jiang–Zhou on the fractional Nash core](results/fractional-nash-core/) | Every voter’s unweighted utility is identical across all solutions, even with different weights. | [✅](lean/Nash.lean) | [Proof](results/fractional-nash-core/PROOF.md) |
 | [Liggett on positive cubic factors](results/liggett-p3/) | No. A positive sextic satisfies every $\sqrt{2}$ inequality strictly but has no such factorization. | [✅](lean/LiggettSix.lean) | [Proof](results/liggett-p3/PROOF.md) |
 | [Kroer–Peters on public goods with funding caps](results/capped-utilities/) | Every optimum of Program (16) gives the same individual utilities for fixed normalized values. | [✅](lean/CappedUtilities.lean) | [Proof](results/capped-utilities/PROOF.md) |
@@ -29,6 +28,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | Problem | Correction | Verification | Proof |
 | --- | --- | :---: | --- |
 | [Baxter–Shattuck’s vincular patterns](results/vincular-wilf/) | [An earlier-dated proof](#corrections) establishes the counting equivalence. This proof compares legal insertion sites. | ⬜ | [Proof](results/vincular-wilf/PROOF.md) |
+| [Code-loop representations](results/code-loop-types/) | [An earlier-dated counterexample](#corrections) uses 50 coordinates. The example here uses 23. | [✅](lean/CodeLoopTypes.lean) | [Proof](results/code-loop-types/PROOF.md) |
 
 ## Verification
 
@@ -44,6 +44,10 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 AI systems developed the proofs and performed independent checks. These results have not been peer reviewed. Each novelty review describes the sources searched and the limits of that search. Corrections and withdrawals will be recorded in the relevant entry.
 
 ## Corrections
+
+**11 December 2026 · [Code-loop representations](results/code-loop-types/)**
+
+We withdrew the claim of a new disproof after locating a [rank-seven counterexample](https://github.com/mjkang-estrella/math/commit/cc90695e0b90a3abdd89f91584d3b2ce8f4aeafd) with an earlier Git date. The [rank-four construction](results/code-loop-types/PROOF.md) remains valid and Lean verified. It is excluded from the original results.
 
 **11 December 2026 · [Baxter–Shattuck’s vincular patterns](results/vincular-wilf/)**
 

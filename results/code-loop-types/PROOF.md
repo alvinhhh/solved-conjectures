@@ -2,7 +2,9 @@
 
 [Question and references](README.md) · [Lean proof](../../lean/CodeLoopTypes.lean) · [Exact check](verify.py)
 
-This disproves Conjecture 2 on [p. 35 of Grichkov and Pires, 2014](https://arxiv.org/pdf/1412.2185#page=35), restated as Conjecture 1 on [p. 15 of Pires, Grishkov and Rasskazova, 2019](https://arxiv.org/pdf/1909.05143#page=15). Both are assertions about representations of a fixed code loop. No minimality is required. The [2026 paper](https://arxiv.org/abs/2601.02332), a revision under a new identifier, omits this conjecture. Its remark on types of minimal representations and determination of loops is a different question.
+**Priority correction, 11 December 2026.** See the [earlier-dated disproof](https://github.com/mjkang-estrella/math/commit/cc90695e0b90a3abdd89f91584d3b2ce8f4aeafd) and the [comparison of constructions](README.md). The argument here supplies a separate rank-four example.
+
+The example refutes Conjecture 2 on [p. 35 of Grichkov and Pires, 2014](https://arxiv.org/pdf/1412.2185#page=35), restated as Conjecture 1 on [p. 15 of Pires, Grishkov and Rasskazova, 2019](https://arxiv.org/pdf/1909.05143#page=15). Both are assertions about representations of a fixed code loop. No minimality is required. The [2026 paper](https://arxiv.org/abs/2601.02332), a revision under a new identifier, omits this conjecture. Its remark on types of minimal representations and determination of loops is a different question.
 
 ## The two representations
 
