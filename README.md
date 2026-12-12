@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **44** | 44 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 423 [modules](lean/README.md) · 2795 [declarations](lean/proofs.json) |
+| **45** | 45 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 435 [modules](lean/README.md) · 2822 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -58,6 +58,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Sharp test for power counts in permutation packings](results/power-cutoff/) | At overlap $m>0$, testing against the base $N(2)$ first suffices at $\max(3,\lceil m/3\rceil)$ copies, except that $8,9$ need four and $12$ needs five. | [✅](lean/Cutoff.lean) | [Proof](results/power-cutoff/PROOF.md) |
 | [Reznick’s planar mediated-set dichotomy](results/planar-mediated-sets/) | For an even lattice triangle, the greatest mediated set is either the vertices and edge midpoints or every lattice point in the triangle. | [✅](lean/MedGreatest.lean) | [Proof](results/planar-mediated-sets/PROOF.md) |
 | [How closely does Shapley–Shubik power track voting weight?](results/shapley-rate/) | For quota $q$ and weight cap $\delta$, the worst-case total absolute error is of order $\min(1,\sqrt{\delta/\min(q,1-q)})$ under either tie rule. | [✅](lean/SSIOrder.lean) | [Proof](results/shapley-rate/PROOF.md) |
+| [Kabenyuk’s Question 7 on disjoint group factorizations](results/supersolvable-factorizations/) | Yes. In a finite supersolvable group, every prescribed list of at least three nontrivial factor sizes with the right product admits pairwise disjoint blocks. | [✅](lean/DisjointAnswer.lean) | [Proof](results/supersolvable-factorizations/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

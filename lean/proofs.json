@@ -421,5 +421,17 @@
   "SSIVariance": ["SSI.omitted"],
   "SSIBridge": ["SSI.order_bridge", "SSI.dual"],
   "SSILower": ["SSI.reduce_quota", "SSI.lower_both", "SSI.lower"],
-  "SSIOrder": ["SSI.strict_order_bridge", "SSI.upper_both", "SSI.upper", "SSI.worst_case"]
+  "SSIOrder": ["SSI.strict_order_bridge", "SSI.upper_both", "SSI.upper", "SSI.worst_case"],
+  "DisjointRoom": ["DisjointFactors.room_or_exception"],
+  "DisjointBasic": ["DisjointFactors.sizes", "DisjointFactors.Chooses", "DisjointFactors.Represents", "DisjointFactors.UniqueProducts", "DisjointFactors.Complete", "DisjointFactors.represents_nil", "DisjointFactors.represents_cons", "DisjointFactors.Fibers", "DisjointFactors.Supersolvable", "DisjointFactors.Room"],
+  "DisjointCover": ["DisjointFactors.disjoint_translation", "DisjointFactors.of_ordinary"],
+  "DisjointAnswer": ["DisjointFactors.supersolvable"],
+  "DisjointGreedy": ["DisjointFactors.Shifted", "DisjointFactors.shifted_sizes", "DisjointFactors.shifted_product", "DisjointFactors.greedy"],
+  "DisjointFibers": ["DisjointFactors.lift_set", "DisjointFactors.card_fibers", "DisjointFactors.section_exists"],
+  "DisjointLift": ["DisjointFactors.lift"],
+  "DisjointMove": ["DisjointFactors.avoid_right"],
+  "DisjointOrdinary": ["DisjointFactors.ordinary"],
+  "DisjointCollision": ["DisjointFactors.collision"],
+  "DisjointTriple": ["DisjointFactors.triple"],
+  "DisjointUnique": ["DisjointFactors.unique_of_cover"]
 }
