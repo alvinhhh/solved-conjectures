@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **36** | 36 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 300 [modules](lean/README.md) · 2198 [declarations](lean/proofs.json) |
+| **37** | 37 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 303 [modules](lean/README.md) · 2260 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -48,6 +48,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Kurz, Conjecture 1 on Penrose–Banzhaf power](results/banzhaf-span/) | At half quota the ratio of the error to $\Delta\Lambda$ is unbounded, even when the largest and smallest weights have ratio tending to one. | [✅](lean/KurzBound.lean) | [Proof](results/banzhaf-span/PROOF.md) |
 | [Cyrusian, Domat, Ren and Ward, Conjecture 5](results/recurring-infinity-gaps/) | For a compound sequence, the gaps between successive maximum multiplicities that occur at infinitely many elements are exactly $1,\ldots,b_1$. | [✅](lean/NormAnswer.lean) | [Proof](results/recurring-infinity-gaps/PROOF.md) |
 | [Krotov, Problem 2 on affine factorizations](results/affine-lines/) | Yes in $\mathbb Q^3$. For infinite affine spaces over a field with more than two elements, existence is equivalent to dimension at least three. Finite existence remains separate. | [✅](lean/AffineClassification.lean) | [Proof](results/affine-lines/PROOF.md) |
+| [Kroer–Peters, nonlinear preferences under funding caps](results/capped-ces/) | One convex minimization gives a Lindahl equilibrium for mixed CES preferences, including linear, Cobb–Douglas and fixed-proportions participants in the same market. | [✅](lean/CappedCES.lean) | [Proof](results/capped-ces/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
