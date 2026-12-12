@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **33** | 33 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 276 [modules](lean/README.md) · 2129 [declarations](lean/proofs.json) |
+| **34** | 34 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 284 [modules](lean/README.md) · 2152 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -45,6 +45,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Chu–Vasseur, Problem 7 on Schreier counts](results/schreier-shifts/) | For every positive rational parameter, either count determines the other by a finite sum of fixed shifts. The unshifted display as printed is impossible. | [✅](lean/SchreierAnswer.lean) | [Proof](results/schreier-shifts/PROOF.md) |
 | [Cyrusian, Domat, Ren and Ward, Conjecture 2](results/betti-catenary/) | The two $p$-catenary degrees of $18$ in $\langle4,6,7,9\rangle$ differ for every parameter except $p=1$. The element is Betti. | [✅](lean/BettiAnswer.lean) | [Proof](results/betti-catenary/PROOF.md) |
 | [Gafni, Lavi and Tennenholtz, unequal small voters](results/unequal-small-voters/) | If small weights lie in $[s,2s)$ and big weights are at least $2s$, the big voters have at most twice their weight share in Shapley–Shubik power. This is sharp for every real $s>0$. | [✅](lean/ScaleReal.lean) | [Proof](results/unequal-small-voters/PROOF.md) |
+| [Kurz, Conjecture 1 on Penrose–Banzhaf power](results/banzhaf-span/) | At half quota the ratio of the error to $\Delta\Lambda$ is unbounded, even when the largest and smallest weights have ratio tending to one. | [✅](lean/KurzBound.lean) | [Proof](results/banzhaf-span/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

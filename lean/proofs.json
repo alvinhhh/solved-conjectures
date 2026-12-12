@@ -274,5 +274,13 @@
   "ScaleIndividual": ["VoteScale.individual"],
   "ScaleSharp": ["VoteScale.dictator", "VoteScale.sharp_family"],
   "ScaleBound": ["VoteScale.ordered_weights", "VoteScale.unequal_units"],
-  "ScaleReal": ["VoteScale.real_rounding", "VoteScale.real_individual", "VoteScale.real_efficient", "VoteScale.real_ordered_weights", "VoteScale.real_unequal_units", "VoteScale.real_sharp_family"]
+  "ScaleReal": ["VoteScale.real_rounding", "VoteScale.real_individual", "VoteScale.real_efficient", "VoteScale.real_ordered_weights", "VoteScale.real_unequal_units", "VoteScale.real_sharp_family"],
+  "KurzRaw": ["Kurz.raw_diff"],
+  "KurzCount": ["Kurz.balanced_count"],
+  "KurzGame": ["Kurz.card_voters", "Kurz.total_weight", "Kurz.swing_levels", "Kurz.separates"],
+  "KurzTotal": ["Kurz.index_raw", "Kurz.raw_total"],
+  "KurzMiddle": ["Kurz.swings", "Kurz.excess", "Kurz.indices"],
+  "KurzReal": ["Kurz.norm_sum", "Kurz.norm_high", "Kurz.norm_low", "Kurz.norm_extrema", "Kurz.norm_span", "Kurz.real_swings", "Kurz.banzhaf_as_counts"],
+  "KurzGrowth": ["Kurz.growth"],
+  "KurzBound": ["Kurz.total_positive", "Kurz.error_lower", "Kurz.counterexamples", "Kurz.no_constant"]
 }
