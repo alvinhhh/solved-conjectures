@@ -12,6 +12,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Optimal binary linear sketches](results/binary-linear-sketches/) | Sharp compressed limit and a finite classification of when a best sketch exists. | ⬜ | [Proof](results/binary-linear-sketches/PROOF.md) |
 | [Lee–O’Neill–Van Over on restoring generators](results/restoring-generators/) | No. Restoring 34 removes the length set $\{4\}$ from an otherwise unchanged system. | [✅](lean/Omissions.lean) | [Proof](results/restoring-generators/PROOF.md) |
 | [Dailly–Moncel–Parreau on path periods](results/attachment-periods/) | No. One nine-vertex path with a growing arm doubles the least period from 8 to 16. | [✅](lean/Periods.lean) | [Proof](results/attachment-periods/PROOF.md) |
+| [Chandak–Goel–Peters on completing equal shares](results/temporal-mes/) | No. Every completion of a forced seven-round prefix violates even JR. | [✅](lean/MES.lean) | [Proof](results/temporal-mes/PROOF.md) |
 
 ## Verification
 
