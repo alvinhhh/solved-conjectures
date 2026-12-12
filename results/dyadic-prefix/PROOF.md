@@ -2,6 +2,8 @@
 
 [Question and scope](README.md) · [Formal theorem](../../lean/DyadicAnswer.lean) · [Exact checks](verify.py)
 
+**Priority correction, 12 December 2026.** [SCOPE’s earlier proof](https://github.com/SCOPE-Science/SCOPE2026/blob/23961eb19f155030e6d50064867c7a68d2cf9ba4/2026/10/12/resolution-of-the-dyadic-permutation-quantization-conjecture--f62919d32f58/RESULT.md) resolves Conjecture 1.5. The [same argument](README.md) includes $n=k+1$.
+
 Let $k\ge2$. Put mass $p_j=2^{-j}$ at each integer $j\ge k$. On $1,\ldots,k-1$ put a permutation of $2^{-1},\ldots,2^{-(k-1)}$. Minimize
 $$
 L(A)=\sum_{j=1}^\infty p_j\min_{a\in A}(j-a)^2

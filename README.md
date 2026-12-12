@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **62** | 57 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 653 [modules](lean/README.md) · 3866 [declarations](lean/proofs.json) |
+| **61** | 56 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 653 [modules](lean/README.md) · 3866 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -68,7 +68,6 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The Kroer–Peters question on computing Lindahl equilibria for separable piecewise-linear utilities](results/splc-computation/) | The allocation and price problem is PPAD-complete for every fixed positive rational additive error. Reporting only funding levels to within $0.01$ is PPAD-hard. | [🟡](lean/SplcCopies.lean) | [Proof](results/splc-computation/PROOF.md) |
 | [Tie breaking in the reactive clustering rules of Micha, Panda and Varsamis (§3)](results/dynamic-fair-clustering/) | For each fixed $k\ge5$, adaptive insertions defeat every tie policy for LSC and the two GCCC rules under two specified triggers. | [🟡](lean/ClusterPlay.lean) | [Proof](results/dynamic-fair-clustering/PROOF.md) |
 | [The exponential remainder in Filmus, Oren and Soundararajan’s Conjecture 5.3 (November 2016)](results/median-voter/) | False for the lower median of normalized uniform draws. Every interior quota interval contains a fixed quota where the error fails to be $o(n^{-2})$ along even sizes. | [✅](lean/FosMedian.lean) | [Proof](results/median-voter/PROOF.md) |
-| [Conjecture 1.5 of Gomez et al. on optimal means after a permutation of geometric weights](results/dyadic-prefix/) | Every optimal set begins with $1,\ldots,n-3$ for $n\ge k+1$, one step earlier than conjectured. | [✅](lean/DyadicAnswer.lean) | [Proof](results/dyadic-prefix/PROOF.md) |
 | [Wang and Cheng’s conjecture on the likelihood ratio of exponential maxima (2)](results/parallel-rates/) | False even when all rates increase by one. Counterexamples exist in every dimension $n\ge1\,166\,905$. | [✅](lean/UniformAnswer.lean) | [Proof](results/parallel-rates/PROOF.md) |
 | [Micha, Panda and Varsamis on fully dynamic clustering at the exact quota (§7)](results/exact-dynamic-clustering/) | At quota $\lceil n/k\rceil$, factor 190 with 15 exchanges per update is possible exactly when at least $k$ sites are feasible and every zero distance to the feasible set is attained. | [✅](lean/OnlineFairness.lean) | [Proof](results/exact-dynamic-clustering/PROOF.md) |
 | [The one-exchange question of Micha, Panda and Varsamis (§7)](results/one-exchange/) | One exchange suffices for constant-factor fairness under insertions. With one exchange per atomic replacement, the worst-case factor is unbounded. | [🟡](lean/InsertionBound.lean) | [Proof](results/one-exchange/PROOF.md) |
@@ -83,6 +82,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | --- | --- | :---: | --- |
 | [Baxter–Shattuck’s vincular patterns](results/vincular-wilf/) | [An earlier-dated proof](#corrections) establishes the counting equivalence. This proof compares legal insertion sites. | ⬜ | [Proof](results/vincular-wilf/PROOF.md) |
 | [Code-loop representations](results/code-loop-types/) | [An earlier-dated counterexample](#corrections) uses 50 coordinates. The example here uses 23. | [✅](lean/CodeLoopTypes.lean) | [Proof](results/code-loop-types/PROOF.md) |
+| [Dyadic-prefix quantization](results/dyadic-prefix/) | [SCOPE already proved Conjecture 1.5](#corrections). The same argument works from $n=k+1$. | [✅](lean/DyadicAnswer.lean) | [Proof](results/dyadic-prefix/PROOF.md) |
 
 ## Verification
 
@@ -98,6 +98,10 @@ Each entry links to the source, the complete argument, the closest prior work lo
 AI systems developed the proofs and performed independent checks. These results have not been peer reviewed. Each novelty review describes the sources searched and the limits of that search. Corrections and withdrawals will be recorded in the relevant entry.
 
 ## Corrections
+
+**12 December 2026 · [Dyadic-prefix quantization](results/dyadic-prefix/)**
+
+We missed [SCOPE’s proof](https://github.com/SCOPE-Science/SCOPE2026/blob/23961eb19f155030e6d50064867c7a68d2cf9ba4/2026/10/12/resolution-of-the-dyadic-permutation-quantization-conjecture--f62919d32f58/RESULT.md) of Gomez et al., Conjecture 1.5, dated 12 October 2026. We withdraw the claim of a new resolution and exclude this entry from the original count. The same adjacent-pair argument gives the $n=k+1$ case. The [Lean proof](lean/DyadicAnswer.lean) and [written extensions](results/dyadic-prefix/EXTENSION.md) remain available.
 
 **11 December 2026 · [Code-loop representations](results/code-loop-types/)**
 
