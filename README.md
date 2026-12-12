@@ -18,6 +18,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Neighborhood grids · Conjecture 6.15](results/neighborhood-grid-maximizers/) | Exactly $2F_{wh+1}$ normalized point sets maximize the stable-state count for $w,h>1$ and $wh>4$. | [✅](lean/GridCount.lean) | [Proof](results/neighborhood-grid-maximizers/PROOF.md) |
 | [Britten–Kinyon–Kunen–Phillips · Problem 7.5](results/universal-flexibility/) | Yes. A commutative universally flexible loop of order 1,024 satisfies AAIP and fails the middle Bol identity. | [✅](lean/AllIsotopes.lean) | [Proof](results/universal-flexibility/PROOF.md) |
 | [Code-loop representations of the same degree and type](results/code-loop-types/) | No. Two reduced codes of length 23 represent the same loop but have different weight distributions. | [✅](lean/CodeLoopTypes.lean) | [Proof](results/code-loop-types/PROOF.md) |
+| [Goel–Jiang–Zhou on the fractional Nash core](results/fractional-nash-core/) | Every voter’s unweighted utility is identical across all solutions, even with different weights. | [✅](lean/Nash.lean) | [Proof](results/fractional-nash-core/PROOF.md) |
 
 ## Verification
 
