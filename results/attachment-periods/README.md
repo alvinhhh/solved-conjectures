@@ -10,6 +10,12 @@
 
 **Key idea.** The attached graphs are three-armed trees. A move either shortens one arm or removes the center and leaves a single path. The two fixed arms never grow. Once the third arm has at least five vertices, legality of every move type is unchanged by adding 16 vertices. This makes a finite table of proposed repeating words a certificate for every index.
 
+## When every move size through $N$ is available
+
+For $L=\{1,\ldots,N\}$ the answer is always yes. For every connected rooted base of order $n$, the least eventual period is $N+1$. It works from index zero if $n\le 2$, and at the latest from $N+(n-2)N(N+1)$ otherwise. This bound suffices to compute the exact preperiod of a given instance. Its optimality as a uniform bound remains open here.
+
+[Interval theorem and proof](INTERVAL.md) · [Lean statement](../../lean/IntervalPeriods.lean) · [Graph checks](verify-interval.py)
+
 ## Sources and novelty
 
 Antoine Dailly, Julien Moncel and Aline Parreau, [*Connected Subtraction Games on Subdivided Stars*](https://math.colgate.edu/~integers/tg3/tg3.pdf#page=32), INTEGERS 19 (2019), G3, §5, p. 32. See also the [preprint, §5, p. 20](https://arxiv.org/pdf/1807.10468#page=20). Their Theorem 1 proves ultimate periodicity. The question here concerns the length of the period.

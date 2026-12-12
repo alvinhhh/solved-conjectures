@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **40** | 40 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 334 [modules](lean/README.md) · 2362 [declarations](lean/proofs.json) |
+| **40** | 40 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 336 [modules](lean/README.md) · 2378 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -16,7 +16,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Foster–Saarela–Vanhatalo on mapped exponents](results/mapped-critical-exponent/) | The exact supremum is $F(n)=2n-2$ for every $n\ge2$. | [✅](lean/WordAnswer.lean) | [Proof](results/mapped-critical-exponent/PROOF.md) |
 | [Optimal binary linear sketches](results/binary-linear-sketches/) | For distinct parameters, the compressed growing-rank limit and finite existence criterion both hold. | [✅](lean/SketchResults.lean) | [Proof](results/binary-linear-sketches/PROOF.md) |
 | [Lee–O’Neill–Van Over on restoring generators](results/restoring-generators/) | No. Restoring 34 removes the length set $\{4\}$ from an otherwise unchanged system. | [✅](lean/Omissions.lean) | [Proof](results/restoring-generators/PROOF.md) |
-| [Dailly–Moncel–Parreau on path periods](results/attachment-periods/) | No. One nine-vertex path with a growing arm doubles the least period from 8 to 16. | [✅](lean/Periods.lean) | [Proof](results/attachment-periods/PROOF.md) |
+| [Dailly, Moncel and Parreau on path periods](results/attachment-periods/) | A growing arm can double the least period from 8 to 16. For moves of sizes $1,\ldots,N$ the [least period is always $N+1$](results/attachment-periods/INTERVAL.md), with an explicit bound on the preperiod. | [✅](lean/Periods.lean) | [Proof](results/attachment-periods/PROOF.md) |
 | [Chandak–Goel–Peters on completing equal shares](results/temporal-mes/) | No. Every completion of a forced seven-round prefix violates even JR. | [✅](lean/MES.lean) | [Proof](results/temporal-mes/PROOF.md) |
 | [Dailly’s fixed-size subtraction on trees](results/fixed-size-trees/) | Yes for every positive move size. All maximal plays have the same length. | [✅](lean/FixedTree.lean) | [Proof](results/fixed-size-trees/PROOF.md) |
 | [Neighborhood grids · Conjecture 5.11](results/neighborhood-grid-uniqueness/) | The proposed three-column grid has a unique stable placement at every height. | [✅](lean/GridUnique.lean) | [Proof](results/neighborhood-grid-uniqueness/PROOF.md) |

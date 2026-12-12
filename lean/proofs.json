@@ -332,5 +332,7 @@
   "RunSpacing": ["RunLength.square_pair", "RunLength.three_squares"],
   "RunSuffix": ["RunLength.Mark", "RunLength.mark_exists"],
   "RunCosts": ["RunLength.threshold", "RunLength.charge", "RunLength.markCost", "RunLength.excess", "RunLength.overflowCost", "RunLength.piece", "RunLength.excessCap"],
-  "RunWindows": ["RunLength.rootMin", "RunLength.windowsBound", "RunLength.rootMin_ge", "RunLength.rootMin_mono", "RunLength.windows_bound"]
+  "RunWindows": ["RunLength.rootMin", "RunLength.windowsBound", "RunLength.rootMin_ge", "RunLength.rootMin_mono", "RunLength.windows_bound"],
+  "IntervalGame": ["IntervalGame.Embeds.value", "IntervalGame.path_value", "IntervalGame.root_piece", "IntervalGame.moves", "IntervalGame.options", "IntervalGame.StableOptions.periodic", "IntervalGame.row_period", "IntervalGame.attached_value", "IntervalGame.attached_period", "IntervalGame.attached_least", "IntervalGame.canonical_least", "IntervalGame.simple_join", "IntervalGame.realization", "IntervalGame.path_least", "IntervalGame.attached_from"],
+  "IntervalPeriods": ["interval_result"]
 }

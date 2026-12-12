@@ -1,6 +1,6 @@
 # A path of least period 8 and an attachment of least period 16
 
-[Question and sources](README.md) · [Lean proof](../../lean/Periods.lean) · [Independent check](verify.py)
+[Question and sources](README.md) · [Lean proof](../../lean/Periods.lean) · [Independent check](verify.py) · [Interval theorem](INTERVAL.md)
 
 ## Counterexample
 
