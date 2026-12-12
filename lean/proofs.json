@@ -175,5 +175,14 @@
   "StarStructural": ["Reduction.Test", "Reduction.red_cons", "Reduction.red_fixed", "Reduction.has_top", "Reduction.center_shift", "Reduction.automatic", "Reduction.transfer", "Reduction.reduction_of_test", "Reduction.test_iff"],
   "StarRows": ["Reduction.RowPeriod", "Reduction.repeat_row", "Reduction.force_period", "Reduction.all_rows", "Reduction.pure_rows"],
   "StarCriterion": ["Reduction.reduce", "Reduction.strip", "Reduction.no_moves", "Reduction.path_two_or_fewer", "Reduction.Certificate", "Reduction.finite_criterion"],
-  "StarReduction": ["Reduction.pure_iff", "Reduction.classification", "Reduction.positive_classification", "Reduction.row_classification", "Reduction.no_pure_period"]
+  "StarReduction": ["Reduction.pure_iff", "Reduction.classification", "Reduction.positive_classification", "Reduction.row_classification", "Reduction.no_pure_period"],
+  "ModDivTransfer": ["DigitTransfer.bracket", "DigitTransfer.mod_div"],
+  "ModDivSequence": ["DigitTransfer.Recurrent", "DigitTransfer.coeff", "DigitTransfer.den", "DigitTransfer.num", "DigitTransfer.weight", "DigitTransfer.coeff_succ", "DigitTransfer.horner_shift", "DigitTransfer.shift"],
+  "ModDivDigit": ["DigitTransfer.mul_div_split", "DigitTransfer.scaled_mod_remainder", "DigitTransfer.scaled_digit"],
+  "ModDivExtract": ["DigitTransfer.prefixValue", "DigitTransfer.expand", "DigitTransfer.scaled_extract", "DigitTransfer.base_bound", "DigitTransfer.div_mod_input"],
+  "ModDivAnswer": ["DigitTransfer.FormulaAt", "DigitTransfer.improved", "DigitTransfer.representation"],
+  "ModDivGrowth": ["DigitTransfer.weight_mono", "DigitTransfer.convolution_bound", "DigitTransfer.growth", "DigitTransfer.coeff_bound", "DigitTransfer.num_bound"],
+  "ModDivIntegral": ["DigitTransfer.integer_recurrence"],
+  "ModDivOffset": ["DigitTransfer.classical_offset"],
+  "ModDivBounds": ["DigitTransfer.den_bound", "DigitTransfer.den_estimates", "DigitTransfer.num_nonneg"]
 }
