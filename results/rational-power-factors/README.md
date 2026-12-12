@@ -1,10 +1,10 @@
 # The sharp leading coefficient for distinct rational powers
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Binary construction](lower.md) · [Upper bound](upper.md) · [Periodic classes](BALANCE.md) · [Rank and disappearance](CIRCUITS.md) · [Lean lower bound](../../lean/PowerAnswer.lean) · [Exact checks](verify.py)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Binary construction](lower.md) · [Upper bound](upper.md) · [Periodic classes](BALANCE.md) · [Rank and disappearance](CIRCUITS.md) · [Lean estimates and limit](../../lean/WheelResult.lean) · [Exact checks](verify.py)
 
-**🟡 Partial Lean · Unrefereed · 12 December 2026 UTC**
+**✅ Fully Lean verified · Unrefereed · 12 December 2026 UTC**
 
-Lean proves the binary lower bound at every length. It also proves the sharp upper estimate from a certificate of local period data and establishes two of the required graph inequalities. The construction of a certificate for every word and the resulting limit have written proofs.
+Lean proves both estimates at every length and the exact limiting coefficient. For $n\ge1$, the maximum differs from $(1+\sqrt5)n^2/28$ by at most $n$, uniformly over alphabets of at least two letters.
 
 ## Problem and result
 
@@ -32,17 +32,27 @@ The [Huang–Wen count](https://arxiv.org/pdf/1811.11444#page=14) concerns speci
 
 ## Verification
 
-[lean/PowerAnswer.lean](../../lean/PowerAnswer.lean) proves `RationalPower.binary_lower` for every natural length. It counts distinct finite lists in the first $n$ entries of a function from the natural numbers to two symbols. [PowerBasic](../../lean/PowerBasic.lean) defines the factor set and period predicate. [PowerWitness](../../lean/PowerWitness.lean) proves the explicit count in the construction. [PowerCut](../../lean/PowerCut.lean) separately verifies elementary graph facts used in the upper proof.
-[PowerConclusion](../../lean/PowerConclusion.lean) proves `RationalPower.Balance.conditional_upper`. Given a [certificate](BALANCE.md) for a word, the number of distinct rational powers is at most $\frac{\varphi}{14}(n+1)^2+\frac{n-C(1)}2$, where $C(1)$ counts distinct letters in the word.
+[WheelResult](../../lean/WheelResult.lean) contains the final theorems in the namespace `RationalPower.Wheels`.
 
-[TraceOrders](../../lean/TraceOrders.lean) proves `RationalPower.Circuits.order_bounds`. For a list of periodic classes satisfying the [three hypotheses](CIRCUITS.md), it bounds the number of active classes at each order. Once factor complexity decreases, no class can be active then or later. This also rules out a class becoming active for the first time after the decrease.
+* `upper` proves the bound $\frac{\varphi}{14}(n+1)^2+\frac{n-C(1)}{2}$ for each word, where $C(1)$ counts its distinct letters. Only decidable equality on the alphabet is needed.
+* `sharp_bounds` gives the two finite estimates above and the comparison of the three maxima. The [binary lower bound](../../lean/PowerAnswer.lean) supplies a word at every length.
+* `uniform_error` bounds the absolute error by $n$ for $n\ge1$. The theorem `sharp_limit` proves convergence to $(1+\sqrt5)/28$ for any sequence of alphabets with at least two letters each. Taking the alphabet to be the natural numbers at every length covers the unrestricted maximum.
 
-The general construction of the covering list, its endpoints and the prefix and tail estimates needed for the certificate remain written. The limiting argument, discussion of arbitrary rotations and comparison with the experimental family also remain outside the formal results.
+The [count](../../lean/PowerBasic.lean) is a finite set of lists in the first $n$ positions of a function on the natural numbers. Any finite word on a nonempty alphabet extends to such a function by repeating a fixed symbol. [WheelAlphabet](../../lean/WheelAlphabet.lean) proves that the maximum is attained and that recoding the symbols by their first occurrences suffices. A maximizing prefix on the natural numbers uses at most $n$ symbols, so allowing all finite alphabets gives the same maximum.
+
+The upper bound uses the following steps.
+
+1. [Cover the words](../../lean/WheelTable.lean) by primitive periodic classes. Rotate each class to put a missing block at the chosen phase. Keep distinct classes separate even when both numerical endpoints agree.
+2. Use the [rank and disappearance inequalities](CIRCUITS.md). At a unit increase of factor complexity, [two circuits](../../lean/WheelShort.lean) constrain the periods of every other visible class, even those that are not yet active.
+3. [Select the stopping order](../../lean/WheelStop.lean). Before it, [join the intervals](../../lean/WheelSchedule.lean) using the two defining periods and the [gap estimates](../../lean/WheelReserve.lean). At and after it, the [remaining lifetimes](../../lean/WheelLife.lean) give the [terminal bound](../../lean/WheelEnding.lean).
+4. [WheelCertificate](../../lean/WheelCertificate.lean) thus supplies all premises of the [charge estimate](BALANCE.md) on an ordered alphabet. Recoding removes the order assumption.
+
+The comparison with the experimental polynomial, examples of rotations and the separate convention requiring every letter to occur are supplementary written observations. The extremal estimates and limit above do not depend on them.
 
 Lean 4.35.0 uses [pinned dependencies](../../lean/lake-manifest.json). Only `propext`, `Classical.choice` and `Quot.sound` are permitted. After [setup](../../lean/README.md), run from the Lean directory
 
 ```sh
-lake env python3 -B check.py PowerAnswer PowerConclusion TraceOrders
+lake env python3 -B check.py WheelResult TraceOrders
 ```
 
 From this result directory run

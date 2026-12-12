@@ -2,7 +2,7 @@
 
 [Statement](README.md) · [Graph argument](upper.md) · [Upper-bound certificate](BALANCE.md) · [Formal theorem](../../lean/TraceOrders.lean)
 
-**🟡 Partial Lean** · Unrefereed. The theorem `RationalPower.Circuits.order_bounds` supplies two inequalities used by the [upper-bound certificate](../../lean/PowerConclusion.lean).
+Unrefereed. The theorem `RationalPower.Circuits.order_bounds` supplies two inequalities used by the [upper-bound certificate](../../lean/PowerConclusion.lean).
 
 Write $C(j)$ for the number of distinct length-$j$ factors of a word $w$ of length $n$, and $b(j)=C(j+1)-C(j)$. In particular $C(0)=1$ and $C(n+1)=0$. Consider a finite list of triples $(p,e,X)$ on a linearly ordered alphabet satisfying the following conditions.
 
@@ -29,6 +29,6 @@ Deleting this edge preserves connectivity because it lies on a closed walk. [Rep
 
 ## Scope
 
-The proof uses only the windows at length $e$. When $e$ is the first order of failed visibility in the [written proof](upper.md), those windows are available by visibility at $e-1$. The construction of the covering list from an arbitrary word, the choice of its endpoints and the remaining schedule and tail hypotheses still require the written argument.
+The proof uses only the windows at length $e$. When $e$ is the first order of failed visibility in the [written proof](upper.md), those windows are available by visibility at $e-1$. The [covering list](../../lean/WheelTable.lean) supplies these windows at every order below each endpoint. [WheelLive](../../lean/WheelLive.lean) applies the rank bound to the active set directly, without identifying periods or endpoint pairs. [WheelSchedule](../../lean/WheelSchedule.lean) and [WheelEnding](../../lean/WheelEnding.lean) supply the two remaining estimates.
 
 For the graph theorem run `python3 check.py TraceOrders` in the repository's `lean` directory with the pinned Lean 4.35.0 toolchain.

@@ -2,7 +2,7 @@
 
 [Statement](README.md) · [Written proof](upper.md) · [Formal theorem](../../lean/PowerConclusion.lean) · [Finite examples](check_certificate.py)
 
-**🟡 Partial Lean** · Unrefereed. Lean 4.35.0 proves that the local data below suffice for the sharp estimate on **distinct contiguous factors**. The existence of such data for every word is still a written argument.
+Unrefereed. Lean 4.35.0 proves that the local data below suffice for the sharp estimate on **distinct contiguous factors**. [WheelCertificate](../../lean/WheelCertificate.lean) constructs these data for every word on an ordered alphabet. [WheelResult](../../lean/WheelResult.lean) gives the unconditional estimate on an arbitrary alphabet with decidable equality.
 
 ## The conditional theorem
 
@@ -15,7 +15,7 @@ $$
 
 The [definition of `rp`](../../lean/PowerBasic.lean) is the same one used for the binary lower bound. The alphabet needs decidable equality, with no size bound. The theorem `unary_certificate` supplies the data for every constant word of length at least three. Its sole class has period one and endpoint $n$, and $H=0$.
 
-## Inputs from the written proof
+## The certificate
 
 1. **Cover and endpoints, §1.** A template consists of $(p,e)$ and a sequence $X$. The length-$(e+1)$ block at phase $p-1$ must be absent. Each power counted by `rp` must be a length-$l$ block of some template at phase $s<p$ with $2p\le l$. Require $p>0$ and $e\le n$. Rotate each periodic representative to put a first missing phase at $p-1$. The [cover proof](../../lean/PowerCover.lean) allows overlapping covers and repeated endpoint pairs.
 2. **[Rank and disappearance](CIRCUITS.md), sections 2–3.** Let $k(j)$ count intervals $[p,e)$ containing $j$. Require $k(j)\le1+b(j)$ at each order $0\le j\le n$. Take $H\le n$ with $b(j)\ge1$ before $H$, $D=C(H)$ and $A=N-D$. If $b(i)<0$ at or after $H$, require zero activity from $i$ through $n$, including any classes whose activity might start later.
@@ -32,4 +32,4 @@ The [profile calculation](../../lean/PowerProfile.lean) derives the prefix budge
 
 Run `python3 check_certificate.py` beside this file. The script uses integer pairs in the basis $1,\varphi$ after clearing denominators. It checks equality patterns through length eight, binary words of lengths nine through thirteen up to letter exchange, and selected longer examples. The 68-letter example has successive period pairs $(4,3)$ and $(10,7)$. Here $s=7$ and the integer cut is $I=8$, so $5I<6s$ and the extra midpoint matters.
 
-From the repository's `lean` directory, run `python3 check.py PowerConclusion`. The named declarations are audited against `propext`, `Classical.choice` and `Quot.sound`, and the local modules undergo kernel replay.
+From the repository's `lean` directory, run `lake env python3 -B check.py WheelResult TraceOrders`. The named declarations are audited against `propext`, `Classical.choice` and `Quot.sound`, and the local modules undergo kernel replay.
