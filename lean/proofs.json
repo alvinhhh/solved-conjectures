@@ -266,5 +266,13 @@
   "BettiBasic": ["BettiGap.Vec", "BettiGap.value", "BettiGap.generated", "BettiGap.Numerical", "BettiGap.Minimal", "BettiGap.common", "BettiGap.residual", "BettiGap.shares", "BettiGap.Path", "BettiGap.Connected", "BettiGap.Betti", "BettiGap.path_cut", "BettiGap.gens", "BettiGap.A", "BettiGap.B", "BettiGap.C", "BettiGap.D", "BettiGap.numerical", "BettiGap.minimal", "BettiGap.fiber", "BettiGap.betti", "BettiGap.via_chain"],
   "BettiAnswer": ["BettiGap.contribution", "BettiGap.length", "BettiGap.supLength", "BettiGap.degrees", "BettiGap.degrees_infinity", "BettiGap.counterexample"],
   "BettiGraph": ["BettiGap.weak", "BettiGap.strong", "BettiGap.AtMost", "BettiGap.Degree", "BettiGap.degree_unique", "BettiGap.Values", "BettiGap.weak_degree", "BettiGap.strong_degree"],
-  "BettiScale": ["BettiGap.outer", "BettiGap.single", "BettiGap.pair", "BettiGap.outer_zero", "BettiGap.outer_one", "BettiGap.scalar"]
+  "BettiScale": ["BettiGap.outer", "BettiGap.single", "BettiGap.pair", "BettiGap.outer_zero", "BettiGap.outer_one", "BettiGap.scalar"],
+  "ScaleEdge": ["VoteScale.pot_zero", "VoteScale.pot_top", "VoteScale.pot_edge"],
+  "ScaleFlow": ["VoteScale.charge_flow"],
+  "ScalePower": ["VoteScale.index_nonneg", "VoteScale.efficient"],
+  "ScaleNumeric": ["VoteScale.proportion_bound", "VoteScale.class_sum", "VoteScale.class_le"],
+  "ScaleIndividual": ["VoteScale.individual"],
+  "ScaleSharp": ["VoteScale.dictator", "VoteScale.sharp_family"],
+  "ScaleBound": ["VoteScale.ordered_weights", "VoteScale.unequal_units"],
+  "ScaleReal": ["VoteScale.real_rounding", "VoteScale.real_individual", "VoteScale.real_efficient", "VoteScale.real_ordered_weights", "VoteScale.real_unequal_units", "VoteScale.real_sharp_family"]
 }
