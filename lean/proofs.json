@@ -61,5 +61,10 @@
   "Fiber": ["BKKP73.symbolic"],
   "Sound": ["BKKP73.dotL", "BKKP73.dotR", "BKKP73.pickAdd", "BKKP73.dotPick", "BKKP73.plug_act", "BKKP73.eval_act", "BKKP73.unbox", "BKKP73.preserved"],
   "Loop": ["BKKP73.addcancel", "BKKP73.addcomm", "BKKP73.wCancel", "BKKP73.bit1", "BKKP73.bit2", "BKKP73.reversed", "BKKP73.undo", "BKKP73.solve", "BKKP73.units", "BKKP73.laws", "BKKP73.inverses", "BKKP73.witness", "BKKP73.failure"],
-  "Universal": ["BKKP73.bijective", "BKKP73.universal", "BKKP73.problem73"]
+  "Universal": ["BKKP73.bijective", "BKKP73.universal", "BKKP73.problem73"],
+  "EnergyBase": ["Energy.V", "Energy.adj", "Energy.graph", "Energy.instDecidableAdj"],
+  "EnergyWitness": ["Energy.card_V", "Energy.connected", "Energy.indep_le", "Energy.pick", "Energy.seven_independent", "Energy.indepNum_eq", "Energy.degree_grid", "Energy.degree_clique", "Energy.card_edges"],
+  "EnergySpectrum": ["Energy.LE", "Energy.laplacian_roots", "Energy.laplacian_trace", "Energy.sum_centered_eigenvalues", "Energy.LE_eq_twice_deficit", "Energy.deficit_le_trace", "Energy.energy_bound"],
+  "EnergyPSD": ["Energy.K", "Energy.K_psd", "Energy.K_trace", "Energy.residual_psd"],
+  "EnergyAnswer": ["Energy.mean_degree", "Energy.energy_le", "Energy.counterexample", "Energy.N2b_false"]
 }

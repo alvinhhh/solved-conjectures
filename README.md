@@ -22,6 +22,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Liggett on positive cubic factors](results/liggett-p3/) | No. A positive sextic satisfies every $\sqrt{2}$ inequality strictly but has no such factorization. | [✅](lean/LiggettSix.lean) | [Proof](results/liggett-p3/PROOF.md) |
 | [Kroer–Peters on public goods with funding caps](results/capped-utilities/) | Every optimum of Program (16) gives the same individual utilities for fixed normalized values. | [✅](lean/CappedUtilities.lean) | [Proof](results/capped-utilities/PROOF.md) |
 | [Britten–Kinyon–Kunen–Phillips, Problem 7.3](results/middle-automorphisms/) | A loop of order 256 fails the antiautomorphic inverse property even though every middle inner mapping in every loop isotope is an automorphism. | [✅](lean/Universal.lean) | [Proof](results/middle-automorphisms/PROOF.md) |
+| [Cazenave on Laplacian energy, N2b](results/laplacian-energy/) | A connected graph on 40 vertices has energy at most 64, below the proposed lower bound of 66. | [✅](lean/EnergyAnswer.lean) | [Proof](results/laplacian-energy/PROOF.md) |
 
 ## Verification
 
