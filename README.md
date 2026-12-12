@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **56** | 54 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 592 [modules](lean/README.md) · 3525 [declarations](lean/proofs.json) |
+| **57** | 54 ✅ · 0 🟢 · 3 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 594 [modules](lean/README.md) · 3539 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -70,6 +70,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The exponential remainder in Filmus, Oren and Soundararajan’s Conjecture 5.3 (November 2016)](results/median-voter/) | False for the lower median of normalized uniform draws. Every interior quota interval contains a fixed quota where the error fails to be $o(n^{-2})$ along even sizes. | [✅](lean/FosMedian.lean) | [Proof](results/median-voter/PROOF.md) |
 | [Conjecture 1.5 of Gomez et al. on optimal means after a permutation of geometric weights](results/dyadic-prefix/) | Every optimal set begins with $1,\ldots,n-3$ for $n\ge k+1$, one step earlier than conjectured. | [✅](lean/DyadicAnswer.lean) | [Proof](results/dyadic-prefix/PROOF.md) |
 | [Wang and Cheng’s conjecture on the likelihood ratio of exponential maxima (2)](results/parallel-rates/) | False even when all rates increase by one. This works in every dimension $n\ge9\,586\,982$. | [✅](lean/RateAnswer.lean) | [Proof](results/parallel-rates/PROOF.md) |
+| [Micha, Panda and Varsamis on fully dynamic clustering at the exact quota (§7)](results/exact-dynamic-clustering/) | For a fixed feasible set with attained enclosing minima, 15 exchanges per insertion or deletion suffice for factor 190 at the current quota $\lceil n/k\rceil$. | [🟡](lean/CommitteeSwitch.lean) | [Proof](results/exact-dynamic-clustering/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

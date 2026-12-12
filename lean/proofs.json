@@ -590,5 +590,7 @@
   "RateBalance": ["ParallelRates.exp_nat_two", "ParallelRates.balance"],
   "RateVector": ["ParallelRates.Basic", "ParallelRates.LLarger", "ParallelRates.rates", "ParallelRates.rates_pos", "ParallelRates.rates_sorted", "ParallelRates.common_basic", "ParallelRates.common_shift"],
   "RateScore": ["ParallelRates.score_lt", "ParallelRates.densityRatio", "ParallelRates.ratio_deriv_neg", "ParallelRates.ratio_fails"],
-  "RateAnswer": ["ParallelRates.density", "ParallelRates.LR", "ParallelRates.rates_cdf", "ParallelRates.rates_density", "ParallelRates.counterexamples"]
+  "RateAnswer": ["ParallelRates.density", "ParallelRates.LR", "ParallelRates.rates_cdf", "ParallelRates.rates_density", "ParallelRates.counterexamples"],
+  "QuotaPlan": ["MovingCenters.period_bounds", "MovingCenters.batch_feasible", "MovingCenters.update_bounds", "MovingCenters.qualified_cover", "MovingCenters.choose_leaders", "MovingCenters.Covers.fair", "MovingCenters.blend_cover", "MovingCenters.omit_cover"],
+  "CommitteeSwitch": ["MovingCenters.fill", "MovingCenters.required_card", "MovingCenters.required_cost", "MovingCenters.repair", "MovingCenters.switch_step", "MovingCenters.interpolation"]
 }
