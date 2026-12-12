@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **38** | 38 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 311 [modules](lean/README.md) · 2288 [declarations](lean/proofs.json) |
+| **39** | 39 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 317 [modules](lean/README.md) · 2313 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -50,6 +50,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Krotov, Problem 2 on affine factorizations](results/affine-lines/) | Yes in $\mathbb Q^3$. For infinite affine spaces over a field with more than two elements, existence is equivalent to dimension at least three. Finite existence remains separate. | [✅](lean/AffineClassification.lean) | [Proof](results/affine-lines/PROOF.md) |
 | [Kroer–Peters, nonlinear preferences under funding caps](results/capped-ces/) | One convex minimization gives a Lindahl equilibrium for mixed CES preferences, including linear, Cobb–Douglas and fixed-proportions participants in the same market. | [✅](lean/CappedCES.lean) | [Proof](results/capped-ces/PROOF.md) |
 | [Cyrusian, Domat, Ren and Ward, Conjecture 1](results/last-support-gap/) | No. A gap of three between consecutive support sizes occurs for the last time at $2541$, where the support sizes are $1,5,8$ and the largest gap is four. | [✅](lean/LastAnswer.lean) | [Proof](results/last-support-gap/PROOF.md) |
+| [Bednay and Bozóki, dice for Paley tournaments](results/paley-dice/) | For every prime $p>3$ with $p\equiv3\pmod8$, a single construction realizes the tournament with $(p-1)/2$ faces per die. At three, one face cannot realize the cycle. | [✅](lean/PaleyMain.lean) | [Proof](results/paley-dice/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

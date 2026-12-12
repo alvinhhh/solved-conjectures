@@ -309,5 +309,11 @@
   "LastSpread": ["LastGap.takePos_bit", "LastGap.takePos_zero"],
   "LastAnswer": ["LastGap.last", "LastGap.counterexample"],
   "LastRange": ["LastGap.blocks", "LastGap.exclude_three"],
-  "LastTail": ["LastGap.tail"]
+  "LastTail": ["LastGap.tail"],
+  "PaleyBands": ["PaleyDice.bands"],
+  "PaleyCut": ["PaleyDice.choose_cut"],
+  "PaleyChar": ["PaleyDice.chi_zero", "PaleyDice.chi_mul", "PaleyDice.chi_neg", "PaleyDice.chi_sum", "PaleyDice.square_ne", "PaleyDice.orbit_sum", "PaleyDice.squares_card", "PaleyDice.sum_val", "PaleyDice.two_ne", "PaleyDice.moment_dvd", "PaleyDice.moment_factor"],
+  "PaleyHalves": ["PaleyDice.part_zero", "PaleyDice.part_step", "PaleyDice.twice_moment", "PaleyDice.quarter_sum", "PaleyDice.translation"],
+  "PaleyRows": ["PaleyDice.rank_bounds", "PaleyDice.rank_injective", "PaleyDice.margin_nonzero", "PaleyDice.margin_zero", "PaleyDice.margin_swap"],
+  "PaleyMain": ["PaleyDice.paley_dice", "PaleyDice.paley_three_mod_eight"]
 }
