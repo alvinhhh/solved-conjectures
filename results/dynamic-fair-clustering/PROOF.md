@@ -1,6 +1,6 @@
 # Unbounded loss with three or five centers
 
-[Question, sources and verification](README.md) · [Finite tests](verify.py)
+[Question, sources and verification](README.md) · [Formal construction](FORMAL.md) · [Finite tests](verify.py)
 
 ## 1. What changes on an insertion?
 
@@ -280,7 +280,7 @@ since $m=\lfloor101A\rfloor>101A-1$ and $100+\eta\le101$. Thus $o$ blocks at fac
 
 The theorem `ThreeCenters.reduced_loss` gives a finite adaptive strategy against every response satisfying these tests on the three-center state space. It chooses $m$ before any response and includes the terminal quota and strict loss. Theorem `Position.certified_reply` projects a retained triple to a legal step. The two possible spare choices are both defined by `Position.replies`. Neither needs to be attainable for a particular tie policy.
 
-The construction of the graph and arrival sequence, the proof that their actual populations realize the counts and tests, the translation of the paper's algorithms into response traces and the extension to distinct voters and extra sites in this section are written arguments. They are needed for the full statement of Theorem 2.
+[CaptureGames.lean](../../lean/CaptureGames.lean) proves both theorems from the initial population through a forced fairness violation. The [formal construction](FORMAL.md) specifies its direct integer metric and its exact order of arrivals. It puts each refill before the three base arrivals and interleaves the preparation triples. It proves the retention tests on the actual populations. Both proofs cover nearest assignments and least-radius capture events, including arbitrary orders at a tie and later sweeps. The alternate shortest-path metric in this section illustrates the argument independently.
 
 ## 8. What the finite tests check
 
