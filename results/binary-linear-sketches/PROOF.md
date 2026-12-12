@@ -1,6 +1,6 @@
 # When can a best binary linear sketch exist?
 
-[Questions, verification and references](README.md) · 11 December 2026 · Unrefereed
+[Questions, verification and references](README.md) · [Lean proof of the limit and existence criteria](../../lean/SketchResults.lean) · 11 December 2026 · Unrefereed
 
 ## The experiment
 
@@ -105,7 +105,7 @@ The function on either side factors as $(x-x^2)/(1+x)$ times $1+x+\cdots+x^{m-2}
 
 ## 3. Existence of a greatest sketch at every finite size
 
-**Theorem 3.** For distinct interior parameters, a best binary linear sketch exists if and only if truncation is best. If at least one law is deterministic, a best sketch always exists. In particular, outside $R_{k,n}$ one exists exactly in the deterministic case.
+**Theorem 3.** For distinct interior parameters, a best binary linear sketch exists if and only if truncation is best. If at least one noise parameter is 0 or 1, a best sketch always exists. In particular, outside $R_{k,n}$ one exists exactly when some noise parameter is 0 or 1.
 
 By CGT’s result it remains to treat equal nonzero signs. Again use $0\le a<b<1/2$ and $1\le k<n$.
 

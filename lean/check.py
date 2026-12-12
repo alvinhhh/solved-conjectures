@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -86,6 +87,38 @@ def audit(text, expected=()):
         raise SystemExit(f"Missing axiom reports for {sorted(missing)}")
 
 
+def objects(directory, name):
+    """Fingerprint every local object part, including any private declarations."""
+    base = directory / f"{name}.olean"
+    parts = [base, *sorted(directory.glob(f"{name}.olean.*"))]
+    for path in parts:
+        if path.is_symlink() or not path.is_file() or path.stat().st_size == 0:
+            raise SystemExit(f"Missing or invalid compiler output: {path.name}")
+    files = {p.name: hashlib.sha256(p.read_bytes()).digest() for p in parts}
+    if (base.name + ".server" in files) != (base.name + ".private" in files):
+        raise SystemExit(f"Incomplete object parts for {name}")
+    return files
+
+
+def replay(name, directory, env, compile_cmd):
+    """Replay precisely the freshly compiled local module via pinned LeanChecker."""
+    if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*", name):
+        raise SystemExit(f"Expected a single module name: {name}")
+    source = directory / "KernelReplay.lean"
+    source.write_text(
+        "import LeanChecker\nopen Lean\n#eval do\n"
+        "  initSearchPath (← findSysroot)\n"
+        f'  let target := Name.mkSimple "{name}"\n'
+        f'  unless (← findOLean target) == (System.FilePath.mk {json.dumps(str(directory / (name + ".olean")))}) do\n'
+        '    throw <| IO.userError "Unexpected module path"\n'
+        '  replayFromImports target\n'
+        f'  IO.println "replaying {name}"\n'
+    )
+    output = run(*compile_cmd, "-R", directory, source, env=env)
+    if output.splitlines() != [f"replaying {name}"]:
+        raise SystemExit(f"No unambiguous kernel replay for {name}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("modules", nargs="*", help="Root modules, default all")
@@ -97,21 +130,25 @@ def main():
     with tempfile.TemporaryDirectory(prefix="lean-check-") as tmp:
         env = dict(os.environ, LEAN_PATH=os.pathsep.join([tmp, *paths]), LEAN_NUM_THREADS="1")
         compile_cmd = ["lean", "-j1", "-DwarningAsError=true"]
+        built = {}
+        directory = Path(tmp)
         for name in order:
             print(f"Compiling {name}", flush=True)
             obj = Path(tmp, f"{name}.olean")
             audit(run(*compile_cmd, "-o", obj, name + ".lean", env=env))
-            if not obj.is_file():
-                raise SystemExit(f"Missing object for {name}")
+            built[name] = objects(directory, name)
         expected = [t for name in order for t in registry[name]]
         report = Path(tmp, "AxiomReport.lean")
         report.write_text("".join(f"import {m}\n" for m in order) +
                           "".join(f"#print axioms {t}\n" for t in expected))
         audit(run(*compile_cmd, "-R", tmp, report, env=env), expected)
         for name in order:
-            result = run("leanchecker", "-v", name, env=env)
-            if f"replaying {name}" not in result.splitlines():
-                raise SystemExit(f"No kernel replay for {name}")
+            if built[name] != objects(directory, name):
+                raise SystemExit(f"Object changed before replay: {name}")
+            replay(name, directory, env, compile_cmd)
+        for name in order:
+            if built[name] != objects(directory, name):
+                raise SystemExit(f"Object changed during replay: {name}")
     print(f"Checked {len(order)} modules and {len(expected)} named declarations.")
 
 

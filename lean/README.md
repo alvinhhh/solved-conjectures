@@ -11,7 +11,7 @@ lake exe cache get
 lake env python3 -B check.py
 ```
 
-The first command fetches the dependencies and mathlib build cache. The second checks the compiler version and package Git revisions, recompiles the local sources in a temporary directory with warnings treated as errors, and imports the resulting modules into a separate file. It runs `#print axioms` on each declaration listed in [proofs.json](proofs.json). The permitted dependencies are `propext`, `Classical.choice` and `Quot.sound`. Finally, `leanchecker` replays each module's new declarations against its imports using Lean's kernel.
+The first command fetches the dependencies and mathlib build cache. The second checks the compiler version and package Git revisions, recompiles the local sources in a temporary directory with warnings treated as errors, and imports the resulting modules into a separate file. It runs `#print axioms` on each declaration listed in [proofs.json](proofs.json). The permitted dependencies are `propext`, `Classical.choice` and `Quot.sound`. Finally, the checker calls `replayFromImports` from the pinned toolchain’s `LeanChecker` separately for each compiled module. This is the kernel replay used by `leanchecker`. Each call checks the exact object path. The checker fingerprints the compiler outputs, including any server and private parts, and confirms that they remain unchanged through the audit.
 
 To check a single module and its local dependencies, pass the module name. For example,
 
