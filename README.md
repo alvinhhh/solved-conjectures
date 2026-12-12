@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **27** | 27 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 194 [modules](lean/README.md) · 1406 [declarations](lean/proofs.json) |
+| **28** | 28 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 219 [modules](lean/README.md) · 1486 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -39,6 +39,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Dailly on global reduction of subdivided stars](results/star-reduction/) | For connected subtraction with moves of sizes $1$ through $N$, reducing every arm modulo $N+1$ preserves the Grundy number for all stars exactly when $1\le N\le5$. | [✅](lean/StarReduction.lean) | [Proof](results/star-reduction/PROOF.md) |
 | [Prunescu–Shunia, Open Problem 11](results/recurrence-mod-div/) | Two quotient digits give an arithmetic proof of the remainder-first formula for recurrence terms. A common factor removes the correction for every $n\ge1$. | [✅](lean/ModDivOffset.lean) | [Proof](results/recurrence-mod-div/PROOF.md) |
 | [Gafni–Lavi–Tennenholtz on Deegan–Packel power](results/deegan-packel-ratio/) | The sharp ratio of aggregate power to weight share is $2$. The upper bound holds for every quota. | [✅](lean/PackelReal.lean) | [Proof](results/deegan-packel-ratio/PROOF.md) |
+| [Gafni–Lavi–Tennenholtz, Conjecture 6.1](results/weighted-voting-splits/) | Every simultaneous split preserves at least half the aggregate Shapley–Shubik power of the splitting voters. The factor is sharp. | [✅](lean/PivotUniform.lean) | [Proof](results/weighted-voting-splits/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
