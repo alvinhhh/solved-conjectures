@@ -1,6 +1,6 @@
 # The exact maximum number of targets reached by one source
 
-[Question and prior work](README.md) · [Lean theorem](../../lean/TransportExact.lean)
+[Question and prior work](README.md) · [Lean theorem](../../lean/TransportExact.lean) · [Average degrees](AVERAGES.md)
 
 Let $1\le m\le n$. A plan $P$ is an $m\times n$ nonnegative matrix with row sums $1/m$ and column sums $1/n$. It is optimal for a real matrix $C$ if it minimizes $\sum_{i,j} C_{ij}P_{ij}$ among these plans. Require
 

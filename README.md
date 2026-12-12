@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **42** | 42 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 367 [modules](lean/README.md) · 2536 [declarations](lean/proofs.json) |
+| **42** | 42 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 396 [modules](lean/README.md) · 2641 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -29,7 +29,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Cazenave on Laplacian energy, N2b](results/laplacian-energy/) | A connected graph on 40 vertices has energy at most 64, below the proposed lower bound of 66. | [✅](lean/EnergyAnswer.lean) | [Proof](results/laplacian-energy/PROOF.md) |
 | [Rupnik Poklukar on maximizing tree diameters](results/inverse-diameters/) | For exact maximum degree $\Delta\ge4$, at most nine final scores determine all maximizing diameters, including ties. | [✅](lean/InverseSelection.lean) | [Proof](results/inverse-diameters/PROOF.md) |
 | [Brower et al. on the frequency of tasty and bland gluings](results/gluing-frequencies/) | The limiting proportions for ordered presentations follow from the maximum gaps, blandness and extreme generators of the two factors. | [✅](lean/GlueGeneral.lean) | [Proof](results/gluing-frequencies/PROOF.md) |
-| [Johnson–Steinerberger on optimal transport](results/transport-degree/) | Under the rectangle cost condition, the largest possible source degree is $\lceil n/m\rceil + m-2$ for $2\le m\le n$, allowing tied optima. | [✅](lean/TransportExact.lean) | [Proof](results/transport-degree/PROOF.md) |
+| [Johnson–Steinerberger on optimal transport](results/transport-degree/) | Under the rectangle cost condition, the largest source degree is $\lceil n/m\rceil+m-2$ for $2\le m\le n$. A [piecewise bound for mean degrees](results/transport-degree/AVERAGES.md) is asymptotically sharp uniformly in $n\ge m$. | [✅](lean/AverageUniform.lean) | [Proof](results/transport-degree/PROOF.md) |
 | [Kroer–Peters on first-order methods for capped public goods](results/capped-dynamics/) | Explicit updates keep the reported allocation feasible and converge in both funding and personalized prices to a Lindahl equilibrium. | [✅](lean/CappedDynamics.lean) | [Proof](results/capped-dynamics/PROOF.md) |
 | [Liu on the cubes of triangle medians](results/liu-medians/) | The sharp inequality is strict for acute triangles. Among nonobtuse triangles, equality holds exactly for right isosceles triangles. | [✅](lean/LiuTriangle.lean) | [Proof](results/liu-medians/PROOF.md) |
 | [McNew–Setty on the covering function](results/covering-product/) | For positive coprime integers, $c(mn)\le c(m)c(n)$, with equality exactly when a factor is one. | [✅](lean/CoverProduct.lean) | [Proof](results/covering-product/PROOF.md) |
