@@ -90,4 +90,4 @@ $$
 H_\mu-H_\lambda=
 \frac{52099749201681956799576481762466}{9840639136723899683793611968721429}>0.
 $$
-The [checker](verify.py) computes this rational number a second way by differentiating the two-factor product. This additional example is outside the Lean theorem's construction. The proof for every stated dimension uses (1) and the sign identity above. We make no claim about the least failing dimension.
+The [checker](verify.py) computes this rational number a second way by differentiating the two-factor product. This additional example is outside the Lean theorem's construction. The proof for every stated dimension uses (1) and the sign identity above. The [separate common-increment supplement](uniform/PROOF.md) determines the least failing dimension, $1\,166\,905$, using exact interval arithmetic outside Lean.

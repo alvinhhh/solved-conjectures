@@ -14,13 +14,19 @@ Let $T(\lambda)$ be the maximum of independent exponential lifetimes with sorted
 
 ## How the counterexample works
 
-Use one rate $1$ and $m=n-1$ copies of a rate $b$ chosen so that $2^b=mb+1$. At time $\log 2$ the two groups contribute equally to the derivative of the log CDF. Raising all rates by one reduces the fast group's share. The factor $b$ amplifies that change in the derivative of the log density. A sum of four terms with known signs proves that the likelihood ratio decreases. This is a sufficient dimension bound for the common increment. Its optimal threshold remains undetermined.
+Use one rate $1$ and $m=n-1$ copies of a rate $b$ chosen so that $2^b=mb+1$. At time $\log 2$ the two groups contribute equally to the derivative of the log CDF. Raising all rates by one reduces the fast group's share. The factor $b$ amplifies that change in the derivative of the log density. A sum of four terms with known signs proves that the likelihood ratio decreases. The Lean proof gives a sufficient bound of $n\ge9\,586\,982$.
+
+## The exact threshold for a common increment
+
+[Increasing every rate by the same positive amount](uniform/PROOF.md) makes the density ratio strictly increasing for every positive rate vector through dimension $1\,166\,904$. Starting at $1\,166\,905$, each fixed positive increment admits a counterexample in every dimension. The lower bound covers arbitrary vectors, including ties. The first counterexample uses just two distinct rates.
+
+This sharp threshold is a written, computer-assisted result. [Two independent interval calculations and two sign checks](uniform/VERIFY.md) certify the boundary using integer and rational arithmetic.
 
 ## The exact threshold for the original cone
 
 For general basic increments and their nonnegative combinations, the implication holds in every dimension from 1 through 20 and fails in every dimension from 21 on. See the [dimension argument](threshold.md), including the [explicit 21-component example](twenty-one.md). Seven rates stay fixed in the example. The positive result reduces to a quadratic inequality verified on 2,683 rational boxes.
 
-This additional classification is a written, computer-assisted supplement. The badge covers the fully formalized disproof by a common increment. The exact threshold for the whole cone is outside Lean.
+This additional classification is a written, computer-assisted supplement. The badge covers the fully formalized disproof by a common increment. Both sharp thresholds are outside Lean.
 
 ## Related results
 
@@ -34,12 +40,13 @@ Searches through 12 December 2026 located no prior disproof of equation (2). Cov
 
 [`ParallelRates.counterexamples`](../../lean/RateAnswer.lean) proves the result in every stated dimension. The Lean argument uses the [product of exponential measures](../../lean/RateProduct.lean) and the derivative of the CDF of the coordinate maximum. It checks positive, sorted vectors, the common increment and both vector conditions, positivity of the densities on positive times, the negative derivative and failure of monotonicity. A [second CDF lemma](../../lean/RateIndependence.lean) also works for an arbitrary independent family with the specified marginal CDFs.
 
-See the [Lean reproduction instructions](../../lean/README.md). Run `lake env python3 -B check.py RateAnswer` in the Lean directory for the common-increment theorem. From this result directory run the exact checks for that theorem and the two parts of the supplement.
+See the [Lean reproduction instructions](../../lean/README.md). Run `lake env python3 -B check.py RateAnswer` in the Lean directory for the common-increment theorem. From this result directory, run the exact checks for that theorem and both supplements.
 
 ```sh
 python3 -B verify.py
 python3 -IB certificate.py
 python3 -IB witness.py
+python3 -IBO uniform/test_certificates.py
 ```
 
 The first checker verifies polynomial identities over the rationals, the threshold arithmetic and two different formulas for the density's log derivative. It also gives an independent integer-rate example at $n=9\,586\,982$. This last example is a separate calculation. The theorem uses real rates chosen by the intermediate value theorem.

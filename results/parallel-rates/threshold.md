@@ -1,6 +1,6 @@
 # The exact dimension threshold for the likelihood-ratio implication
 
-In [Wang and Cheng, pp. 2–3, equation (2)](https://www.columbia.edu/~bc2159/LR5.pdf#page=2), the implication for **all** pairs of positive nondecreasing rate vectors in dimension $n$ holds precisely for $1\le n\le20$. The authors proved the range through five and reported simulations through ten. This proof of the positive range uses a two-variable inequality with a rational interval certificate. [The explicit counterexample](twenty-one.md) handles all larger dimensions. The all-rates-increased-by-one problem is a further restriction and can have a different threshold.
+In [Wang and Cheng, pp. 2–3, equation (2)](https://www.columbia.edu/~bc2159/LR5.pdf#page=2), the implication for **all** pairs of positive nondecreasing rate vectors in dimension $n$ holds precisely for $1\le n\le20$. The authors proved the range through five and reported simulations through ten. This proof of the positive range uses a two-variable inequality with a rational interval certificate. [The explicit counterexample](twenty-one.md) handles all larger dimensions. The [common-increment restriction](uniform/PROOF.md) holds through dimension $1\,166\,904$ and fails from the next dimension on.
 
 ## 1. A gradient at fixed time
 
