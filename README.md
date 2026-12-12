@@ -20,6 +20,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Code-loop representations of the same degree and type](results/code-loop-types/) | No. Two reduced codes of length 23 represent the same loop but have different weight distributions. | [✅](lean/CodeLoopTypes.lean) | [Proof](results/code-loop-types/PROOF.md) |
 | [Goel–Jiang–Zhou on the fractional Nash core](results/fractional-nash-core/) | Every voter’s unweighted utility is identical across all solutions, even with different weights. | [✅](lean/Nash.lean) | [Proof](results/fractional-nash-core/PROOF.md) |
 | [Liggett on positive cubic factors](results/liggett-p3/) | No. A positive sextic satisfies every $\sqrt{2}$ inequality strictly but has no such factorization. | [✅](lean/LiggettSix.lean) | [Proof](results/liggett-p3/PROOF.md) |
+| [Kroer–Peters on public goods with funding caps](results/capped-utilities/) | Every optimum of Program (16) gives the same individual utilities for fixed normalized values. | [✅](lean/CappedUtilities.lean) | [Proof](results/capped-utilities/PROOF.md) |
 
 ## Verification
 

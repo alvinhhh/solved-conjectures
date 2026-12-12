@@ -56,5 +56,6 @@
   "WordMorphism": ["WordSupremum.stream_eq", "WordSupremum.ACEI_eq", "WordSupremum.F_eq"],
   "WordRelabel": ["WordSupremum.transport"],
   "WordSupremum": ["WordSupremum.inner_supremum", "WordSupremum.problem_two", "WordSupremum.F_exact", "WordSupremum.upper_F_exact", "WordSupremum.exact_for_alphabets"],
-  "WordZone": ["WordsLower.single"]
+  "WordZone": ["WordsLower.single"],
+  "CappedUtilities": ["CapProgram.fund_mid", "CapProgram.spend_mid", "CapProgram.Feasible.mid", "CapProgram.Feasible.entry_le", "CapProgram.Feasible.fund_nonneg", "CapProgram.optimal_mid", "CapProgram.col_gain", "CapProgram.Optimal.exhaust", "CapProgram.Optimal.transfer", "CapProgram.changed_interior", "CapProgram.Optimal.pays", "CapProgram.cross", "CapProgram.unchanged", "CapProgram.conversion", "CapProgram.utility_unique", "CapProgram.Admissible.fund_le_total", "CapProgram.admissible_iff", "CapProgram.Solves.optimal", "CapProgram.unique_utilities"]
 }
