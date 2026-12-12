@@ -394,5 +394,13 @@
   "AverageDesign": ["Transport.Average.packing_depth", "Transport.Average.eventually_packing"],
   "AverageTransition": ["Transport.Average.Transition.Col", "Transport.Average.Transition.plan", "Transport.Average.Transition.nonneg", "Transport.Average.Transition.positive", "Transport.Average.Transition.column", "Transport.Average.Transition.degree", "Transport.Average.Transition.load_slope", "Transport.Average.Transition.free", "Transport.Average.transition_plan", "Transport.Average.transition_coverage", "Transport.Average.transition_count", "Transport.Average.transition_lower"],
   "AverageBounded": ["Transport.Average.bounded"],
-  "AverageUniform": ["Transport.Average.uniform_lower", "Transport.Average.uniform_ratio", "Transport.Average.mean_ratios", "Transport.Average.leading", "Transport.Average.ratio_tendsto", "Transport.Average.leading_tendsto"]
+  "AverageUniform": ["Transport.Average.uniform_lower", "Transport.Average.uniform_ratio", "Transport.Average.mean_ratios", "Transport.Average.leading", "Transport.Average.ratio_tendsto", "Transport.Average.leading_tendsto"],
+  "MedBase": ["Med.Z", "Med.EvenPt", "Med.D", "Med.area", "Med.Bal", "Med.Bal.rot", "Med.Bal.swap", "Med.combo", "Med.pair", "Med.Site", "Med.Good", "Med.Tri", "Med.Tri.rot", "Med.Tri.swap", "Med.Good.opp", "Med.small", "Med.Tri.weights"],
+  "MedArea": ["Med.Tri.indep", "Med.coeff", "Med.area_rot", "Med.area_swap", "Med.Tri.area_ne", "Med.Tri.integral", "Med.Least", "Med.Tri.minimize", "Med.Least.rot", "Med.Least.swap", "Med.Least.first", "Med.Least.center"],
+  "MedRay": ["Med.Ray", "Med.Least.lin", "Med.Least.short", "Med.Least.cone", "Med.Least.sector", "Med.Least.rays"],
+  "MedRigidity": ["Med.Least.summand", "Med.Tri.det_or_eq", "Med.Fixed", "Med.Least.extreme", "Med.Least.member", "Med.rigidity"],
+  "MedSource": ["Med.pts", "Med.Mid", "Med.Mediated", "Med.MMS", "Med.EvenPt.int", "Med.midpt", "Med.basic", "Med.low", "Med.finite_pts", "Med.balance"],
+  "MedAnswer": ["Med.reflected", "Med.missing", "Med.forced", "Med.planar"],
+  "MedFinite": ["Med.FiniteMediated", "Med.finiteMMS", "Med.finite_bound", "Med.finite_eq", "Med.finite_planar"],
+  "MedGreatest": ["Med.greatest", "Med.finite_greatest", "Med.dichotomy"]
 }

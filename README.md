@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **42** | 42 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 396 [modules](lean/README.md) · 2641 [declarations](lean/proofs.json) |
+| **43** | 43 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 404 [modules](lean/README.md) · 2704 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -54,6 +54,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Glen and Simpson, normalized total run length](results/total-run-length/) | The sum of the lengths of all runs in a nonempty word of length $n$ is at most $n^2/2$. Only a pair of identical letters attains equality. | [✅](lean/RunAnswer.lean) | [Proof](results/total-run-length/PROOF.md) |
 | [Cyrusian, Domat, Ren and Ward, Conjecture 4](results/compound-infinity-interval/) | For any compound sequence, all gaps between successive maximum multiplicities form an initial interval $1,\ldots,D$, including gaps seen only finitely often. | [✅](lean/IntervalAll.lean) | [Proof](results/compound-infinity-interval/PROOF.md) |
 | [Sharp test for power counts in permutation packings](results/power-cutoff/) | At overlap $m>0$, testing against the base $N(2)$ first suffices at $\max(3,\lceil m/3\rceil)$ copies, except that $8,9$ need four and $12$ needs five. | [✅](lean/Cutoff.lean) | [Proof](results/power-cutoff/PROOF.md) |
+| [Reznick’s planar mediated-set dichotomy](results/planar-mediated-sets/) | For an even lattice triangle, the greatest mediated set is either the vertices and edge midpoints or every lattice point in the triangle. | [✅](lean/MedGreatest.lean) | [Proof](results/planar-mediated-sets/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
