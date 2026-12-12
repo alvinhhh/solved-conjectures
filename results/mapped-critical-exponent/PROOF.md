@@ -12,6 +12,8 @@ $$
 
 The source uses $\mathrm{ACE}$ for $A$ and $\mathrm{ACE}_I$ for the inner supremum. The length limsup is taken with the morphism fixed. We prove an upper bound for each word and morphism, then construct ratios approaching it. We make no assertion that the supremum is attained.
 
+The [Lean proof](../../lean/WordAnswer.lean) establishes the same supremum. It uses finite windows for the upper bound and a different sequence of gaps for the lower bound. The [verification notes](README.md#lean-proof) explain the two constructions.
+
 ## 1. The upper bound
 
 ### A tiling lemma

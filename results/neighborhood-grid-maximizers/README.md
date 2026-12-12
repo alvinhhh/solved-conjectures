@@ -29,6 +29,8 @@ In the [final module](../../lean/GridCount.lean), `Grid.swap_classification` giv
 
 The authors proved the sorting bound and constructed both families in Theorem 6.2 and Lemmas 6.10–6.12. They also checked the $2\times3$ case. The contribution here is necessity for every eligible rectangle. The $2\times2$ case is expressly excluded. The [earlier MathOverflow discussion](https://mathoverflow.net/questions/280429/) concerns the upper bound for squares. [Uhlmann’s historical account](https://doi.org/10.1016/j.jpdc.2020.04.001) was accessible only in part.
 
+Sinkovits, Oran and Boris, [The Stability and Multiplicity of the Monotonic Lagrangian Grid](https://archive.org/details/DTIC_ADA325866) (1997), §II, Appendix and Table 1, give a bound on the number of admissible orderings and enumerate them for sample configurations. The report does not give a classification of all maximizing point sets.
+
 We checked [preprint revisions](https://arxiv.org/abs/1710.03435), the journal, author pages, talks, citation indexes, forums, GitHub and the [reference catalogue](https://github.com/1337isnot1337/solved-conjectures/tree/fe3cce1ac8ecd8016a206100f1fb5013b58b3795). Searches included neighborhood and neighbourhood grids, stable-state maximizers, the Fibonacci count and the Monotonic Lagrangian Grid. We found no prior full classification. These searches cannot establish priority.
 
 AI systems developed and formalized the converse and the count, and independently reviewed the arguments against the source.

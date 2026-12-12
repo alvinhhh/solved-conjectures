@@ -35,6 +35,8 @@ The Python script checks 5,771 local reverse transitions, the forward transition
 
 The [original paper](https://arxiv.org/abs/1710.03435) supplies the construction and the first seven cases, also recorded by Skrodzki in [OEIS A394932](https://oeis.org/A394932). The related [MathOverflow discussion](https://mathoverflow.net/questions/280429/) concerns the upper bound on the number of stable states. [Uhlmann’s article](https://doi.org/10.1016/j.jpdc.2020.04.001) concerns the earlier Monotonic Lagrangian Grid. Only portions of that article were accessible.
 
+Sinkovits, Oran and Boris, [The Stability and Multiplicity of the Monotonic Lagrangian Grid](https://archive.org/details/DTIC_ADA325866) (1997), §II, Appendix and Table 1, give a bound on the number of admissible orderings and enumerate them for sample configurations. The report does not give the three-column family at arbitrary height.
+
 We checked the journal and preprint versions, author pages and talks, citation indexes, alternate grid terminology, forums, public repositories and the [reference catalogue](https://github.com/1337isnot1337/solved-conjectures/tree/68cd93d755cb0263d3aaec2acce9d6334cb2c87e). Searches for unique stable states, the conjecture number, the rank construction and the OEIS identifier found no earlier all-height proof. These searches cannot certify priority.
 
 AI systems developed the all-height proof, formalized it and independently checked the reasoning and the correspondence with the source.
