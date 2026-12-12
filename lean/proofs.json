@@ -26,5 +26,7 @@
   "BKKP": ["BKKP.desc_symm", "BKKP.addcomm", "BKKP.extra", "BKKP.extraP", "BKKP.detR", "BKKP.detL", "BKKP.eval_eq", "BKKP.uf", "BKKP.valid_add", "BKKP.valid_phi", "BKKP.c0", "BKKP.c1", "BKKP.c2", "BKKP.c3", "BKKP.c4", "BKKP.c5", "BKKP.ext", "BKKP.revertBit", "BKKP.combine", "BKKP.demux", "BKKP.unit", "BKKP.comm", "BKKP.solve", "BKKP.undo", "BKKP.inverse", "BKKP.aaip", "BKKP.topF", "BKKP.flip", "BKKP.flexible", "BKKP.failure", "BKKP.problem75"],
   "AllIsotopes": ["BKKP.all_flexible", "BKKP.universal_aaip_implies_middle", "BKKP.ten_bits", "BKKP.problem75_all"],
   "CodeLoopTypes": ["CodeLoopTypes.repA", "CodeLoopTypes.repB", "CodeLoopTypes.matching", "CodeLoopTypes.reduced", "CodeLoopTypes.inequivalent", "CodeLoopTypes.isLoop", "CodeLoopTypes.moufang", "CodeLoopTypes.nonassoc", "CodeLoopTypes.counterexample"],
-  "Nash": ["Nash.Core.bound", "Nash.Core.column", "Nash.Core.unique", "Nash.asCore", "Nash.utility_unique", "Nash.utility_unique_withBot"]
+  "Nash": ["Nash.Core.bound", "Nash.Core.column", "Nash.Core.unique", "Nash.asCore", "Nash.utility_unique", "Nash.utility_unique_withBot"],
+  "LiggettSix": ["LiggettSix.witness_expansion", "LiggettSix.witness_degree", "LiggettSix.witness_coeff_positive", "LiggettSix.witness_log_concavity", "LiggettSix.witness_positive", "LiggettSix.bad_irreducible", "LiggettSix.witness_not_P3", "LiggettSix.counterexample"],
+  "LiggettFour": ["LiggettSix.quartic_degree", "LiggettSix.quartic_not_P3", "LiggettSix.no_uniform_constant"]
 }

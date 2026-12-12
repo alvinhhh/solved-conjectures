@@ -19,6 +19,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Britten–Kinyon–Kunen–Phillips · Problem 7.5](results/universal-flexibility/) | Yes. A commutative universally flexible loop of order 1,024 satisfies AAIP and fails the middle Bol identity. | [✅](lean/AllIsotopes.lean) | [Proof](results/universal-flexibility/PROOF.md) |
 | [Code-loop representations of the same degree and type](results/code-loop-types/) | No. Two reduced codes of length 23 represent the same loop but have different weight distributions. | [✅](lean/CodeLoopTypes.lean) | [Proof](results/code-loop-types/PROOF.md) |
 | [Goel–Jiang–Zhou on the fractional Nash core](results/fractional-nash-core/) | Every voter’s unweighted utility is identical across all solutions, even with different weights. | [✅](lean/Nash.lean) | [Proof](results/fractional-nash-core/PROOF.md) |
+| [Liggett on positive cubic factors](results/liggett-p3/) | No. A positive sextic satisfies every $\sqrt{2}$ inequality strictly but has no such factorization. | [✅](lean/LiggettSix.lean) | [Proof](results/liggett-p3/PROOF.md) |
 
 ## Verification
 
