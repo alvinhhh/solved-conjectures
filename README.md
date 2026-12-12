@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **64** | 59 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 729 [modules](lean/README.md) · 4124 [declarations](lean/proofs.json) |
+| **65** | 60 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 755 [modules](lean/README.md) · 4226 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -78,6 +78,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Kurz on inverse power indices · Conjectures 1 and 13](results/inverse-power-indices/) | For the target $(3/4,1/4,0,\ldots)$ the total absolute error is at least $1/3$ for Shapley–Shubik and $14/37$ for normalized Banzhaf. The stronger voter-dependent bound also holds. | [✅](lean/InversePower.lean) | [Proof](results/inverse-power-indices/PROOF.md) |
 | [Kurz on approximating Shapley–Shubik power](results/shapley-rounding/) | If $k$ voters hold all but $\delta$ of the power, a game on those voters approximates the full vector with total error at most $2(1+k(2+2^{k+1}))\delta$. | [✅](lean/AEApprox.lean) | [Proof](results/shapley-rounding/PROOF.md) |
 | [Emanouilidis–Wang and Wang–Cheng on two exponential rates](results/critical-direction/) | Adding $h(1,c)$ preserves likelihood-ratio order for all admissible pairs exactly on $[-1,c_*]$. Three stationary equations determine the endpoint, where the ratio still increases strictly. | [✅](lean/DirectionEqual.lean) | [Proof](results/critical-direction/PROOF.md) |
+| [El Maazouz and Pitman’s Bernoulli clock (Question 3.8)](results/bernoulli-clock/) | An exact formula gives the greatest multiplier with nonnegative degree-$n$ Bernstein coefficients. The maximizing indices and all ties follow a pattern modulo four. | [✅](lean/ClockGreatest.lean) | [Proof](results/bernoulli-clock/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
