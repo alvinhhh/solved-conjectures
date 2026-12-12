@@ -4,6 +4,8 @@
 
 For a vector of positive rates $\lambda$, let $T(\lambda)$ be the maximum of independent exponential lifetimes with those rates. Write $f_\lambda$ for its density. The assertion $T(\lambda)\ge_{\rm lr}T(\mu)$ requires $f_\lambda/f_\mu$ to be nondecreasing on $(0,\infty)$.
 
+The [second construction](COMMON_FAILURE.md) gives failure in every dimension from $1\,166\,905$ onwards by extending a single example. Here is an independent family with a fixed evaluation time.
+
 **Theorem.** In every dimension $n\ge 9\,586\,982$ there are sorted positive rate vectors $\lambda,\mu$ with $\mu_i=\lambda_i+1$ for every $i$ such that
 $$
 \left(\frac{f_\lambda}{f_\mu}\right)'(\log 2)<0.

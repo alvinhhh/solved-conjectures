@@ -645,5 +645,11 @@
   "InnerGraph": ["InnerMatrix.obstruction"],
   "InnerMatrix": ["InnerMatrix.Mat.ext", "InnerMatrix.Mat.reduce_mul", "InnerMatrix.Mat.submonoid_rf", "InnerMatrix.TU", "InnerMatrix.UT", "InnerMatrix.fg", "InnerMatrix.t_pow", "InnerMatrix.u_pow", "InnerMatrix.domain_form", "InnerMatrix.fix_zero", "InnerMatrix.separation", "InnerMatrix.q_ne_zero", "InnerMatrix.p_fixes_q", "InnerMatrix.p_fixes_zero"],
   "InnerResult": ["InnerMatrix.not_rf_inner", "InnerMatrix.problem_7_3"],
-  "InnerSemantics": ["InnerMatrix.reverse_generator", "InnerMatrix.reverse_mem", "InnerMatrix.inner_hom", "InnerMatrix.partial_isomorphism"]
+  "InnerSemantics": ["InnerMatrix.reverse_generator", "InnerMatrix.reverse_mem", "InnerMatrix.inner_hom", "InnerMatrix.partial_isomorphism"],
+  "UniformExp": ["UniformRaise.exp_one", "UniformRaise.exp_two", "UniformRaise.exp_big", "UniformRaise.exp_big_one"],
+  "UniformScore": ["UniformRaise.sharp_score"],
+  "UniformPad": ["UniformRaise.density_pad", "UniformRaise.density_pad_pos"],
+  "UniformFixed": ["UniformRaise.fixed_derivative", "UniformRaise.fixed_failure"],
+  "UniformStep": ["UniformRaise.Failure", "UniformRaise.step"],
+  "UniformAnswer": ["UniformRaise.base", "UniformRaise.failures"]
 }

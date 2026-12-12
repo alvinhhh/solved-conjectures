@@ -1,6 +1,6 @@
 # The least dimension of failure for a common increment of the exponential rates
 
-**Written supplement with exact arithmetic.** This threshold is outside the [Lean proof](../README.md). [Reproduce the calculations](VERIFY.md).
+**Written supplement with exact arithmetic.** The positive range and scaling argument are written here. The [unit increase](../COMMON_FAILURE.md) has a separate Lean proof in every failing dimension. [Reproduce the calculations](VERIFY.md).
 
 ## Statement
 
