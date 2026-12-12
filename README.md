@@ -8,7 +8,6 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | --- | --- | :---: | --- |
 | [Wang’s balanced spider threshold](results/wang-spider-threshold/) | For every $p\ge5$, the last tie occurs at $p\lfloor(p-2)^2/4\rfloor+2$. | ⬜ | [Proof](results/wang-spider-threshold/PROOF.md) |
 | [Foster–Saarela–Vanhatalo on mapped exponents](results/mapped-critical-exponent/) | The exact supremum is $F(n)=2n-2$ for every $n\ge2$. | [✅](lean/WordAnswer.lean) | [Proof](results/mapped-critical-exponent/PROOF.md) |
-| [Baxter–Shattuck’s vincular patterns](results/vincular-wilf/) | The four avoidance classes are equinumerous. Two legal insertion statistics have the same distribution. | ⬜ | [Proof](results/vincular-wilf/PROOF.md) |
 | [Optimal binary linear sketches](results/binary-linear-sketches/) | For distinct parameters, the compressed growing-rank limit and finite existence criterion both hold. | [✅](lean/SketchResults.lean) | [Proof](results/binary-linear-sketches/PROOF.md) |
 | [Lee–O’Neill–Van Over on restoring generators](results/restoring-generators/) | No. Restoring 34 removes the length set $\{4\}$ from an otherwise unchanged system. | [✅](lean/Omissions.lean) | [Proof](results/restoring-generators/PROOF.md) |
 | [Dailly–Moncel–Parreau on path periods](results/attachment-periods/) | No. One nine-vertex path with a growing arm doubles the least period from 8 to 16. | [✅](lean/Periods.lean) | [Proof](results/attachment-periods/PROOF.md) |
@@ -24,6 +23,12 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Britten–Kinyon–Kunen–Phillips, Problem 7.3](results/middle-automorphisms/) | A loop of order 256 fails the antiautomorphic inverse property even though every middle inner mapping in every loop isotope is an automorphism. | [✅](lean/Universal.lean) | [Proof](results/middle-automorphisms/PROOF.md) |
 | [Cazenave on Laplacian energy, N2b](results/laplacian-energy/) | A connected graph on 40 vertices has energy at most 64, below the proposed lower bound of 66. | [✅](lean/EnergyAnswer.lean) | [Proof](results/laplacian-energy/PROOF.md) |
 
+**Previously resolved · excluded from the original results above**
+
+| Problem | Correction | Verification | Proof |
+| --- | --- | :---: | --- |
+| [Baxter–Shattuck’s vincular patterns](results/vincular-wilf/) | [An earlier-dated proof](#corrections) establishes the counting equivalence. This proof compares legal insertion sites. | ⬜ | [Proof](results/vincular-wilf/PROOF.md) |
+
 ## Verification
 
 [Rebuild the Lean proofs and inspect their axioms](lean/README.md)
@@ -36,5 +41,11 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | ⬜ Written proof without Lean | The result relies on the supplied written argument. Any auxiliary computations are described separately. |
 
 AI systems developed the proofs and performed independent checks. These results have not been peer reviewed. Each novelty review describes the sources searched and the limits of that search. Corrections and withdrawals will be recorded in the relevant entry.
+
+## Corrections
+
+**11 December 2026 · [Baxter–Shattuck’s vincular patterns](results/vincular-wilf/)**
+
+We withdrew the claim of a new resolution after locating an [earlier-dated proof of the Wilf-equivalence](https://github.com/FlareZ123/sniper/commit/c28a317e416d7856b962e6ad658c6cfdd261452a). The [written proof](results/vincular-wilf/PROOF.md) remains available for its different refinement by legal insertion sites. We exclude this entry from the catalogue of original resolutions.
 
 Catalogue format inspired by [Cinna Davis’s collection](https://github.com/1337isnot1337/solved-conjectures).

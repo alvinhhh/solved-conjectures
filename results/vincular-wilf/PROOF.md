@@ -2,6 +2,8 @@
 
 [Result and references](README.md) · 11 December 2026 · Unrefereed
 
+**Priority correction, 11 December 2026.** The counting equivalence already appears in an [earlier-dated proof](https://github.com/FlareZ123/sniper/commit/c28a317e416d7856b962e6ad658c6cfdd261452a). See the [correction and comparison of statistics](README.md) for the scope of this argument.
+
 ## Statement
 
 Write $A_n$ for the permutations of $[n]$ avoiding $14$-$2$-$3$ and $P_n$ for those avoiding $2$-$14$-$3$. Thus, for each adjacent ascent $a,b$, the first condition forbids $a<c<d<b$ with $c,d$ appearing in that order after $b$. The second forbids $a<c<d<b$ with $c$ before $a$ and $d$ after $b$.
