@@ -1,15 +1,15 @@
 # One center exchange per update in proportionally fair clustering
 
-[Catalogue](../../README.md) · [Proofs](PROOF.md) · [Insertion policy](../../lean/GrowingAnswer.lean) · [Replacement estimates](../../lean/ReplacementBound.lean)
+[Catalogue](../../README.md) · [Proofs](PROOF.md) · [Insertion policy](../../lean/GrowingAnswer.lean) · [Replacement obstruction](../../lean/NestedAnswer.lean)
 
-**🟡 Partial Lean · Unrefereed · 12 December 2026 UTC**
+**✅ Fully Lean verified · Unrefereed · 12 December 2026 UTC**
 
 Micha, Panda and Varsamis ask in [§7, p. 25](https://arxiv.org/pdf/2612.10239v1#page=25) of [*Dynamic Consistent Proportionally Fair Clustering*](https://arxiv.org/abs/2612.10239v1) whether one exchange per update suffices for comparable guarantees. For a constant approximation at the exact quota $\lceil n/k\rceil$, the answer depends on the update.
 
 | Update | Answer with one exchange |
 | --- | --- |
 | [Single insertion](SPARSE.md) | **Yes.** A deterministic online policy achieves factor 126 whenever a finite factor is possible for all streams. |
-| [Atomic replacement](REPLACEMENTS.md) | **No.** Every online policy has worst-case factor $\Omega(\log^* k)$ even for distinct voters, all locations feasible and a fixed quota of two. |
+| [Atomic replacement](NESTED.md) | **No.** No constant suffices, even with distinct voters, all locations feasible and a fixed quota of two. |
 
 One exchange allows at most one new site in the size-$k$ committee. A replacement uses that budget for the **entire** departure and arrival. The lower bound leaves open the case with one exchange allowed separately for each of those two operations. The [fully dynamic result](../exact-dynamic-clustering/) allows more exchanges. The [three reactive rules](../dynamic-fair-clustering/) form a restricted class of policies.
 
@@ -33,9 +33,9 @@ The paper’s [Theorem 3.1](https://arxiv.org/pdf/2612.10239v1#page=7) already r
 
 ### Why one exchange fails
 
-In remote regions, place two voters who initially need only one center between them. A new arrival beside an uncovered voter forces the policy to use its one new center there. Each such arrival replaces a voter removed from a target graph. The adversary can therefore thin out the target population while making it impossible to add a center there.
+In remote regions, place two voters who initially need only one center between them. A new arrival beside an uncovered voter forces the policy to use its one new center there. Each such arrival replaces a voter removed from a finite target space. The adversary can therefore thin out the target population while making it impossible to add a center there.
 
-The graph contains smaller copies inside every half of its vertices. High incidence girth ensures that a center can obstruct at most one nearest vertex in the current copy at short range. Passing to an unmarked child increases the minimum distance to all surviving centers. Eventually two adjacent voters are arbitrarily far from service.
+The [metric construction](NESTED.md) puts smaller copies inside every half of the target space. Each center has at most one nearest vertex in the current copy at short range. Passing to an unmarked child increases the minimum distance to all surviving centers. Eventually two adjacent voters are arbitrarily far from service.
 
 The adversary observes the output centers. [Section 7](REPLACEMENTS.md#7-fixed-sequences-for-randomized-policies) also gives, for any given randomized policy, a fixed sequence causing failure somewhere along the trajectory with probability arbitrarily close to one.
 
@@ -63,12 +63,15 @@ In the matching construction, the maintenance of the records, the existence and 
 
 ### Replacements
 
-[`RemoteState.prefix_bounds`](../../lean/ReplacementBound.lean) proves availability, monotonicity of target centers and the even-step counting invariant, given remote coverage and the prescribed responses. In the same file `force_terminal_pair` proves the nested distance induction from the finite copy certificate and the successful-response relation. The reduction from metric fairness to the remote constraints, construction of the hypergraphs and graph metric, linkage of these two lemmas, asymptotic estimate and randomized extension are written proofs.
+[`replacement_failure`](../../lean/NestedAnswer.lean) proves the negative answer for every real factor and all sufficiently large panel sizes. The finite integer metric is fixed before the policy is chosen. The policy may use the full ordered history. Fairness applies from the initial output onward. [NestedSpace](../../lean/NestedSpace.lean) constructs the target at every depth. [NestedPlay](../../lean/NestedPlay.lean) realizes the successive restrictions and connects them to [the terminal pair lemma](../../lean/ReplacementBound.lean).
 
-The combined 17 modules and 135 declarations are checked with the [pinned Lean setup](../../lean/README.md). From the repository root run
+The [quantitative bound](REPLACEMENTS.md) of $\Omega(\log^* k)$, finite horizon, variant testing only after the first update and randomized extension are written supplements. The [metric checker](gluing.py) compares the distance updates with shortest paths and tests the need for separation.
+
+The combined 30 modules and 228 declarations are checked with the [pinned Lean setup](../../lean/README.md). From the repository root run
 
 ```sh
-(cd lean && lake env python3 -B check.py GrowingAnswer ReplacementBound)
+(cd lean && lake env python3 -B check.py GrowingAnswer NestedAnswer)
+python3 -IB results/one-exchange/gluing.py
 python3 -IB results/one-exchange/sparse.py
 python3 -B results/one-exchange/verify.py
 python3 -B results/one-exchange/verify.py --trace split
