@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **48** | 48 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 464 [modules](lean/README.md) · 2933 [declarations](lean/proofs.json) |
+| **49** | 49 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 490 [modules](lean/README.md) · 3056 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -62,6 +62,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Voet–Sande on spline quadrature, Conjecture 4.1](results/spline-quadrature/) | The upper bound fails on one cubic element with constant density. A regular cubic map also gives a negative weight at a mapped Demko node. | [✅](lean/SplineMapped.lean) | [Proof](results/spline-quadrature/PROOF.md) |
 | [Mercaş and Teh’s Question 5.2 on minimum Hamming distance](results/parikh-distance/) | No fixed bound exists. Over four letters there are entire Parikh classes consisting of just two words of arbitrarily large length that agree in exactly six positions. | [✅](lean/ParikhAnswer.lean) | [Proof](results/parikh-distance/PROOF.md) |
 | [Amir’s question on majorization by a probability vector](results/entropy-vector/) | A probability vector majorizes its normalized entropy vector whenever the entropy is positive. A symmetric averaging matrix works for every nonnegative concave transform with positive sum. | [✅](lean/EntropyAnswer.lean) | [Proof](results/entropy-vector/PROOF.md) |
+| [Barak-Pelleg and Berend’s research question on geometric coupon collection](results/steiner-collection/) | For all sufficiently large projective and affine planes of order $q$, sampling lines takes about $(\log n)^2/(6q^2)$ more draws on average than sampling arbitrary subsets of the same size, where $n$ is the number of points. | [✅](lean/PlaneTime.lean) | [Proof](results/steiner-collection/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
