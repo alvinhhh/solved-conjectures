@@ -184,5 +184,13 @@
   "ModDivGrowth": ["DigitTransfer.weight_mono", "DigitTransfer.convolution_bound", "DigitTransfer.growth", "DigitTransfer.coeff_bound", "DigitTransfer.num_bound"],
   "ModDivIntegral": ["DigitTransfer.integer_recurrence"],
   "ModDivOffset": ["DigitTransfer.classical_offset"],
-  "ModDivBounds": ["DigitTransfer.den_bound", "DigitTransfer.den_estimates", "DigitTransfer.num_nonneg"]
+  "ModDivBounds": ["DigitTransfer.den_bound", "DigitTransfer.den_estimates", "DigitTransfer.num_nonneg"],
+  "PackelDefs": ["Packel.mass_nonneg", "Packel.units_nonneg"],
+  "PackelRow": ["Packel.row_bound"],
+  "PackelCharge": ["Packel.charge_pair"],
+  "PackelLabels": ["Packel.power_grouped", "Packel.groups_positive"],
+  "PackelSum": ["Packel.charge_sum", "Packel.total_split"],
+  "PackelSharp": ["Packel.singleton_power", "Packel.sharp_family"],
+  "PackelBound": ["Packel.power_le_twice", "Packel.ratio_le_two", "Packel.ratio_sharp", "Packel.sharp_bound"],
+  "PackelReal": ["Packel.sharp_real"]
 }
