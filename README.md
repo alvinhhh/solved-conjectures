@@ -5,7 +5,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **22** | 22 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 140 [modules](lean/README.md) · 995 [declarations](lean/proofs.json) |
+| **23** | 23 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 166 [modules](lean/README.md) · 1202 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -34,6 +34,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Liu on the cubes of triangle medians](results/liu-medians/) | The sharp inequality is strict for acute triangles. Among nonobtuse triangles, equality holds exactly for right isosceles triangles. | [✅](lean/LiuTriangle.lean) | [Proof](results/liu-medians/PROOF.md) |
 | [McNew–Setty on the covering function](results/covering-product/) | For positive coprime integers, $c(mn)\le c(m)c(n)$, with equality exactly when a factor is one. | [✅](lean/CoverProduct.lean) | [Proof](results/covering-product/PROOF.md) |
 | [Knapp on the Tutte convolution of interval greedoids](results/knapp-convolution/) | The convolution identity forces a matroid. Equality as polynomials in $x$ at $y=1$ already suffices. | [✅](lean/KnappAnswer.lean) | [Proof](results/knapp-convolution/PROOF.md) |
+| [Johnson–Ravi on mixed additive triples](results/ternary-triples/) | The proposed construction maximizes the number of ordered triples $a+b=b'$ for every pair of set sizes in $\mathbb F_3^n$. | [✅](lean/JohnsonRavi.lean) | [Proof](results/ternary-triples/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
