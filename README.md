@@ -6,7 +6,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 
 | Problem | Answer | Verification | Proof |
 | --- | --- | :---: | --- |
-| [Wang’s balanced spider threshold](results/wang-spider-threshold/) | For every $p\ge5$, the last tie occurs at $p\lfloor(p-2)^2/4\rfloor+2$. | ⬜ | [Proof](results/wang-spider-threshold/PROOF.md) |
+| [Wang’s balanced spider threshold](results/wang-spider-threshold/) | For every $p\ge5$, the last tie occurs at $p\lfloor(p-2)^2/4\rfloor+2$. | [✅](lean/SpiderWang.lean) | [Proof](results/wang-spider-threshold/PROOF.md) |
 | [Foster–Saarela–Vanhatalo on mapped exponents](results/mapped-critical-exponent/) | The exact supremum is $F(n)=2n-2$ for every $n\ge2$. | [✅](lean/WordAnswer.lean) | [Proof](results/mapped-critical-exponent/PROOF.md) |
 | [Optimal binary linear sketches](results/binary-linear-sketches/) | For distinct parameters, the compressed growing-rank limit and finite existence criterion both hold. | [✅](lean/SketchResults.lean) | [Proof](results/binary-linear-sketches/PROOF.md) |
 | [Lee–O’Neill–Van Over on restoring generators](results/restoring-generators/) | No. Restoring 34 removes the length set $\{4\}$ from an otherwise unchanged system. | [✅](lean/Omissions.lean) | [Proof](results/restoring-generators/PROOF.md) |
