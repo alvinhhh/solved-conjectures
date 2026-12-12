@@ -315,5 +315,22 @@
   "PaleyChar": ["PaleyDice.chi_zero", "PaleyDice.chi_mul", "PaleyDice.chi_neg", "PaleyDice.chi_sum", "PaleyDice.square_ne", "PaleyDice.orbit_sum", "PaleyDice.squares_card", "PaleyDice.sum_val", "PaleyDice.two_ne", "PaleyDice.moment_dvd", "PaleyDice.moment_factor"],
   "PaleyHalves": ["PaleyDice.part_zero", "PaleyDice.part_step", "PaleyDice.twice_moment", "PaleyDice.quarter_sum", "PaleyDice.translation"],
   "PaleyRows": ["PaleyDice.rank_bounds", "PaleyDice.rank_injective", "PaleyDice.margin_nonzero", "PaleyDice.margin_zero", "PaleyDice.margin_swap"],
-  "PaleyMain": ["PaleyDice.paley_dice", "PaleyDice.paley_three_mod_eight"]
+  "PaleyMain": ["PaleyDice.paley_dice", "PaleyDice.paley_three_mod_eight"],
+  "RunBasic": ["RunLength.Period", "RunLength.Segment", "RunLength.IsRun", "RunLength.Primitive", "RunLength.Square", "RunLength.SuffixOrder", "RunLength.IsRun.bounds", "RunLength.runs", "RunLength.mem_runs", "RunLength.total"],
+  "RunCapacity": ["RunLength.capacity"],
+  "RunBaseCost": ["RunLength.mark_cost", "RunLength.tail_finish"],
+  "RunOverflow": ["RunLength.overflow_estimate"],
+  "RunSmall": ["RunLength.short_cost"],
+  "RunWindowEstimate": ["RunLength.windowCap", "RunLength.window_estimate"],
+  "RunAnswer": ["RunLength.overflow_total", "RunLength.cost_bound", "RunLength.strict_bound", "RunLength.two", "RunLength.sharp_bound", "RunLength.attained"],
+  "RunMarks": ["RunLength.marks"],
+  "RunOrder": ["RunLength.suffix_order", "RunLength.reverse_order"],
+  "RunPeriod": ["RunLength.IsRun.primitive", "RunLength.overlap", "RunLength.IsRun.square"],
+  "RunFour": ["RunLength.four"],
+  "RunSlots": ["RunLength.marked_total"],
+  "RunSquares": ["RunLength.windows", "RunLength.square_total"],
+  "RunSpacing": ["RunLength.square_pair", "RunLength.three_squares"],
+  "RunSuffix": ["RunLength.Mark", "RunLength.mark_exists"],
+  "RunCosts": ["RunLength.threshold", "RunLength.charge", "RunLength.markCost", "RunLength.excess", "RunLength.overflowCost", "RunLength.piece", "RunLength.excessCap"],
+  "RunWindows": ["RunLength.rootMin", "RunLength.windowsBound", "RunLength.rootMin_ge", "RunLength.rootMin_mono", "RunLength.windows_bound"]
 }
