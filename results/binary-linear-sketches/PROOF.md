@@ -2,6 +2,8 @@
 
 [Questions, verification and references](README.md) · [Lean proof of the limit and existence criteria](../../lean/SketchResults.lean) · 11 December 2026 · Unrefereed
 
+**Update, 12 December 2026.** The [finite-region proof](FINITE.md) shows that every term of the union in Theorem 2 equals the whole union. Thus inequality (1) is sufficient at every compressed length, and the finite search in §4 can be replaced by this single comparison. See the [formal criterion](../../lean/RegionAnswer.lean).
+
 ## The experiment
 
 Under hypothesis $i\in\{0,1\}$, let $X$ be uniform on $\mathbb F_2^n$, independently of $Z$ whose coordinates are independent $\mathrm{Bernoulli}(p_i)$ variables. Set $Y=X+Z$. As in [Cung, Girish and Telatar (CGT), §3](https://arxiv.org/pdf/2611.03979v1#page=6), take distinct $p_0,p_1\in[0,1]$ and write $\rho_i=1-2p_i$. A statistic dominates another if a single stochastic kernel simulates the latter from the former under both hypotheses. A **best** linear sketch must dominate every linear competitor of the prescribed budget.
@@ -149,7 +151,7 @@ $$
 
 By [CGT, Fact 1](https://arxiv.org/pdf/2611.03979v1#page=6), truncation dominates exactly when its $J$ is at least the competitor’s for every $\gamma\ge0$. It suffices to test the $k+1$ likelihood ratios of truncation. At zero the functions agree. Between adjacent breakpoints of truncation its function is affine and the other is convex. Above the largest breakpoint the competitor must vanish if it vanishes there, by nonnegativity and monotonicity. Thus with exact arithmetic this finite test tells whether to return truncation or report that no best linear sketch exists.
 
-The test gives no closed description of all finite boundaries for $k>1$ and $n>k+1$. The results above are independent of finite computations.
+The [inductive construction](FINITE.md) now gives the exact boundary also for $k>1$ and $n>k+1$. The results above are independent of finite computations.
 
 ## Notation clarification
 

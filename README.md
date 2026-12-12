@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **61** | 56 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 653 [modules](lean/README.md) · 3866 [declarations](lean/proofs.json) |
+| **61** | 56 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 674 [modules](lean/README.md) · 3911 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -16,7 +16,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | --- | --- | :---: | --- |
 | [Wang’s balanced spider threshold](results/wang-spider-threshold/) | For every $p\ge5$, the last tie occurs at $p\lfloor(p-2)^2/4\rfloor+2$. | [✅](lean/SpiderWang.lean) | [Proof](results/wang-spider-threshold/PROOF.md) |
 | [Foster–Saarela–Vanhatalo on mapped exponents](results/mapped-critical-exponent/) | The exact supremum is $F(n)=2n-2$ for every $n\ge2$. | [✅](lean/WordAnswer.lean) | [Proof](results/mapped-critical-exponent/PROOF.md) |
-| [Optimal binary linear sketches](results/binary-linear-sketches/) | For distinct parameters, the compressed growing-rank limit and finite existence criterion both hold. | [✅](lean/SketchResults.lean) | [Proof](results/binary-linear-sketches/PROOF.md) |
+| [Optimal binary linear sketches](results/binary-linear-sketches/) | For every $n>k$, the exact region where truncation is best is already determined at $n=k+1$. This also gives a finite criterion for existence of a best sketch. | [✅](lean/RegionAnswer.lean) | [Proof](results/binary-linear-sketches/PROOF.md) |
 | [Lee–O’Neill–Van Over on restoring generators](results/restoring-generators/) | No. Restoring 34 removes the length set $\{4\}$ from an otherwise unchanged system. | [✅](lean/Omissions.lean) | [Proof](results/restoring-generators/PROOF.md) |
 | [Dailly, Moncel and Parreau on path periods](results/attachment-periods/) | A growing arm can double the least period from 8 to 16. For moves of sizes $1,\ldots,N$ the [least period is always $N+1$](results/attachment-periods/INTERVAL.md), with an explicit bound on the preperiod. | [✅](lean/Periods.lean) | [Proof](results/attachment-periods/PROOF.md) |
 | [Chandak–Goel–Peters on completing equal shares](results/temporal-mes/) | No. Every completion of a forced seven-round prefix violates even JR. | [✅](lean/MES.lean) | [Proof](results/temporal-mes/PROOF.md) |
