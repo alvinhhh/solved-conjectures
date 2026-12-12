@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **54** | 52 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 575 [modules](lean/README.md) · 3454 [declarations](lean/proofs.json) |
+| **55** | 53 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 585 [modules](lean/README.md) · 3492 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -68,6 +68,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The Kroer–Peters question on computing Lindahl equilibria for separable piecewise-linear utilities](results/splc-computation/) | The allocation and price problem is PPAD-complete for every fixed positive rational additive error. Reporting only funding levels to within $0.01$ is PPAD-hard. | [🟡](lean/SplcCopies.lean) | [Proof](results/splc-computation/PROOF.md) |
 | [Tie breaking in the reactive clustering rules of Micha, Panda and Varsamis (§3)](results/dynamic-fair-clustering/) | For each fixed $k\ge5$, adaptive insertions defeat every tie policy for LSC and the two GCCC rules under two specified triggers. | [🟡](lean/ClusterPlay.lean) | [Proof](results/dynamic-fair-clustering/PROOF.md) |
 | [The exponential remainder in Filmus, Oren and Soundararajan’s Conjecture 5.3 (November 2016)](results/median-voter/) | False for the lower median of normalized uniform draws. Every interior quota interval contains a fixed quota where the error fails to be $o(n^{-2})$ along even sizes. | [✅](lean/FosMedian.lean) | [Proof](results/median-voter/PROOF.md) |
+| [Conjecture 1.5 of Gomez et al. on optimal means after a permutation of geometric weights](results/dyadic-prefix/) | Every optimal set begins with $1,\ldots,n-3$ for $n\ge k+1$, one step earlier than conjectured. | [✅](lean/DyadicAnswer.lean) | [Proof](results/dyadic-prefix/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

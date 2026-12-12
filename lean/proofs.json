@@ -573,5 +573,15 @@
   "SwitchSpan": ["RankKernel.switch_span"],
   "SwitchStable": ["RankKernel.small_switch_cover", "RankKernel.small_switch"],
   "SchonRank": ["RankKernel.Schon.MinimalRank", "RankKernel.Schon.preserves", "RankKernel.Schon.linear_base"],
-  "SwitchPhelps": ["RankKernel.phelps_loss_bound", "RankKernel.phelps_rank_of_loss", "RankKernel.phelps_rank"]
+  "SwitchPhelps": ["RankKernel.phelps_loss_bound", "RankKernel.phelps_rank_of_loss", "RankKernel.phelps_rank"],
+  "DyadicModel": ["DyadicMeans.w", "DyadicMeans.x", "DyadicMeans.Tail", "DyadicMeans.Permuted", "DyadicMeans.target", "DyadicMeans.Code", "DyadicMeans.nearest", "DyadicMeans.cost", "DyadicMeans.Best", "DyadicMeans.w_pos", "DyadicMeans.w_succ", "DyadicMeans.nearest_le", "DyadicMeans.nearest_attains", "DyadicMeans.nearest_nonneg"],
+  "DyadicMoments": ["DyadicMeans.moments", "DyadicMeans.sums"],
+  "DyadicPair": ["DyadicMeans.permuted_facts", "DyadicMeans.pair_bound"],
+  "DyadicGeometry": ["DyadicMeans.choices_mono", "DyadicMeans.singleton"],
+  "DyadicUpper": ["DyadicMeans.upper"],
+  "DyadicExchange": ["DyadicMeans.missed", "DyadicMeans.pair_strict", "DyadicMeans.all_used", "DyadicMeans.prefix_of_bound"],
+  "DyadicAnswer": ["DyadicMeans.total_mass", "DyadicMeans.permutation_prefix", "DyadicMeans.distortion", "DyadicMeans.initial_means"],
+  "DyadicCompact": ["DyadicMeans.Box", "DyadicMeans.clipped", "DyadicMeans.small", "DyadicMeans.total", "DyadicMeans.small_sums", "DyadicMeans.compact_min"],
+  "DyadicExistence": ["DyadicMeans.best_exists"],
+  "DyadicSorted": ["DyadicMeans.distinct", "DyadicMeans.sorted_exists"]
 }
