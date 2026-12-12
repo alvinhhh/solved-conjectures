@@ -595,5 +595,21 @@
   "CommitteeSwitch": ["MovingCenters.fill", "MovingCenters.required_card", "MovingCenters.required_cost", "MovingCenters.repair", "MovingCenters.switch_step", "MovingCenters.interpolation"],
   "InsertionBound": ["InsertionPF.dyadic_agent_load_le_one", "InsertionPF.arcCover_independent_set", "InsertionPF.charge_card_mul_le_population", "InsertionPF.insertion_path_budget", "InsertionPF.serviceAlongArc", "InsertionPF.bypassMiddleVertex", "InsertionPF.terminalGrowth", "InsertionPF.epochArcToNewB", "InsertionPF.epochArcToRemainingC", "InsertionPF.epochServiceFromC", "InsertionPF.sameBirthArcBC", "InsertionPF.freshArcFromA", "InsertionPF.freshSiteService", "InsertionPF.replacementPath_bound", "InsertionPF.insertion_net_bound", "InsertionPF.transferred_base_bound", "InsertionPF.birthMember_bound", "InsertionPF.currentRecord_bound", "InsertionPF.recordEvidence_bound", "InsertionPF.demandGeometry_cover", "InsertionPF.insertionPF_of_geometry"],
   "ReplacementBound": ["ReplacementPF.RemoteState.initial", "ReplacementPF.RemoteState.available", "ReplacementPF.RemoteState.Pick.fresh", "ReplacementPF.RemoteState.Pick.untouched", "ReplacementPF.RemoteState.Pick.advance", "ReplacementPF.RemoteState.target_bound", "ReplacementPF.RemoteState.projection_budget", "ReplacementPF.RemoteState.Pick.exchange", "ReplacementPF.RemoteState.prefix_bounds", "ReplacementPF.force_terminal_pair"],
-  "MedExtra": ["Med.Extra.triangle", "Med.Extra.B", "Med.Extra.generators_even", "Med.Extra.triangle_nondegenerate", "Med.Extra.extra_in_triangle", "Med.Extra.hull_eq_triangle", "Med.Extra.midpoint_mono", "Med.Extra.extend_mediated", "Med.Extra.six_two_midpoint", "Med.Extra.four_three_midpoint", "Med.Extra.four_three_in_mms", "Med.Extra.four_three_not_first_layer", "Med.Extra.region", "Med.Extra.region_convex", "Med.Extra.hull_halfspaces", "Med.Extra.two_two_in_pts", "Med.Extra.two_two_not_midpoint", "Med.Extra.two_two_not_mms", "Med.Extra.first_strict", "Med.Extra.second_strict", "Med.Extra.four_generator_example", "Med.Extra.four_generator_greatest", "Med.Extra.unrestricted_lattice"]
+  "MedExtra": ["Med.Extra.triangle", "Med.Extra.B", "Med.Extra.generators_even", "Med.Extra.triangle_nondegenerate", "Med.Extra.extra_in_triangle", "Med.Extra.hull_eq_triangle", "Med.Extra.midpoint_mono", "Med.Extra.extend_mediated", "Med.Extra.six_two_midpoint", "Med.Extra.four_three_midpoint", "Med.Extra.four_three_in_mms", "Med.Extra.four_three_not_first_layer", "Med.Extra.region", "Med.Extra.region_convex", "Med.Extra.hull_halfspaces", "Med.Extra.two_two_in_pts", "Med.Extra.two_two_not_midpoint", "Med.Extra.two_two_not_mms", "Med.Extra.first_strict", "Med.Extra.second_strict", "Med.Extra.four_generator_example", "Med.Extra.four_generator_greatest", "Med.Extra.unrestricted_lattice"],
+  "RowsAttain": ["TernaryRows.attain", "TernaryRows.sorted"],
+  "RowsBasic": ["TernaryRows.Letter", "TernaryRows.Word", "TernaryRows.A", "TernaryRows.B", "TernaryRows.C", "TernaryRows.run", "TernaryRows.pairs", "TernaryRows.Same", "TernaryRows.Earlier", "TernaryRows.Reject", "TernaryRows.Zone", "TernaryRows.front", "TernaryRows.start", "TernaryRows.test", "TernaryRows.sample", "TernaryRows.zones", "TernaryRows.joined", "TernaryRows.pairs_append", "TernaryRows.pairs_run"],
+  "RowsConstruct": ["TernaryRows.large_reject"],
+  "RowsNecessary": ["TernaryRows.necessary"],
+  "RowsSignature": ["TernaryRows.Equivalent", "TernaryRows.Least", "TernaryRows.same_iff", "TernaryRows.least_iff"],
+  "RowsAnswer": ["TernaryRows.residual", "TernaryRows.rowCount", "TernaryRows.lower", "TernaryRows.quintic", "TernaryRows.states", "TernaryRows.state_lower"],
+  "RowsLex": ["TernaryRows.lex_cost", "TernaryRows.lex_equal"],
+  "RowsLimits": ["TernaryRows.budget_limits"],
+  "RowsParams": ["TernaryRows.Valid", "TernaryRows.High"],
+  "RowsPeak": ["TernaryRows.peak", "TernaryRows.rising"],
+  "RowsRead": ["TernaryRows.marked", "TernaryRows.read_tests"],
+  "RowsRecover": ["TernaryRows.recover"],
+  "RowsRule": ["TernaryRows.Record", "TernaryRows.identify"],
+  "RowsSmall": ["TernaryRows.small_reject"],
+  "RowsSplit": ["TernaryRows.split_sample"],
+  "RowsZone": ["TernaryRows.zone_iff"]
 }
