@@ -495,5 +495,17 @@
   "KrotovTileV": ["KrotovTwo.zero_mem_tileV", "KrotovTwo.smul_mem_tileV", "KrotovTwo.span_tileV", "KrotovTwo.twoBlocks_tileV"],
   "KrotovTwoCard": ["KrotovTwo.card_tileU", "KrotovTwo.card_tileV"],
   "KrotovTwoAnswer": ["KrotovTwo.Representatives.covers", "KrotovTwo.representatives_exist", "KrotovTwo.Representatives.card", "KrotovTwo.no_checks_relabel", "KrotovTwo.no_checks_U", "KrotovTwo.no_checks_V", "KrotovTwo.no_checks_equiv_U", "KrotovTwo.no_checks_equiv_V", "KrotovTwo.full_rank_U", "KrotovTwo.full_rank_V", "KrotovTwo.rank_U", "KrotovTwo.rank_V", "KrotovTwo.Representatives.length_U", "KrotovTwo.Representatives.length_V"],
-  "KrotovTwoConstruction": ["KrotovTwo.family_U", "KrotovTwo.family_V", "KrotovTwo.theorem2_U", "KrotovTwo.theorem2_V", "KrotovTwo.constructed_U", "KrotovTwo.constructed_V", "KrotovTwo.constructed_U_no_checks", "KrotovTwo.constructed_V_no_checks"]
+  "KrotovTwoConstruction": ["KrotovTwo.family_U", "KrotovTwo.family_V", "KrotovTwo.theorem2_U", "KrotovTwo.theorem2_V", "KrotovTwo.constructed_U", "KrotovTwo.constructed_V", "KrotovTwo.constructed_U_no_checks", "KrotovTwo.constructed_V_no_checks"],
+  "MixtureModel": ["DisjointMixture.S", "DisjointMixture.T", "DisjointMixture.average", "DisjointMixture.residual", "DisjointMixture.ages", "DisjointMixture.DGMRL", "DisjointMixture.mixture", "DisjointMixture.Split", "DisjointMixture.scale", "DisjointMixture.score", "DisjointMixture.Preserves", "DisjointMixture.MeanTest", "DisjointMixture.Bounded", "DisjointMixture.Chords", "DisjointMixture.Cutoff"],
+  "MixtureFacts": ["DisjointMixture.average_gt", "DisjointMixture.S_bounds", "DisjointMixture.ST_end", "DisjointMixture.T_bounds", "DisjointMixture.S_diff", "DisjointMixture.T_diff", "DisjointMixture.convex_chords"],
+  "MixtureTransfer": ["DisjointMixture.mix_prob", "DisjointMixture.mix_integrable", "DisjointMixture.transfer"],
+  "MixturePair": ["DisjointMixture.scale_pos", "DisjointMixture.score_pair", "DisjointMixture.mean_test", "DisjointMixture.ordered_test", "DisjointMixture.preserves_small", "DisjointMixture.bound_necessary", "DisjointMixture.odds_exist"],
+  "MixtureCutoff": ["DisjointMixture.cutoff_necessary", "DisjointMixture.cutoff_sufficient", "DisjointMixture.cutoff_iff", "DisjointMixture.convex_iff"],
+  "MixtureUniform": ["DisjointMixture.unitLaw", "DisjointMixture.unit_prob", "DisjointMixture.unit_ae", "DisjointMixture.unit_integrable", "DisjointMixture.unit_average", "DisjointMixture.unit_S", "DisjointMixture.unit_DGMRL"],
+  "MixtureExample": ["DisjointMixture.exampleLaw", "DisjointMixture.example_odds", "DisjointMixture.example_cutoff"],
+  "MixtureMany": ["DisjointMixture.many", "DisjointMixture.many_prob", "DisjointMixture.many_S", "DisjointMixture.many_integrable", "DisjointMixture.many_T"],
+  "MixtureCone": ["DisjointMixture.two_strict"],
+  "MixtureQuadratic": ["DisjointMixture.two_by_two"],
+  "MixtureFamily": ["DisjointMixture.dgmrl_iff_determinant", "DisjointMixture.family_diagonal", "DisjointMixture.family_cross", "DisjointMixture.many_dgmrl_iff_quadratic", "DisjointMixture.many_dgmrl_iff"],
+  "MixtureWeights": ["DisjointMixture.prescribed_iff", "DisjointMixture.uniform_cutoff"]
 }
