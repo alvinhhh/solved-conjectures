@@ -1,6 +1,8 @@
-# Solved conjectures
+# Proofs and counterexamples
 
-Original, unrefereed proofs and counterexamples. Each entry links to the question, the complete argument, the closest prior work located, and instructions for reproducing its checks.
+Each original entry counts once, whether it addresses a named conjecture, an open question or a broader research direction. All results are unrefereed.
+
+Each entry links to the source, the complete argument, the closest prior work located and instructions for reproducing its checks.
 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
@@ -30,7 +32,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Rupnik Poklukar on maximizing tree diameters](results/inverse-diameters/) | For exact maximum degree $\Delta\ge4$, at most nine final scores determine all maximizing diameters, including ties. | [✅](lean/InverseSelection.lean) | [Proof](results/inverse-diameters/PROOF.md) |
 | [Brower et al. on the frequency of tasty and bland gluings](results/gluing-frequencies/) | The limiting proportions for ordered presentations follow from the maximum gaps, blandness and extreme generators of the two factors. | [✅](lean/GlueGeneral.lean) | [Proof](results/gluing-frequencies/PROOF.md) |
 | [Johnson–Steinerberger on optimal transport](results/transport-degree/) | Under the rectangle cost condition, the largest source degree is $\lceil n/m\rceil+m-2$ for $2\le m\le n$. A [piecewise bound for mean degrees](results/transport-degree/AVERAGES.md) is asymptotically sharp uniformly in $n\ge m$. | [✅](lean/AverageUniform.lean) | [Proof](results/transport-degree/PROOF.md) |
-| [Kroer–Peters on first-order methods for capped public goods](results/capped-dynamics/) | Explicit updates keep the reported allocation feasible and converge in both funding and personalized prices to a Lindahl equilibrium. | [✅](lean/CappedDynamics.lean) | [Proof](results/capped-dynamics/PROOF.md) |
+| [Kroer–Peters on first-order methods for capped public goods](results/capped-dynamics/) · *Research direction* | Explicit updates keep the reported allocation feasible and converge in both funding and personalized prices to a Lindahl equilibrium. | [✅](lean/CappedDynamics.lean) | [Proof](results/capped-dynamics/PROOF.md) |
 | [Liu on the cubes of triangle medians](results/liu-medians/) | The sharp inequality is strict for acute triangles. Among nonobtuse triangles, equality holds exactly for right isosceles triangles. | [✅](lean/LiuTriangle.lean) | [Proof](results/liu-medians/PROOF.md) |
 | [McNew–Setty on the covering function](results/covering-product/) | For positive coprime integers, $c(mn)\le c(m)c(n)$, with equality exactly when a factor is one. | [✅](lean/CoverProduct.lean) | [Proof](results/covering-product/PROOF.md) |
 | [Knapp on the Tutte convolution of interval greedoids](results/knapp-convolution/) | The convolution identity forces a matroid. Equality as polynomials in $x$ at $y=1$ already suffices. | [✅](lean/KnappAnswer.lean) | [Proof](results/knapp-convolution/PROOF.md) |
@@ -48,7 +50,7 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Kurz, Conjecture 1 on Penrose–Banzhaf power](results/banzhaf-span/) | At half quota the ratio of the error to $\Delta\Lambda$ is unbounded, even when the largest and smallest weights have ratio tending to one. | [✅](lean/KurzBound.lean) | [Proof](results/banzhaf-span/PROOF.md) |
 | [Cyrusian, Domat, Ren and Ward, Conjecture 5](results/recurring-infinity-gaps/) | For a compound sequence, the gaps between successive maximum multiplicities that occur at infinitely many elements are exactly $1,\ldots,b_1$. | [✅](lean/NormAnswer.lean) | [Proof](results/recurring-infinity-gaps/PROOF.md) |
 | [Krotov, Problem 2 on affine factorizations](results/affine-lines/) | Yes in $\mathbb Q^3$. For infinite affine spaces over a field with more than two elements, existence is equivalent to dimension at least three. Finite existence remains separate. | [✅](lean/AffineClassification.lean) | [Proof](results/affine-lines/PROOF.md) |
-| [Kroer–Peters, nonlinear preferences under funding caps](results/capped-ces/) | One convex minimization gives a Lindahl equilibrium for mixed CES preferences, including linear, Cobb–Douglas and fixed-proportions participants in the same market. | [✅](lean/CappedCES.lean) | [Proof](results/capped-ces/PROOF.md) |
+| [Kroer–Peters on nonlinear preferences under funding caps](results/capped-ces/) · *Research direction* | One convex minimization gives a Lindahl equilibrium for mixed CES preferences, including linear, Cobb–Douglas and fixed-proportions participants in the same market. | [✅](lean/CappedCES.lean) | [Proof](results/capped-ces/PROOF.md) |
 | [Cyrusian, Domat, Ren and Ward, Conjecture 1](results/last-support-gap/) | No. A gap of three between consecutive support sizes occurs for the last time at $2541$, where the support sizes are $1,5,8$ and the largest gap is four. | [✅](lean/LastAnswer.lean) | [Proof](results/last-support-gap/PROOF.md) |
 | [Bednay and Bozóki, dice for Paley tournaments](results/paley-dice/) | For every prime $p>3$ with $p\equiv3\pmod8$, a single construction realizes the tournament with $(p-1)/2$ faces per die. At three, one face cannot realize the cycle. | [✅](lean/PaleyMain.lean) | [Proof](results/paley-dice/PROOF.md) |
 | [Glen and Simpson, normalized total run length](results/total-run-length/) | The sum of the lengths of all runs in a nonempty word of length $n$ is at most $n^2/2$. Only a pair of identical letters attains equality. | [✅](lean/RunAnswer.lean) | [Proof](results/total-run-length/PROOF.md) |

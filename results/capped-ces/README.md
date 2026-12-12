@@ -4,11 +4,11 @@
 
 **✅ Fully Lean verified · Unrefereed · 11 December 2026**
 
-**Yes.** One convex minimization gives a Lindahl equilibrium even when projects have funding caps and participants have different constant elasticities of substitution. Linear, Cobb–Douglas and fixed-proportions preferences can all occur in the same market, alongside positive and negative CES powers. The minimum is attained, its value is zero, and **every minimizer** gives funding and personalized unit prices.
+**For mixed CES preferences, one convex minimization gives a Lindahl equilibrium under funding caps.** Participants can have different constant elasticities of substitution. Linear, Cobb–Douglas and fixed-proportions preferences can all occur in the same market, alongside positive and negative CES powers. The minimum is attained, its value is zero, and **every minimizer** gives funding and personalized unit prices.
 
 The difficulty with caps is visible with just one participant. Give that participant budget one and utility $x_1x_2$. Cap the two projects at $1/4$ and $1$. The uncapped rule of spending half on each project is infeasible. At unit prices the participant instead chooses $(1/4,3/4)$. With several participants the program must determine the prices and the funding together.
 
-## Question
+## Research direction and scope
 
 Christian Kroer and Dominik Peters ask in the [third technical question of their conclusion, p. 34](https://arxiv.org/pdf/2503.16414v3#page=34) whether their convex program for public goods extends to nonlinear utilities. We take the capped setting of [Definition 1, p. 7](https://arxiv.org/pdf/2503.16414v3#page=7) and [Program (16), pp. 24–25](https://arxiv.org/pdf/2503.16414v3#page=24) in [*Computing Lindahl Equilibrium for Public Goods with and without Funding Caps*](https://doi.org/10.1145/3848506).
 

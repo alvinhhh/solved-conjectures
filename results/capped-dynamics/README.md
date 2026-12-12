@@ -4,11 +4,11 @@
 
 **✅ Fully Lean verified · Unrefereed · 11 December 2026**
 
-**Yes.** A first-order method for public goods with funding caps converges to a Lindahl equilibrium. It reports a feasible allocation and personalized prices at every step. The full sequence converges to one equilibrium pair, so there is no need to average the outputs.
+**A first-order method for public goods with funding caps converges to a Lindahl equilibrium.** It reports a feasible allocation and personalized prices at every step. The full sequence converges to one equilibrium pair, so there is no need to average the outputs.
 
 The method maintains one number per participant and one per project. Each participant’s number discounts their valuations across all projects. Normalizing the discounted values on a project gives its personalized prices, even when its current funding is zero. Two evaluations of prices and spending, together with coordinatewise clipping, give the next state. A separate scaling of the reported allocation keeps every participant within budget.
 
-## Question and scope
+## Research direction and scope
 
 Christian Kroer and Dominik Peters ask for a first-order method or natural dynamics in the capped setting in the [second technical question on p. 34](https://arxiv.org/pdf/2503.16414v3#page=34) of [*Computing Lindahl Equilibrium for Public Goods with and without Funding Caps*](https://doi.org/10.1145/3848506). We address the first-order question under [Definition 1, p. 7](https://arxiv.org/pdf/2503.16414v3#page=7).
 
