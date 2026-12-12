@@ -459,5 +459,8 @@
   "ParikhTurn": ["ParikhDistance.reverse_pair", "ParikhDistance.reversed"],
   "ParikhUnique": ["ParikhDistance.unique_forms"],
   "ParikhOrder": ["ParikhDistance.earliest", "ParikhDistance.latest"],
-  "ParikhWitness": ["ParikhDistance.first_target", "ParikhDistance.second_target"]
+  "ParikhWitness": ["ParikhDistance.first_target", "ParikhDistance.second_target"],
+  "EntropyKernel": ["EntropyVector.kernel", "EntropyVector.kernel_comm", "EntropyVector.kernel_diag", "EntropyVector.kernel_mul", "EntropyVector.kernel_nonneg", "EntropyVector.kernel_bound"],
+  "EntropyMatrix": ["EntropyVector.averaging"],
+  "EntropyAnswer": ["EntropyVector.majorization", "EntropyVector.normalized_entropy"]
 }

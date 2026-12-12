@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **47** | 47 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 461 [modules](lean/README.md) · 2924 [declarations](lean/proofs.json) |
+| **48** | 48 ✅ · 0 🟢 · 0 🟡 · 0 ⬜ | 2 ([corrections](#corrections)) | 464 [modules](lean/README.md) · 2933 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -61,6 +61,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Kabenyuk’s Question 7 on disjoint group factorizations](results/supersolvable-factorizations/) | Yes. In a finite supersolvable group, every prescribed list of at least three nontrivial factor sizes with the right product admits pairwise disjoint blocks. | [✅](lean/DisjointAnswer.lean) | [Proof](results/supersolvable-factorizations/PROOF.md) |
 | [Voet–Sande on spline quadrature, Conjecture 4.1](results/spline-quadrature/) | The upper bound fails on one cubic element with constant density. A regular cubic map also gives a negative weight at a mapped Demko node. | [✅](lean/SplineMapped.lean) | [Proof](results/spline-quadrature/PROOF.md) |
 | [Mercaş and Teh’s Question 5.2 on minimum Hamming distance](results/parikh-distance/) | No fixed bound exists. Over four letters there are entire Parikh classes consisting of just two words of arbitrarily large length that agree in exactly six positions. | [✅](lean/ParikhAnswer.lean) | [Proof](results/parikh-distance/PROOF.md) |
+| [Amir’s question on majorization by a probability vector](results/entropy-vector/) | A probability vector majorizes its normalized entropy vector whenever the entropy is positive. A symmetric averaging matrix works for every nonnegative concave transform with positive sum. | [✅](lean/EntropyAnswer.lean) | [Proof](results/entropy-vector/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
