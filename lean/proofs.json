@@ -1,0 +1,5 @@
+{
+  "Periods": ["Periods.grundy_mex", "Periods.star_move", "Periods.tripod_value",
+              "Periods.base_path", "Periods.attached_spec", "Periods.path_least",
+              "Periods.attached_least", "Periods.mismatch", "Periods.negative_answer"]
+}

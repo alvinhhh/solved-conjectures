@@ -11,8 +11,11 @@ Original, unrefereed proofs and counterexamples. Each entry links to the questio
 | [Baxter–Shattuck’s vincular patterns](results/vincular-wilf/) | The four avoidance classes are equinumerous. Two legal insertion statistics have the same distribution. | ⬜ | [Proof](results/vincular-wilf/PROOF.md) |
 | [Optimal binary linear sketches](results/binary-linear-sketches/) | Sharp compressed limit and a finite classification of when a best sketch exists. | ⬜ | [Proof](results/binary-linear-sketches/PROOF.md) |
 | [Lee–O’Neill–Van Over on restoring generators](results/restoring-generators/) | No. Restoring a single generator can remove a length set or create a new one. | ⬜ | [Proof](results/restoring-generators/PROOF.md) |
+| [Dailly–Moncel–Parreau on path periods](results/attachment-periods/) | No. One nine-vertex path with a growing arm doubles the least period from 8 to 16. | [✅](lean/Periods.lean) | [Proof](results/attachment-periods/PROOF.md) |
 
 ## Verification
+
+[Rebuild the Lean proofs and inspect their axioms](lean/README.md)
 
 | Label | Scope |
 | --- | --- |
