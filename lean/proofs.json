@@ -1051,5 +1051,10 @@
   "ActionInner": ["ActionTable.decode_spec", "ActionTable.canonical", "ActionTable.represents_product", "ActionTable.sound", "ActionTable.unit_graph", "ActionTable.complete", "ActionTable.problem_7_7"],
   "ActionProject": ["ActionTable.initial_ok", "ActionTable.fits_initial", "ActionTable.normalize_exact", "ActionTable.exact_ext", "ActionTable.exact_outer", "ActionTable.eliminate", "ActionTable.glue_ok", "ActionTable.product_exact", "ActionTable.product_spec"],
   "ActionTable": ["ActionTable.stabilizes", "ActionTable.regular_normalize", "ActionTable.stable", "ActionTable.fits_normalize"],
-  "ActionWires": ["ActionTable.map_ext", "ActionTable.wires_ok", "ActionTable.generator_exact", "ActionTable.wire_spec", "ActionTable.generator_spec"]
+  "ActionWires": ["ActionTable.map_ext", "ActionTable.wires_ok", "ActionTable.generator_exact", "ActionTable.wire_spec", "ActionTable.generator_spec"],
+  "OuterGraph": ["PeripheralCut.Tag", "PeripheralCut.Room", "PeripheralCut.Vertex", "PeripheralCut.near", "PeripheralCut.link", "PeripheralCut.joined", "PeripheralCut.graph", "PeripheralCut.remains", "PeripheralCut.connectedAt"],
+  "OuterConnect": ["PeripheralCut.robust", "PeripheralCut.separate"],
+  "OuterMetric": ["PeripheralCut.inner_eccent", "PeripheralCut.diameter_le", "PeripheralCut.opposite"],
+  "OuterResult": ["PeripheralCut.metric", "PeripheralCut.terminal_set", "PeripheralCut.tag_map"],
+  "OuterAnswer": ["PeripheralCut.counterexamples"]
 }
