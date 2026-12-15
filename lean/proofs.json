@@ -1040,5 +1040,8 @@
   "GapAssignment": ["IntervalGap.charge", "IntervalGap.Least", "IntervalGap.charge_nonneg_left", "IntervalGap.outer_left", "IntervalGap.outer_right", "IntervalGap.pair_charge_le", "IntervalGap.triple_charge_le", "IntervalGap.separated", "IntervalGap.divided"],
   "GapBalance": ["IntervalGap.balance", "IntervalGap.gap_block", "IntervalGap.two_moments"],
   "GapExclude": ["IntervalGap.right_exclusion"],
-  "GapAnswer": ["IntervalGap.reflect_two", "IntervalGap.reflect_three", "IntervalGap.reflect_hit", "IntervalGap.no_simultaneous", "IntervalGap.open_318"]
+  "GapAnswer": ["IntervalGap.reflect_two", "IntervalGap.reflect_three", "IntervalGap.reflect_hit", "IntervalGap.no_simultaneous", "IntervalGap.open_318"],
+  "CubicGapAnswer": ["CubicGaps.interval_closure", "CubicGaps.interval_accumulation", "CubicGaps.answers"],
+  "GapCubes": ["CubicGaps.generated", "CubicGaps.atom", "CubicGaps.presentation", "CubicGaps.cubic", "CubicGaps.maximum", "CubicGaps.delta", "CubicGaps.cube", "CubicGaps.cubic_nonneg", "CubicGaps.adjacent", "CubicGaps.integer_gap"],
+  "GapLimit": ["CubicGaps.scale", "CubicGaps.curve", "CubicGaps.height", "CubicGaps.gap", "CubicGaps.scale_pos", "CubicGaps.gap_limit"]
 }

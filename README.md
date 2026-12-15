@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **66** | 65 ✅ · 0 🟢 · 1 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1042 [modules](lean/README.md) · 6173 [declarations](lean/proofs.json) |
+| **67** | 66 ✅ · 0 🟢 · 1 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1045 [modules](lean/README.md) · 6192 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -80,6 +80,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Emanouilidis–Wang and Wang–Cheng on two exponential rates](results/critical-direction/) | Adding $h(1,c)$ preserves likelihood-ratio order for all admissible pairs exactly on $[-1,c_*]$. Three stationary equations determine the endpoint, where the ratio still increases strictly. | [✅](lean/DirectionEqual.lean) | [Proof](results/critical-direction/PROOF.md) |
 | [El Maazouz and Pitman’s Bernoulli clock (Question 3.8)](results/bernoulli-clock/) | An exact formula gives the greatest multiplier with nonnegative degree-$n$ Bernstein coefficients. The maximizing indices and all ties follow a pattern modulo four. | [✅](lean/ClockGreatest.lean) | [Proof](results/bernoulli-clock/PROOF.md) |
 | [Barua et al. · Open 3.18](results/interval-gap/) | For any two separated uniform intervals, an optimal pair meeting the gap rules out an optimal triple meeting both intervals and the gap under the same mixture. | [✅](lean/GapAnswer.lean) | [Proof](results/interval-gap/PROOF.md) |
+| [Cyrusian et al. · Cubic factorization lengths](results/cubic-length-gaps/) | For $\langle 2,41\rangle$, every point in $(38,41)$ is an accumulation point of the cubic gaps. This refutes all three conjectures in §4.2. | [✅](lean/CubicGapAnswer.lean) | [Proof](results/cubic-length-gaps/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
