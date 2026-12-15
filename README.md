@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **77** | 72 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1097 [modules](lean/README.md) · 6516 [declarations](lean/proofs.json) |
+| **78** | 73 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1104 [modules](lean/README.md) · 6555 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -91,6 +91,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Wu, Hou and Dong · Two pairwise maximin share bounds](results/pmms-lift/) | Cloning preserves the optimal factors $(\sqrt{79}-5)/4$ at surplus 19 and $87151/88293$ at surplus 6 for every larger number of agents. | [🟡](lean/PmmsLift.lean) | [Proof](results/pmms-lift/PROOF.md) |
 | [Alimi et al. · Full participation in Bakers and Millers](results/bakers-millers/) | Deciding whether a pure equilibrium keeps everyone away from home is strongly NP-complete in general and polynomial in the five uniform cost classes. | [🟡](lean/BakersMillers.lean) | [Proof](results/bakers-millers/PROOF.md) |
 | [Araújo et al. · Problem 7.2](results/transformation-submonoids/) | Joint point observations give a presentation of the partial inner automorphism monoid of any transformation submonoid, with separate tests in the synchronizing case. | [✅](lean/TransformQuotient.lean) | [Proof](results/transformation-submonoids/PROOF.md) |
+| [Cyrusian et al. · Mallard monoids, Remark 6](results/mallard-presentation/) | With the indices of Example 2.5.3, the proposed presentation is minimal exactly for $n\ge3$. The theorem allows arbitrary pairwise coprime odd factors at least three. | [✅](lean/MallardAnswer.lean) | [Proof](results/mallard-presentation/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
