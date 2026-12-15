@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **70** | 68 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1058 [modules](lean/README.md) · 6249 [declarations](lean/proofs.json) |
+| **71** | 69 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1063 [modules](lean/README.md) · 6284 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -84,6 +84,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Böhm et al. · Stable housing with diversity scores](results/housing-stability/) | Both Simpson problems have polynomial kernels in $n+m$ and are fixed-parameter tractable in either $n$ or $m$ alone. The unit bound also covers Richness. | [🟡](lean/HousingUnits.lean) | [Proof](results/housing-stability/PROOF.md) |
 | [Araújo et al. · Problem 7.7](results/action-tables/) | Canonical tables describe partial inner automorphisms of equivariant endomorphisms for any group acting on a finite set, including nonabelian groups. | [✅](lean/ActionInner.lean) | [Proof](results/action-tables/PROOF.md) |
 | [Hu, Zhan and Zhang · Conjecture 3](results/peripheral-cut/) | For every $k\ge6$, a $k$-connected graph on $13k$ vertices has exactly $k$ peripheral vertices, together a minimum cut. | [✅](lean/OuterAnswer.lean) | [Proof](results/peripheral-cut/PROOF.md) |
+| [Cyrusian et al. · Weak infinity-catenary degree](results/weak-infinity-period/) | For every positive generating list, the weak degree of pp. 15–16 at infinity is eventually periodic with the lcm of the generators and their sum as a period. | [✅](lean/PeakAnswer.lean) | [Proof](results/weak-infinity-period/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

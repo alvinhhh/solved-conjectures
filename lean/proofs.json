@@ -1056,5 +1056,10 @@
   "OuterConnect": ["PeripheralCut.robust", "PeripheralCut.separate"],
   "OuterMetric": ["PeripheralCut.inner_eccent", "PeripheralCut.diameter_le", "PeripheralCut.opposite"],
   "OuterResult": ["PeripheralCut.metric", "PeripheralCut.terminal_set", "PeripheralCut.tag_map"],
-  "OuterAnswer": ["PeripheralCut.counterexamples"]
+  "OuterAnswer": ["PeripheralCut.counterexamples"],
+  "PeakAnswer": ["PeakChain.Path", "PeakChain.paths", "PeakChain.step", "PeakChain.periodic", "PeakChain.eventual"],
+  "PeakAttach": ["PeakChain.Attached", "PeakChain.propagate"],
+  "PeakBasic": ["PeakChain.mass", "PeakChain.total", "PeakChain.peak", "PeakChain.weak", "PeakChain.Link", "PeakChain.coord", "PeakChain.at_peak", "PeakChain.link_iff", "PeakChain.ConstantEdges", "PeakChain.Connected", "PeakChain.term", "PeakChain.bounded", "PeakChain.degree", "PeakChain.threshold"],
+  "PeakCorner": ["PeakChain.narrow", "PeakChain.corner_height", "PeakChain.turn", "PeakChain.boost", "PeakChain.large_edge"],
+  "PeakMove": ["PeakChain.shift", "PeakChain.shift_mass", "PeakChain.shift_link", "PeakChain.small_term", "PeakChain.big_peak", "PeakChain.raiseAt", "PeakChain.raise_mass", "PeakChain.remove_mass", "PeakChain.fill"]
 }
