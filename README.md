@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **92** | 77 ✅ · 1 🟢 · 14 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1159 [modules](lean/README.md) · 6887 [declarations](lean/proofs.json) |
+| **92** | 78 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1164 [modules](lean/README.md) · 6910 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -105,7 +105,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Alon · prescribed-order subdigraphs](results/prescribed-outdegree/) | For input minimum out-degree two the exact guarantee on $m$ of $N$ vertices is $\lfloor 2m/N\rfloor$. For general input degree the threshold for guaranteeing one is the maximum directed girth. | [✅](lean/OrderAnswer.lean) | [Proof](results/prescribed-outdegree/PROOF.md) |
 | [Rahat, Riad and Hasan · offline assignment on a cycle](results/cycle-offline/) | For uniform requests and equally spaced facilities, the leading constant is $(\pi/2-1)/\sqrt{2\pi}$. The greedy-to-offline ratio of expectations tends to $\pi/(2\pi-4)$. | [🟡](lean/CircleLattice.lean) | [Proof](results/cycle-offline/PROOF.md) |
 | [Becker et al. · unidirectional order graphs](results/order-graphs/) | The edge lower bound of Theorem 7 is asymptotically exact. Reserving logarithmically many attributes lets each history serve many prefix chains. | [🟡](lean/SharedCover.lean) | [Proof](results/order-graphs/PROOF.md) |
-| [Becker et al. · repeated labels in order graphs](results/repeated-labels/) | One extra move of the first label suffices for $O(2^d)$ edges. This beats the distinct-label lower bound even with vertex-simple witnesses. | [🟡](lean/RepeatAnswer.lean) | [Proof](results/repeated-labels/PROOF.md) |
+| [Becker et al. · repeated labels in order graphs](results/repeated-labels/) | Repetition saves edges already at dimension 14. The [written asymptotic](results/repeated-labels/PROOF.md#5-the-bidirectional-minimum) is $(1+o(1))\binom d{\lfloor d/2\rfloor}$ when either endpoint is allowed. | [✅](lean/OrderSaving.lean) | [Proof](results/repeated-labels/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

@@ -1157,5 +1157,10 @@
   "RepeatTree": ["OrderCover.tree", "OrderCover.tree_size", "OrderCover.trace_tree", "OrderCover.source", "OrderCover.source_move", "OrderCover.reset", "OrderCover.extra", "OrderCover.network", "OrderCover.extra_size", "OrderCover.network_size"],
   "RepeatCover": ["OrderCover.part", "OrderCover.repeated_walk", "OrderCover.repeated_cover"],
   "RepeatValid": ["OrderCover.legal", "OrderCover.repeated", "OrderCover.repeated_valid"],
-  "RepeatAnswer": ["OrderCover.open_five"]
+  "RepeatAnswer": ["OrderCover.open_five"],
+  "OrderLast": ["OrderCover.ordinaryCover", "OrderCover.setCover", "OrderCover.target_prefix", "OrderCover.repeated_lower", "OrderCover.ordinary_lower"],
+  "OrderChains": ["OrderCover.chainCount", "OrderCover.splitChains", "OrderCover.chain_size", "OrderCover.prefix_chains"],
+  "OrderPath": ["OrderCover.post", "OrderCover.post_append", "OrderCover.seed", "OrderCover.entry", "OrderCover.enter", "OrderCover.chain_simple"],
+  "OrderBudget": ["OrderCover.startBill", "OrderCover.halfBill", "OrderCover.start_count", "OrderCover.simpleFrom", "OrderCover.orientation"],
+  "OrderSaving": ["OrderCover.simpleCover", "OrderCover.paired_cover", "OrderCover.saving_fourteen"]
 }
