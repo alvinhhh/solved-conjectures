@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **71** | 69 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1063 [modules](lean/README.md) · 6284 [declarations](lean/proofs.json) |
+| **72** | 69 ✅ · 0 🟢 · 3 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1064 [modules](lean/README.md) · 6299 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -85,6 +85,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Araújo et al. · Problem 7.7](results/action-tables/) | Canonical tables describe partial inner automorphisms of equivariant endomorphisms for any group acting on a finite set, including nonabelian groups. | [✅](lean/ActionInner.lean) | [Proof](results/action-tables/PROOF.md) |
 | [Hu, Zhan and Zhang · Conjecture 3](results/peripheral-cut/) | For every $k\ge6$, a $k$-connected graph on $13k$ vertices has exactly $k$ peripheral vertices, together a minimum cut. | [✅](lean/OuterAnswer.lean) | [Proof](results/peripheral-cut/PROOF.md) |
 | [Cyrusian et al. · Weak infinity-catenary degree](results/weak-infinity-period/) | For every positive generating list, the weak degree of pp. 15–16 at infinity is eventually periodic with the lcm of the generators and their sum as a period. | [✅](lean/PeakAnswer.lean) | [Proof](results/weak-infinity-period/PROOF.md) |
+| [Böhm et al. · One approval and Simpson diversity](results/housing-vacancy/) | A polynomial-time algorithm finds an agent-stable assignment or decides that none exists when each applicant approves at most one unit. | [🟡](lean/HousingVacancy.lean) | [Proof](results/housing-vacancy/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

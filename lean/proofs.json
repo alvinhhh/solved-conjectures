@@ -1061,5 +1061,6 @@
   "PeakAttach": ["PeakChain.Attached", "PeakChain.propagate"],
   "PeakBasic": ["PeakChain.mass", "PeakChain.total", "PeakChain.peak", "PeakChain.weak", "PeakChain.Link", "PeakChain.coord", "PeakChain.at_peak", "PeakChain.link_iff", "PeakChain.ConstantEdges", "PeakChain.Connected", "PeakChain.term", "PeakChain.bounded", "PeakChain.degree", "PeakChain.threshold"],
   "PeakCorner": ["PeakChain.narrow", "PeakChain.corner_height", "PeakChain.turn", "PeakChain.boost", "PeakChain.large_edge"],
-  "PeakMove": ["PeakChain.shift", "PeakChain.shift_mass", "PeakChain.shift_link", "PeakChain.small_term", "PeakChain.big_peak", "PeakChain.raiseAt", "PeakChain.raise_mass", "PeakChain.remove_mass", "PeakChain.fill"]
+  "PeakMove": ["PeakChain.shift", "PeakChain.shift_mass", "PeakChain.shift_link", "PeakChain.small_term", "PeakChain.big_peak", "PeakChain.raiseAt", "PeakChain.raise_mass", "PeakChain.remove_mass", "PeakChain.fill"],
+  "HousingVacancy": ["HousingVacancy.vacancy_test", "HousingVacancy.occupied_test", "HousingVacancy.remove_safe", "HousingVacancy.gap_up", "HousingVacancy.payments", "HousingVacancy.cost_difference", "HousingVacancy.rigidity", "HousingVacancy.transfer", "HousingVacancy.nonneg_load", "HousingVacancy.lower_stage", "HousingVacancy.cap_and_transfer", "HousingVacancy.count_range", "HousingVacancy.price_exists", "HousingVacancy.optimum_exists", "HousingVacancy.one_approval"]
 }
