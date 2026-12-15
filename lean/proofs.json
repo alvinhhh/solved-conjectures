@@ -1077,5 +1077,18 @@
   "AllocCharacter": ["SeriesAllocation.ForAllLarger", "SeriesAllocation.cap_same_fails", "SeriesAllocation.integer_iff", "SeriesAllocation.holds", "SeriesAllocation.eventually_fails", "SeriesAllocation.criterion"],
   "AllocCases": ["SeriesAllocation.equal_start", "SeriesAllocation.unrestricted_example", "SeriesAllocation.pdf_formula", "SeriesAllocation.literal_failure", "SeriesAllocation.exponent_failure", "SeriesAllocation.unequal_start"],
   "AllocProduct": ["SeriesAllocation.component", "SeriesAllocation.site", "SeriesAllocation.series", "SeriesAllocation.site_probability", "SeriesAllocation.series_failure", "SeriesAllocation.component_mono", "SeriesAllocation.series_deriv", "SeriesAllocation.uniform", "SeriesAllocation.uniform_prob", "SeriesAllocation.uniform_local"],
-  "AllocAnswer": ["SeriesAllocation.SystemOrder", "SeriesAllocation.inside", "SeriesAllocation.transfer", "SeriesAllocation.uniform_iff", "SeriesAllocation.exact_test", "SeriesAllocation.first_clause", "SeriesAllocation.eventually_uniform", "SeriesAllocation.counterexample"]
+  "AllocAnswer": ["SeriesAllocation.SystemOrder", "SeriesAllocation.inside", "SeriesAllocation.transfer", "SeriesAllocation.uniform_iff", "SeriesAllocation.exact_test", "SeriesAllocation.first_clause", "SeriesAllocation.eventually_uniform", "SeriesAllocation.counterexample"],
+  "SingletonModel": ["SingletonRatio.Poly", "SingletonRatio.Reduced", "SingletonRatio.Extreme", "SingletonRatio.wt", "SingletonRatio.capped", "SingletonRatio.capped_poly", "SingletonRatio.subadd", "SingletonRatio.additive", "SingletonRatio.saturated"],
+  "SingletonToggle": ["SingletonRatio.Pins", "SingletonRatio.weights", "SingletonRatio.signed", "SingletonRatio.flipSet", "SingletonRatio.threshold", "SingletonRatio.rank", "SingletonRatio.flip_diff", "SingletonRatio.flip_tight", "SingletonRatio.threshold_nonneg", "SingletonRatio.rank_poly", "SingletonRatio.summand_zero"],
+  "SingletonRay": ["SingletonRatio.marker", "SingletonRatio.singletons", "SingletonRatio.singleton_rank", "SingletonRatio.proportional", "SingletonRatio.extreme_rank", "SingletonRatio.reduced_rank"],
+  "SingletonRows": ["SingletonRatio.lift", "SingletonRatio.extend", "SingletonRatio.lift_sum", "SingletonRatio.fresh", "SingletonRatio.row_zero", "SingletonRatio.row_pins", "SingletonRatio.realize"],
+  "SingletonInverse": ["SingletonRatio.Binary", "SingletonRatio.supportRow", "SingletonRatio.row_apply", "SingletonRatio.inverse_vector", "SingletonRatio.inverse_column", "SingletonRatio.inverse_entry"],
+  "SingletonSigns": ["SingletonRatio.Table", "SingletonRatio.twice", "SingletonRatio.twice_table", "SingletonRatio.signs"],
+  "SingletonIncidence": ["SingletonRatio.Design", "SingletonRatio.incidence"],
+  "SingletonChain": ["SingletonRatio.sweep", "SingletonRatio.total", "SingletonRatio.feedback", "SingletonRatio.System", "SingletonRatio.system_one", "SingletonRatio.system_zero"],
+  "SingletonPack": ["SingletonRatio.Vanishes", "SingletonRatio.vanishes_pins", "SingletonRatio.test_binary", "SingletonRatio.Space", "SingletonRatio.pack", "SingletonRatio.probe", "SingletonRatio.test_pack"],
+  "SingletonForce": ["SingletonRatio.homogeneous", "SingletonRatio.force_chain"],
+  "SingletonBlock": ["SingletonRatio.Pinned", "SingletonRatio.Witness", "SingletonRatio.to_witness", "SingletonRatio.pad_one", "SingletonRatio.pad", "SingletonRatio.block"],
+  "SingletonGrowth": ["SingletonRatio.weaken", "SingletonRatio.block_lower", "SingletonRatio.all_sizes", "SingletonRatio.beats_base", "SingletonRatio.superexponential"],
+  "SingletonLimit": ["SingletonRatio.ratios", "SingletonRatio.maxRatio", "SingletonRatio.ratio_bound", "SingletonRatio.root_limit", "SingletonRatio.log_limit"]
 }

@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **73** | 70 ✅ · 0 🟢 · 3 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1068 [modules](lean/README.md) · 6329 [declarations](lean/proofs.json) |
+| **74** | 71 ✅ · 0 🟢 · 3 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1092 [modules](lean/README.md) · 6465 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -87,6 +87,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Cyrusian et al. · Weak infinity-catenary degree](results/weak-infinity-period/) | For every positive generating list, the weak degree of pp. 15–16 at infinity is eventually periodic with the lcm of the generators and their sum as a period. | [✅](lean/PeakAnswer.lean) | [Proof](results/weak-infinity-period/PROOF.md) |
 | [Böhm et al. · One approval and Simpson diversity](results/housing-vacancy/) | A polynomial-time algorithm finds an agent-stable assignment or decides that none exists when each applicant approves at most one unit. | [🟡](lean/HousingVacancy.lean) | [Proof](results/housing-vacancy/PROOF.md) |
 | [Araújo et al. · Problem 7.13](results/inner-monoid-classes/) | Natural conjugacy and local units characterize all three named classes with zero for arbitrary semigroups. | [✅](lean/InnerClasses.lean) | [Proof](results/inner-monoid-classes/PROOF.md) |
+| [Newton · Growth of reduced polymatroid ratios](results/singleton-ratios/) | The growth constant is infinite. The largest singleton ratio eventually exceeds every fixed exponential, even for truncated sums of nonnegative weights. | [✅](lean/SingletonLimit.lean) | [Proof](results/singleton-ratios/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
