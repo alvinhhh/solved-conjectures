@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **89** | 77 ✅ · 1 🟢 · 11 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1150 [modules](lean/README.md) · 6839 [declarations](lean/proofs.json) |
+| **90** | 77 ✅ · 1 🟢 · 12 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1153 [modules](lean/README.md) · 6854 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -103,6 +103,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Chen and Yeung · joint perfect codes](results/joint-perfect-codes/) | With positive detection width $s$, equality holds exactly for binary complementary pairs of length $2c+s+1$. Crossing any correction-ball boundary forces the replacement symbol. | [✅](lean/JointAnswer.lean) | [Proof](results/joint-perfect-codes/PROOF.md) |
 | [Pääkkönen · optimal integer masks](results/integer-masks/) | Every finite prior admits exact optimal masks. A finite computation gives the critical budget, with infinitely many linear pieces below it. Lean verifies the reduction to a finite window given a gap certificate. | [🟡](lean/MaskAnswer.lean) | [Proof](results/integer-masks/PROOF.md) |
 | [Alon · prescribed-order subdigraphs](results/prescribed-outdegree/) | For input minimum out-degree two the exact guarantee on $m$ of $N$ vertices is $\lfloor 2m/N\rfloor$. For general input degree the threshold for guaranteeing one is the maximum directed girth. | [✅](lean/OrderAnswer.lean) | [Proof](results/prescribed-outdegree/PROOF.md) |
+| [Rahat, Riad and Hasan · offline assignment on a cycle](results/cycle-offline/) | For uniform requests and equally spaced facilities, the leading constant is $(\pi/2-1)/\sqrt{2\pi}$. The greedy-to-offline ratio of expectations tends to $\pi/(2\pi-4)$. | [🟡](lean/CircleLattice.lean) | [Proof](results/cycle-offline/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

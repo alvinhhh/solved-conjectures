@@ -1148,5 +1148,8 @@
   "OrderGrow": ["DigraphOrder.atSize", "DigraphOrder.localBound", "DigraphOrder.atSize_mono", "DigraphOrder.interpolate"],
   "OrderThreshold": ["DigraphOrder.degree", "DigraphOrder.graph", "DigraphOrder.forces", "DigraphOrder.degree_one", "DigraphOrder.degree_two", "DigraphOrder.small", "DigraphOrder.short_necessary", "DigraphOrder.redirect", "DigraphOrder.threshold", "DigraphOrder.half_forces"],
   "OrderCycle": ["DigraphOrder.step", "DigraphOrder.full_cycle", "DigraphOrder.first_threshold", "DigraphOrder.cyclicTwo", "DigraphOrder.cyclic_graph", "DigraphOrder.cyclic_lower", "DigraphOrder.cyclic_full"],
-  "OrderAnswer": ["DigraphOrder.degree_two_formula"]
+  "OrderAnswer": ["DigraphOrder.degree_two_formula"],
+  "CircleMedian": ["CircularCost.loss", "CircularCost.weight", "CircularCost.gaps", "CircularCost.difference", "CircularCost.lower", "CircularCost.median"],
+  "CircleBinomial": ["CircularCost.mass", "CircularCost.excess", "CircularCost.excess_eq", "CircularCost.mean_gap"],
+  "CircleLattice": ["CircularCost.lattice", "CircularCost.walkIdentity", "CircularCost.lattice_formula", "CircularCost.perturb", "CircularCost.assignment_stability"]
 }
