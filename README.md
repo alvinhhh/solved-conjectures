@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **79** | 73 ✅ · 1 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1107 [modules](lean/README.md) · 6567 [declarations](lean/proofs.json) |
+| **80** | 73 ✅ · 1 🟢 · 6 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1108 [modules](lean/README.md) · 6576 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -93,6 +93,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Araújo et al. · Problem 7.2](results/transformation-submonoids/) | Joint point observations give a presentation of the partial inner automorphism monoid of any transformation submonoid, with separate tests in the synchronizing case. | [✅](lean/TransformQuotient.lean) | [Proof](results/transformation-submonoids/PROOF.md) |
 | [Cyrusian et al. · Mallard monoids, Remark 6](results/mallard-presentation/) | With the indices of Example 2.5.3, the proposed presentation is minimal exactly for $n\ge3$. The theorem allows arbitrary pairwise coprime odd factors at least three. | [✅](lean/MallardAnswer.lean) | [Proof](results/mallard-presentation/PROOF.md) |
 | [Khandhawit · Conjecture 4.2 and three cases of 4.3](results/fisher-rigidity/) | For 240 points in $\mathbb R^8$ with at least one away from the center, a constant fourteenth-power distance sum forces $E_8$. The unrestricted-radius Fisher bound holds for powers 8, 12 and 14 in every dimension $d\ge2$. | [🟢](lean/FisherPair.lean) | [Proof](results/fisher-rigidity/PROOF.md) |
+| [Luan, Li and Bei · Fair division with convertible goods](results/convertible-goods/) | At fixed $n\ge2$ the worst-case conversion count is $\Theta_n(1+\log(1/\alpha))$. For two agents the leading term is $\log_2(1/\alpha)$. | [🟡](lean/PetalBalance.lean) | [Proof](results/convertible-goods/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
