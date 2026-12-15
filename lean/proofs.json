@@ -1153,5 +1153,9 @@
   "CircleBinomial": ["CircularCost.mass", "CircularCost.excess", "CircularCost.excess_eq", "CircularCost.mean_gap"],
   "CircleLattice": ["CircularCost.lattice", "CircularCost.walkIdentity", "CircularCost.lattice_formula", "CircularCost.perturb", "CircularCost.assignment_stability"],
   "SharedTrace": ["OrderCover.Edge", "OrderCover.move", "OrderCover.finish", "OrderCover.trace", "OrderCover.trace_bound", "OrderCover.trace_append", "OrderCover.serves", "OrderCover.fan", "OrderCover.branch", "OrderCover.row", "OrderCover.row_serves"],
-  "SharedCover": ["OrderCover.branch_bound", "OrderCover.row_bound", "OrderCover.covers", "OrderCover.edges", "OrderCover.shared_cover"]
+  "SharedCover": ["OrderCover.branch_bound", "OrderCover.row_bound", "OrderCover.covers", "OrderCover.edges", "OrderCover.shared_cover"],
+  "RepeatTree": ["OrderCover.tree", "OrderCover.tree_size", "OrderCover.trace_tree", "OrderCover.source", "OrderCover.source_move", "OrderCover.reset", "OrderCover.extra", "OrderCover.network", "OrderCover.extra_size", "OrderCover.network_size"],
+  "RepeatCover": ["OrderCover.part", "OrderCover.repeated_walk", "OrderCover.repeated_cover"],
+  "RepeatValid": ["OrderCover.legal", "OrderCover.repeated", "OrderCover.repeated_valid"],
+  "RepeatAnswer": ["OrderCover.open_five"]
 }
