@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **87** | 76 ✅ · 1 🟢 · 10 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1141 [modules](lean/README.md) · 6782 [declarations](lean/proofs.json) |
+| **88** | 76 ✅ · 1 🟢 · 11 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1144 [modules](lean/README.md) · 6806 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -101,6 +101,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Vu Khac Ky · equality for independent binary channels](results/hellinger-equality/) | At interior affinities, equality forces a signed minimum-affinity coordinate in the reversal set. The proof treats boundary channels and randomized signs. Lean verifies the product-grid rigidity step. | [🟡](lean/AffinityAnswer.lean) | [Proof](results/hellinger-equality/PROOF.md) |
 | [Goswami et al. · Farthest Matroid Basis](results/farthest-matroid-basis/) | A deterministic PTAS for every matroid given by an independence oracle. Branch on batches of edits or round a distribution with small edit frequencies. Lean checks the batch, frequency and final distance bounds. | [🟡](lean/FarAnswer.lean) | [Proof](results/farthest-matroid-basis/PROOF.md) |
 | [Chen and Yeung · joint perfect codes](results/joint-perfect-codes/) | With positive detection width $s$, equality holds exactly for binary complementary pairs of length $2c+s+1$. Crossing any correction-ball boundary forces the replacement symbol. | [✅](lean/JointAnswer.lean) | [Proof](results/joint-perfect-codes/PROOF.md) |
+| [Pääkkönen · optimal integer masks](results/integer-masks/) | Every finite prior admits exact optimal masks. A finite computation gives the critical budget, with infinitely many linear pieces below it. Lean verifies the reduction to a finite window given a gap certificate. | [🟡](lean/MaskAnswer.lean) | [Proof](results/integer-masks/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

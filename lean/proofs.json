@@ -1139,5 +1139,8 @@
   "JointVolume": ["JointCode.ball", "JointCode.volume", "JointCode.shell_count", "JointCode.ball_count"],
   "JointCover": ["JointCode.corrects", "JointCode.perfect", "JointCode.in_ball", "JointCode.fill", "JointCode.common_ring"],
   "JointEdge": ["JointCode.exit_edge", "JointCode.only_symbol", "JointCode.binary"],
-  "JointAnswer": ["JointCode.complementary", "JointCode.opposite", "JointCode.parameters", "JointCode.classification"]
+  "JointAnswer": ["JointCode.complementary", "JointCode.opposite", "JointCode.parameters", "JointCode.classification"],
+  "MaskLaw": ["IntegerMask.Prior", "IntegerMask.charge", "IntegerMask.cost", "IntegerMask.Feasible", "IntegerMask.best", "IntegerMask.value", "IntegerMask.le_best", "IntegerMask.best_summable", "IntegerMask.value_mono", "IntegerMask.value_estimate"],
+  "MaskWindow": ["IntegerMask.inside", "IntegerMask.cut", "IntegerMask.tail", "IntegerMask.lost", "IntegerMask.cut_bounds", "IntegerMask.tail_bounds", "IntegerMask.cut_sum", "IntegerMask.lost_nonneg", "IntegerMask.lost_pos", "IntegerMask.lower", "IntegerMask.lower_global"],
+  "MaskAnswer": ["IntegerMask.improve", "IntegerMask.localization", "IntegerMask.finite_frontier"]
 }
