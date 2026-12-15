@@ -1128,5 +1128,8 @@
   "ChipCriterion": ["PriorityChip.Test", "PriorityChip.demands", "PriorityChip.minimum", "PriorityChip.min_le", "PriorityChip.necessary", "PriorityChip.realize", "PriorityChip.word_iff", "PriorityChip.turn", "PriorityChip.cyclic_word"],
   "ExpressTree": ["ExpressPath.Route", "ExpressPath.descent", "ExpressPath.Left", "ExpressPath.node", "ExpressPath.Tree", "ExpressPath.tree_route", "ExpressPath.one_live"],
   "ExpressPhase": ["ExpressPath.Gates", "ExpressPath.small_moves", "ExpressPath.weight", "ExpressPath.toll", "ExpressPath.stop", "ExpressPath.one_round", "ExpressPath.phase_route", "ExpressPath.local_route"],
-  "ExpressBound": ["ExpressPath.Layout", "ExpressPath.block_route", "ExpressPath.two_pointers"]
+  "ExpressBound": ["ExpressPath.Layout", "ExpressPath.block_route", "ExpressPath.two_pointers"],
+  "AffinityTensor": ["ChannelGrid.bitMass", "ChannelGrid.average", "ChannelGrid.coeff", "ChannelGrid.coeff_sum", "ChannelGrid.cancel_bit", "ChannelGrid.recover", "ChannelGrid.depends"],
+  "AffinityEdge": ["ChannelGrid.prob", "ChannelGrid.Midpoint", "ChannelGrid.coefficient", "ChannelGrid.same_start", "ChannelGrid.Edges", "ChannelGrid.active_axis", "ChannelGrid.inactive_axes"],
+  "AffinityAnswer": ["ChannelGrid.bit", "ChannelGrid.coordinate"]
 }
