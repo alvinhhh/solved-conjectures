@@ -4,6 +4,8 @@ Raphael Clifford, Markus Jalsenius and Benjamin Sach ask in [The complexity of c
 
 **Theorem.** Take $\alpha=1$ and $\gamma=1/12$. More precisely, let $h$ be a positive integer and $W=\lfloor h\lg h\rfloor$. There is an explicit binary Toeplitz matrix of size $h\times W$ with a set of at least $h\lg h/12$ columns having distinct subset sums. The same construction gives at least $\tfrac14 h\lg h-O(h)$ such columns.
 
+The [sharp asymptotic bound](SHARP.md) uses a second construction. It gives $(1/2-o(1))h\lg h$ bits, with the best possible leading constant.
+
 This gives the premise of [Theorem 1 of the same paper](https://arxiv.org/pdf/1504.00834#page=4). The construction is deterministic. The [related random partial circulant question](https://mathoverflow.net/questions/176987/a-conjecture-about-the-entropy-of-matrix-vector-products) asks about a different distribution on matrices.
 
 ## A binary polynomial with a useful root

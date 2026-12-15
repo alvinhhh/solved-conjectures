@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **92** | 78 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1164 [modules](lean/README.md) · 6910 [declarations](lean/proofs.json) |
+| **92** | 78 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1168 [modules](lean/README.md) · 6924 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -95,7 +95,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Khandhawit · Conjecture 4.2 and three cases of 4.3](results/fisher-rigidity/) | For 240 points in $\mathbb R^8$ with at least one away from the center, a constant fourteenth-power distance sum forces $E_8$. The unrestricted-radius Fisher bound holds for powers 8, 12 and 14 in every dimension $d\ge2$. | [🟢](lean/FisherPair.lean) | [Proof](results/fisher-rigidity/PROOF.md) |
 | [Luan, Li and Bei · Fair division with convertible goods](results/convertible-goods/) | At fixed $n\ge2$ the worst-case conversion count is $\Theta_n(1+\log(1/\alpha))$. For two agents the leading term is $\log_2(1/\alpha)$. | [🟡](lean/PetalBalance.lean) | [Proof](results/convertible-goods/PROOF.md) |
 | [Hamano, Sainose and Hibi · Conjecture 4.3](results/castelnuovo-bound/) | For $d\ge3$ and $c\ge2$ interior lattice points, equality in the volume bound permits exactly $d+1\le b\le dc+2d+2$ boundary lattice points. | [🟡](lean/PrismCount.lean) | [Proof](results/castelnuovo-bound/PROOF.md) |
-| [Clifford, Jalsenius and Sach · Conjecture 1](results/toeplitz-entropy/) | A fixed binary Toeplitz matrix with $h$ rows and $\lfloor h\lg h\rfloor$ columns yields at least $h\lg h/12$ bits of output entropy on independent fair bits. | [✅](lean/ToeplitzAnswer.lean) | [Proof](results/toeplitz-entropy/PROOF.md) |
+| [Clifford, Jalsenius and Sach · Conjecture 1](results/toeplitz-entropy/) | A fixed binary Toeplitz matrix retains at least $h\lg h/12$ bits for every height. A [written refinement](results/toeplitz-entropy/SHARP.md) attains the optimal leading constant $1/2$. | [✅](lean/ToeplitzAnswer.lean) | [Proof](results/toeplitz-entropy/PROOF.md) |
 | [Huang and Tian · fixed-priority firing words](results/priority-chip-firing/) | A prefix test characterizes all active cyclic words and constructs their least starting piles. Written supplements count orbits and give the sharp leading transient for each fixed graph and order. | [✅](lean/ChipCriterion.lean) | [Proof](results/priority-chip-firing/PROOF.md) |
 | [Lerner and Lerner · two-pointer paths](results/express-lists/) | Two pointers suffice for $\lg n + O(\lg\lg n)$ hops and $O(\lg n)$ retained hashes. The construction also allows unbounded growth. Lean proves the route bound given the layout. | [🟡](lean/ExpressBound.lean) | [Proof](results/express-lists/PROOF.md) |
 | [Vu Khac Ky · equality for independent binary channels](results/hellinger-equality/) | At interior affinities, equality forces a signed minimum-affinity coordinate in the reversal set. The proof treats boundary channels and randomized signs. Lean verifies the product-grid rigidity step. | [🟡](lean/AffinityAnswer.lean) | [Proof](results/hellinger-equality/PROOF.md) |

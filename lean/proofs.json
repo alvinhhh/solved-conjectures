@@ -1162,5 +1162,9 @@
   "OrderChains": ["OrderCover.chainCount", "OrderCover.splitChains", "OrderCover.chain_size", "OrderCover.prefix_chains"],
   "OrderPath": ["OrderCover.post", "OrderCover.post_append", "OrderCover.seed", "OrderCover.entry", "OrderCover.enter", "OrderCover.chain_simple"],
   "OrderBudget": ["OrderCover.startBill", "OrderCover.halfBill", "OrderCover.start_count", "OrderCover.simpleFrom", "OrderCover.orientation"],
-  "OrderSaving": ["OrderCover.simpleCover", "OrderCover.paired_cover", "OrderCover.saving_fourteen"]
+  "OrderSaving": ["OrderCover.simpleCover", "OrderCover.paired_cover", "OrderCover.saving_fourteen"],
+  "ToeplitzParity": ["ToeplitzBits.Layers.Independent", "ToeplitzBits.Layers.signed_separation", "ToeplitzBits.Layers.extracted_separation"],
+  "ToeplitzLayer": ["ToeplitzBits.Layers.readColumn", "ToeplitzBits.Layers.extract", "ToeplitzBits.Layers.determined", "ToeplitzBits.Layers.entropy_bound"],
+  "ToeplitzGram": ["ToeplitzBits.Layers.gram_extract", "ToeplitzBits.Layers.decoder", "ToeplitzBits.Layers.decode", "ToeplitzBits.Layers.packed_entropy"],
+  "ToeplitzSpectrum": ["ToeplitzBits.Layers.some_nonzero", "ToeplitzBits.Layers.spectral_independent", "ToeplitzBits.Layers.spectral_entropy"]
 }
