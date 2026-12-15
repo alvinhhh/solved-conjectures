@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **67** | 66 ✅ · 0 🟢 · 1 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1045 [modules](lean/README.md) · 6192 [declarations](lean/proofs.json) |
+| **68** | 66 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1048 [modules](lean/README.md) · 6204 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -81,6 +81,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [El Maazouz and Pitman’s Bernoulli clock (Question 3.8)](results/bernoulli-clock/) | An exact formula gives the greatest multiplier with nonnegative degree-$n$ Bernstein coefficients. The maximizing indices and all ties follow a pattern modulo four. | [✅](lean/ClockGreatest.lean) | [Proof](results/bernoulli-clock/PROOF.md) |
 | [Barua et al. · Open 3.18](results/interval-gap/) | For any two separated uniform intervals, an optimal pair meeting the gap rules out an optimal triple meeting both intervals and the gap under the same mixture. | [✅](lean/GapAnswer.lean) | [Proof](results/interval-gap/PROOF.md) |
 | [Cyrusian et al. · Cubic factorization lengths](results/cubic-length-gaps/) | For $\langle 2,41\rangle$, every point in $(38,41)$ is an accumulation point of the cubic gaps. This refutes all three conjectures in §4.2. | [✅](lean/CubicGapAnswer.lean) | [Proof](results/cubic-length-gaps/PROOF.md) |
+| [Böhm et al. · Stable housing with diversity scores](results/housing-stability/) | Both Simpson problems have polynomial kernels in $n+m$ and are fixed-parameter tractable in either $n$ or $m$ alone. The unit bound also covers Richness. | [🟡](lean/HousingUnits.lean) | [Proof](results/housing-stability/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

@@ -1043,5 +1043,8 @@
   "GapAnswer": ["IntervalGap.reflect_two", "IntervalGap.reflect_three", "IntervalGap.reflect_hit", "IntervalGap.no_simultaneous", "IntervalGap.open_318"],
   "CubicGapAnswer": ["CubicGaps.interval_closure", "CubicGaps.interval_accumulation", "CubicGaps.answers"],
   "GapCubes": ["CubicGaps.generated", "CubicGaps.atom", "CubicGaps.presentation", "CubicGaps.cubic", "CubicGaps.maximum", "CubicGaps.delta", "CubicGaps.cube", "CubicGaps.cubic_nonneg", "CubicGaps.adjacent", "CubicGaps.integer_gap"],
-  "GapLimit": ["CubicGaps.scale", "CubicGaps.curve", "CubicGaps.height", "CubicGaps.gap", "CubicGaps.scale_pos", "CubicGaps.gap_limit"]
+  "GapLimit": ["CubicGaps.scale", "CubicGaps.curve", "CubicGaps.height", "CubicGaps.gap", "CubicGaps.scale_pos", "CubicGaps.gap_limit"],
+  "HousingSlots": ["Housing.block_down", "Housing.best_exists", "Housing.deletion_iff", "Housing.eliminates", "Housing.pruning_correct"],
+  "HousingUnits": ["Housing.addSquare_eq", "Housing.rank_bound", "Housing.label_factorization"],
+  "HousingWeights": ["Housing.square_expansion", "Housing.dot_difference", "Housing.comparison_preserved", "Housing.compression_correct"]
 }
