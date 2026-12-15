@@ -1123,5 +1123,7 @@
   "ToeplitzSlot": ["ToeplitzBits.Fit", "ToeplitzBits.Slot", "ToeplitzBits.start", "ToeplitzBits.start_sep", "ToeplitzBits.start_end", "ToeplitzBits.placed", "ToeplitzBits.slotCol", "ToeplitzBits.slot_inj", "ToeplitzBits.count_slots", "ToeplitzBits.many_slots"],
   "ToeplitzTape": ["ToeplitzBits.window", "ToeplitzBits.tape", "ToeplitzBits.window_bounds", "ToeplitzBits.binary_tape", "ToeplitzBits.shift", "ToeplitzBits.pulse", "ToeplitzBits.pulse_end", "ToeplitzBits.read_pulse", "ToeplitzBits.extract", "ToeplitzBits.read_signal", "ToeplitzBits.product", "ToeplitzBits.recover"],
   "ToeplitzEntropy": ["ToeplitzBits.response", "ToeplitzBits.binary", "ToeplitzBits.integer_readout", "ToeplitzBits.chosen", "ToeplitzBits.chosen_card", "ToeplitzBits.determined", "ToeplitzBits.fiber", "ToeplitzBits.entropy", "ToeplitzBits.fiber_bound", "ToeplitzBits.entropy_lower", "ToeplitzBits.entropy_slots"],
-  "ToeplitzAnswer": ["ToeplitzBits.width", "ToeplitzBits.layers", "ToeplitzBits.layout", "ToeplitzBits.fixed_matrix", "ToeplitzBits.conjecture_one"]
+  "ToeplitzAnswer": ["ToeplitzBits.width", "ToeplitzBits.layers", "ToeplitzBits.layout", "ToeplitzBits.fixed_matrix", "ToeplitzBits.conjecture_one"],
+  "ChipWord": ["PriorityChip.degree", "PriorityChip.delta", "PriorityChip.first", "PriorityChip.deterministic", "PriorityChip.Orbit", "PriorityChip.change", "PriorityChip.Closed", "PriorityChip.Admissible", "PriorityChip.change_step", "PriorityChip.all_starts"],
+  "ChipCriterion": ["PriorityChip.Test", "PriorityChip.demands", "PriorityChip.minimum", "PriorityChip.min_le", "PriorityChip.necessary", "PriorityChip.realize", "PriorityChip.word_iff", "PriorityChip.turn", "PriorityChip.cyclic_word"]
 }
