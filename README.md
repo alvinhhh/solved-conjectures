@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **72** | 69 ✅ · 0 🟢 · 3 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1064 [modules](lean/README.md) · 6299 [declarations](lean/proofs.json) |
+| **73** | 70 ✅ · 0 🟢 · 3 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1068 [modules](lean/README.md) · 6329 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -86,6 +86,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Hu, Zhan and Zhang · Conjecture 3](results/peripheral-cut/) | For every $k\ge6$, a $k$-connected graph on $13k$ vertices has exactly $k$ peripheral vertices, together a minimum cut. | [✅](lean/OuterAnswer.lean) | [Proof](results/peripheral-cut/PROOF.md) |
 | [Cyrusian et al. · Weak infinity-catenary degree](results/weak-infinity-period/) | For every positive generating list, the weak degree of pp. 15–16 at infinity is eventually periodic with the lcm of the generators and their sum as a period. | [✅](lean/PeakAnswer.lean) | [Proof](results/weak-infinity-period/PROOF.md) |
 | [Böhm et al. · One approval and Simpson diversity](results/housing-vacancy/) | A polynomial-time algorithm finds an agent-stable assignment or decides that none exists when each applicant approves at most one unit. | [🟡](lean/HousingVacancy.lean) | [Proof](results/housing-vacancy/PROOF.md) |
+| [Araújo et al. · Problem 7.13](results/inner-monoid-classes/) | Natural conjugacy and local units characterize all three named classes with zero for arbitrary semigroups. | [✅](lean/InnerClasses.lean) | [Proof](results/inner-monoid-classes/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
