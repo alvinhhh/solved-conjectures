@@ -28,6 +28,12 @@ The rates in [their Example 2.3](EXAMPLE.md) give a positive ratio derivative at
 
 A targeted literature search through 12 December 2026 found no earlier sharp classification. Coverage is incomplete, including the full 2015 text and possible corrections. No priority claim is made. The [higher-dimensional cone question](https://www.columbia.edu/~bc2159/LR5.pdf#page=3) has different quantifiers.
 
+## Fixed starting sizes
+
+The [series-system supplement](allocation/README.md) fixes both starting sizes and the new smaller size. A single integer inequality then decides whether **every** admissible larger size gives likelihood-ratio order. If it fails, all sufficiently large choices fail for uniform components. This strengthens the negative answer to [Jiantian Wang’s allocation question, p. 187](https://www.naturalspublishing.com/files/published/6x62r38mi4ii65.pdf#page=5), which already follows from the slope-12 comparison above by a decreasing change of variable.
+
+[AllocAnswer](../../lean/AllocAnswer.lean) treats the probability model and the derivative comparison. The supplement explains the absolute-continuity step in writing. Run `lake env python3 -B check.py AllocAnswer` in `lean` and `python3 -IB allocation/verify.py` here to reproduce it.
+
 ## Verification
 
 [Rebuild the Lean proofs](../../lean/README.md) using the [pinned dependencies](../../lean/lake-manifest.json) and [declaration list](../../lean/proofs.json). The theorem `CriticalDirection.classification` treats strictly ordered starting rates and permits final ties. The theorem `CriticalDirection.ordered_classification` includes initially equal rates. The CDF is the probability of the maximum event under a product of independent exponentials.

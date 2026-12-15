@@ -1,6 +1,6 @@
 # The critical direction of a two-component exponential maximum
 
-[Question and sources](README.md) · [Formal classification](../../lean/DirectionStationary.lean) · [Numerical supplement](DECIMALS.md)
+[Question and sources](README.md) · [Formal classification](../../lean/DirectionStationary.lean) · [Numerical supplement](DECIMALS.md) · [Fixed-size allocation criterion](allocation/PROOF.md)
 
 Take independent exponentials of positive rates $\lambda_1<\lambda_2$, and let $f_\lambda$ be the density of their maximum. For which real $c$ is $f_\lambda/f_\mu$ nondecreasing at positive times for **every** admissible change
 $$

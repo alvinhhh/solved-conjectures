@@ -1066,5 +1066,16 @@
   "InnerLocal": ["InnerLocal.generator_formula", "InnerLocal.gen_mem", "InnerLocal.reverse", "InnerLocal.partial_map", "InnerLocal.idem_iff", "InnerLocal.restrict_mul", "InnerLocal.flip_mem"],
   "InnerZero": ["InnerLocal.common_nil", "InnerLocal.common_cons", "InnerLocal.common_append", "InnerLocal.restrict_univ", "InnerLocal.common_mem", "InnerLocal.finite_fixed", "InnerLocal.fixes_zeros", "InnerLocal.zero_iff"],
   "InnerCentral": ["InnerLocal.restrict_dom", "InnerLocal.equals_restrict", "InnerLocal.commutes", "InnerLocal.preserves", "InnerLocal.preserves_common", "InnerLocal.basic_domain", "InnerLocal.common_one", "InnerLocal.domain_list", "InnerLocal.clifford_iff"],
-  "InnerClasses": ["InnerLocal.all_diagonal", "InnerLocal.trivial_same", "InnerLocal.semilattice_iff", "InnerLocal.idempotents", "InnerLocal.chain_iff", "InnerLocal.problem_7_13"]
+  "InnerClasses": ["InnerLocal.all_diagonal", "InnerLocal.trivial_same", "InnerLocal.semilattice_iff", "InnerLocal.idempotents", "InnerLocal.chain_iff", "InnerLocal.problem_7_13"],
+  "AllocBounds": ["SeriesAllocation.F_mono", "SeriesAllocation.raise_first", "SeriesAllocation.balance_step", "SeriesAllocation.extend_second", "SeriesAllocation.diagonal", "SeriesAllocation.envelope"],
+  "AllocEscape": ["SeriesAllocation.escape", "SeriesAllocation.escape_nat"],
+  "AllocScore": ["SeriesAllocation.density", "SeriesAllocation.density_pos", "SeriesAllocation.ratio_deriv", "SeriesAllocation.score_iff"],
+  "AllocLaw": ["SeriesAllocation.failure", "SeriesAllocation.pdf", "SeriesAllocation.Ordered", "SeriesAllocation.failure_diff", "SeriesAllocation.change_density", "SeriesAllocation.pdf_positive", "SeriesAllocation.score_ordered"],
+  "AllocMaximum": ["SeriesAllocation.peak", "SeriesAllocation.peak_eq", "SeriesAllocation.exp_chord", "SeriesAllocation.maximum", "SeriesAllocation.score_cap"],
+  "AllocCap": ["SeriesAllocation.Cap", "SeriesAllocation.cap_large", "SeriesAllocation.cap_peak"],
+  "AllocInteger": ["SeriesAllocation.Test", "SeriesAllocation.eliminate_log", "SeriesAllocation.cap_test"],
+  "AllocCharacter": ["SeriesAllocation.ForAllLarger", "SeriesAllocation.cap_same_fails", "SeriesAllocation.integer_iff", "SeriesAllocation.holds", "SeriesAllocation.eventually_fails", "SeriesAllocation.criterion"],
+  "AllocCases": ["SeriesAllocation.equal_start", "SeriesAllocation.unrestricted_example", "SeriesAllocation.pdf_formula", "SeriesAllocation.literal_failure", "SeriesAllocation.exponent_failure", "SeriesAllocation.unequal_start"],
+  "AllocProduct": ["SeriesAllocation.component", "SeriesAllocation.site", "SeriesAllocation.series", "SeriesAllocation.site_probability", "SeriesAllocation.series_failure", "SeriesAllocation.component_mono", "SeriesAllocation.series_deriv", "SeriesAllocation.uniform", "SeriesAllocation.uniform_prob", "SeriesAllocation.uniform_local"],
+  "AllocAnswer": ["SeriesAllocation.SystemOrder", "SeriesAllocation.inside", "SeriesAllocation.transfer", "SeriesAllocation.uniform_iff", "SeriesAllocation.exact_test", "SeriesAllocation.first_clause", "SeriesAllocation.eventually_uniform", "SeriesAllocation.counterexample"]
 }
