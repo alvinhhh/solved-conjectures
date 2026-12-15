@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **75** | 71 ✅ · 0 🟢 · 4 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1093 [modules](lean/README.md) · 6478 [declarations](lean/proofs.json) |
+| **76** | 71 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1094 [modules](lean/README.md) · 6493 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -89,6 +89,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Araújo et al. · Problem 7.13](results/inner-monoid-classes/) | Natural conjugacy and local units characterize all three named classes with zero for arbitrary semigroups. | [✅](lean/InnerClasses.lean) | [Proof](results/inner-monoid-classes/PROOF.md) |
 | [Newton · Growth of reduced polymatroid ratios](results/singleton-ratios/) | The growth constant is infinite. The largest singleton ratio eventually exceeds every fixed exponential, even for truncated sums of nonnegative weights. | [✅](lean/SingletonLimit.lean) | [Proof](results/singleton-ratios/PROOF.md) |
 | [Wu, Hou and Dong · Two pairwise maximin share bounds](results/pmms-lift/) | Cloning preserves the optimal factors $(\sqrt{79}-5)/4$ at surplus 19 and $87151/88293$ at surplus 6 for every larger number of agents. | [🟡](lean/PmmsLift.lean) | [Proof](results/pmms-lift/PROOF.md) |
+| [Alimi et al. · Full participation in Bakers and Millers](results/bakers-millers/) | Deciding whether a pure equilibrium keeps everyone away from home is strongly NP-complete in general and polynomial in the five uniform cost classes. | [🟡](lean/BakersMillers.lean) | [Proof](results/bakers-millers/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
