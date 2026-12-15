@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **81** | 73 ✅ · 1 🟢 · 7 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1118 [modules](lean/README.md) · 6632 [declarations](lean/proofs.json) |
+| **82** | 74 ✅ · 1 🟢 · 7 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1125 [modules](lean/README.md) · 6696 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -95,6 +95,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Khandhawit · Conjecture 4.2 and three cases of 4.3](results/fisher-rigidity/) | For 240 points in $\mathbb R^8$ with at least one away from the center, a constant fourteenth-power distance sum forces $E_8$. The unrestricted-radius Fisher bound holds for powers 8, 12 and 14 in every dimension $d\ge2$. | [🟢](lean/FisherPair.lean) | [Proof](results/fisher-rigidity/PROOF.md) |
 | [Luan, Li and Bei · Fair division with convertible goods](results/convertible-goods/) | At fixed $n\ge2$ the worst-case conversion count is $\Theta_n(1+\log(1/\alpha))$. For two agents the leading term is $\log_2(1/\alpha)$. | [🟡](lean/PetalBalance.lean) | [Proof](results/convertible-goods/PROOF.md) |
 | [Hamano, Sainose and Hibi · Conjecture 4.3](results/castelnuovo-bound/) | For $d\ge3$ and $c\ge2$ interior lattice points, equality in the volume bound permits exactly $d+1\le b\le dc+2d+2$ boundary lattice points. | [🟡](lean/PrismCount.lean) | [Proof](results/castelnuovo-bound/PROOF.md) |
+| [Clifford, Jalsenius and Sach · Conjecture 1](results/toeplitz-entropy/) | A fixed binary Toeplitz matrix with $h$ rows and $\lfloor h\lg h\rfloor$ columns yields at least $h\lg h/12$ bits of output entropy on independent fair bits. | [✅](lean/ToeplitzAnswer.lean) | [Proof](results/toeplitz-entropy/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

@@ -1116,5 +1116,12 @@
   "TripleBoundary": ["TripleSpectrum.Cut", "TripleSpectrum.first_low", "TripleSpectrum.previous", "TripleSpectrum.small_index"],
   "TripleFamily": ["TripleSpectrum.middle", "TripleSpectrum.last", "TripleSpectrum.Minimal", "TripleSpectrum.valid_family", "TripleSpectrum.minimal", "TripleSpectrum.short"],
   "TripleSmall": ["TripleSpectrum.short_all", "TripleSpectrum.connected_example", "TripleSpectrum.small_valid", "TripleSpectrum.small_minimal"],
-  "TripleTransition": ["TripleSpectrum.gap_shape", "TripleSpectrum.gap_of_shape", "TripleSpectrum.occurrence", "TripleSpectrum.high", "TripleSpectrum.recurring"]
+  "TripleTransition": ["TripleSpectrum.gap_shape", "TripleSpectrum.gap_of_shape", "TripleSpectrum.occurrence", "TripleSpectrum.high", "TripleSpectrum.recurring"],
+  "ToeplitzDigit": ["ToeplitzBits.cubic", "ToeplitzBits.digit", "ToeplitzBits.value", "ToeplitzBits.value_bound", "ToeplitzBits.value_inj"],
+  "ToeplitzProject": ["ToeplitzBits.jump", "ToeplitzBits.residue", "ToeplitzBits.project_mono", "ToeplitzBits.project_multiple", "ToeplitzBits.place", "ToeplitzBits.packet", "ToeplitzBits.project_packet", "ToeplitzBits.packet_unique"],
+  "ToeplitzFilter": ["ToeplitzBits.Q", "ToeplitzBits.qpos", "ToeplitzBits.kernel", "ToeplitzBits.qnext", "ToeplitzBits.kernel_zero", "ToeplitzBits.kernel_ne", "ToeplitzBits.kernel_bits", "ToeplitzBits.kernel_dvd", "ToeplitzBits.split_layer", "ToeplitzBits.span", "ToeplitzBits.Bank", "ToeplitzBits.signal", "ToeplitzBits.decode"],
+  "ToeplitzSlot": ["ToeplitzBits.Fit", "ToeplitzBits.Slot", "ToeplitzBits.start", "ToeplitzBits.start_sep", "ToeplitzBits.start_end", "ToeplitzBits.placed", "ToeplitzBits.slotCol", "ToeplitzBits.slot_inj", "ToeplitzBits.count_slots", "ToeplitzBits.many_slots"],
+  "ToeplitzTape": ["ToeplitzBits.window", "ToeplitzBits.tape", "ToeplitzBits.window_bounds", "ToeplitzBits.binary_tape", "ToeplitzBits.shift", "ToeplitzBits.pulse", "ToeplitzBits.pulse_end", "ToeplitzBits.read_pulse", "ToeplitzBits.extract", "ToeplitzBits.read_signal", "ToeplitzBits.product", "ToeplitzBits.recover"],
+  "ToeplitzEntropy": ["ToeplitzBits.response", "ToeplitzBits.binary", "ToeplitzBits.integer_readout", "ToeplitzBits.chosen", "ToeplitzBits.chosen_card", "ToeplitzBits.determined", "ToeplitzBits.fiber", "ToeplitzBits.entropy", "ToeplitzBits.fiber_bound", "ToeplitzBits.entropy_lower", "ToeplitzBits.entropy_slots"],
+  "ToeplitzAnswer": ["ToeplitzBits.width", "ToeplitzBits.layers", "ToeplitzBits.layout", "ToeplitzBits.fixed_matrix", "ToeplitzBits.conjecture_one"]
 }
