@@ -1107,5 +1107,8 @@
   "FisherMoment": ["RadialDesign.radial_pair_energy_sum_le", "RadialDesign.radial_dimension_bound", "RadialDesign.radial_card_bound", "RadialDesign.radial_equality_rigidity", "RadialDesign.harmonic_row_sum", "RadialDesign.harmonic_row_diagonal", "RadialDesign.harmonic_radial_theorem"],
   "FisherPair": ["RadialDesign.paired", "RadialDesign.certified_bound"],
   "PetalBalance": ["PetalBalance.cancel_core", "PetalBalance.orient_pair", "PetalBalance.mean_error", "PetalBalance.rounding", "PetalBalance.dispersion", "PetalBalance.subsidy_bound", "PetalBalance.reserve_share", "PetalBalance.envy_free", "PetalBalance.exceptions"],
-  "PrismCount": ["PrismCount.positive_derivative_bound", "PrismCount.weights_eq_one", "PrismCount.interval_count_bound", "PrismCount.prism_count"]
+  "PrismCount": ["PrismCount.positive_derivative_bound", "PrismCount.weights_eq_one", "PrismCount.interval_count_bound", "PrismCount.prism_count"],
+  "WeakRealAnswer": ["WeakReal.no_uniform_bound", "WeakReal.obstruction", "WeakReal.increase"],
+  "WeakRealFiber": ["WeakReal.Connected", "WeakReal.Degree", "WeakReal.level", "WeakReal.coordinates", "WeakReal.bounded", "WeakReal.corner"],
+  "WeakRealNorm": ["WeakReal.len", "WeakReal.weight", "WeakReal.power", "WeakReal.nonneg", "WeakReal.left_le", "WeakReal.mono", "WeakReal.increment", "WeakReal.adjacent"]
 }

@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **81** | 73 ✅ · 1 🟢 · 7 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1109 [modules](lean/README.md) · 6580 [declarations](lean/proofs.json) |
+| **81** | 73 ✅ · 1 🟢 · 7 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1112 [modules](lean/README.md) · 6597 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -84,7 +84,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Böhm et al. · Stable housing with diversity scores](results/housing-stability/) | Both Simpson problems have polynomial kernels in $n+m$ and are fixed-parameter tractable in either $n$ or $m$ alone. The unit bound also covers Richness. | [🟡](lean/HousingUnits.lean) | [Proof](results/housing-stability/PROOF.md) |
 | [Araújo et al. · Problem 7.7](results/action-tables/) | Canonical tables describe partial inner automorphisms of equivariant endomorphisms for any group acting on a finite set, including nonabelian groups. | [✅](lean/ActionInner.lean) | [Proof](results/action-tables/PROOF.md) |
 | [Hu, Zhan and Zhang · Conjecture 3](results/peripheral-cut/) | For every $k\ge6$, a $k$-connected graph on $13k$ vertices has exactly $k$ peripheral vertices, together a minimum cut. | [✅](lean/OuterAnswer.lean) | [Proof](results/peripheral-cut/PROOF.md) |
-| [Cyrusian et al. · Weak infinity-catenary degree](results/weak-infinity-period/) | For every positive generating list, the weak degree of pp. 15–16 at infinity is eventually periodic with the lcm of the generators and their sum as a period. | [✅](lean/PeakAnswer.lean) | [Proof](results/weak-infinity-period/PROOF.md) |
+| [Cyrusian et al. · Weak catenary degrees](results/weak-infinity-period/) | At infinity the weak degree is eventually periodic for every positive list. For [finite $p>1$](results/weak-infinity-period/FINITE.md) periodicity fails for every coprime pair $2\le a<b$. | [✅](lean/PeakAnswer.lean) | [Proof](results/weak-infinity-period/PROOF.md) |
 | [Böhm et al. · One approval and Simpson diversity](results/housing-vacancy/) | A polynomial-time algorithm finds an agent-stable assignment or decides that none exists when each applicant approves at most one unit. | [🟡](lean/HousingVacancy.lean) | [Proof](results/housing-vacancy/PROOF.md) |
 | [Araújo et al. · Problem 7.13](results/inner-monoid-classes/) | Natural conjugacy and local units characterize all three named classes with zero for arbitrary semigroups. | [✅](lean/InnerClasses.lean) | [Proof](results/inner-monoid-classes/PROOF.md) |
 | [Newton · Growth of reduced polymatroid ratios](results/singleton-ratios/) | The growth constant is infinite. The largest singleton ratio eventually exceeds every fixed exponential, even for truncated sums of nonnegative weights. | [✅](lean/SingletonLimit.lean) | [Proof](results/singleton-ratios/PROOF.md) |
