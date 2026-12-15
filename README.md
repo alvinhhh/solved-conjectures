@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **81** | 73 ✅ · 1 🟢 · 7 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1112 [modules](lean/README.md) · 6597 [declarations](lean/proofs.json) |
+| **81** | 73 ✅ · 1 🟢 · 7 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1118 [modules](lean/README.md) · 6632 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -54,7 +54,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Cyrusian, Domat, Ren and Ward, Conjecture 1](results/last-support-gap/) | No. A gap of three between consecutive support sizes occurs for the last time at $2541$, where the support sizes are $1,5,8$ and the largest gap is four. | [✅](lean/LastAnswer.lean) | [Proof](results/last-support-gap/PROOF.md) |
 | [Bednay and Bozóki, dice for Paley tournaments](results/paley-dice/) | For every prime $p>3$ with $p\equiv3\pmod8$, a single construction realizes the tournament with $(p-1)/2$ faces per die. At three, one face cannot realize the cycle. | [✅](lean/PaleyMain.lean) | [Proof](results/paley-dice/PROOF.md) |
 | [Glen and Simpson, normalized total run length](results/total-run-length/) | The sum of the lengths of all runs in a nonempty word of length $n$ is at most $n^2/2$. Only a pair of identical letters attains equality. | [✅](lean/RunAnswer.lean) | [Proof](results/total-run-length/PROOF.md) |
-| [Cyrusian, Domat, Ren and Ward, Conjecture 4](results/compound-infinity-interval/) | For any compound sequence, all gaps between successive maximum multiplicities form an initial interval $1,\ldots,D$, including gaps seen only finitely often. | [✅](lean/IntervalAll.lean) | [Proof](results/compound-infinity-interval/PROOF.md) |
+| [Cyrusian, Domat, Ren and Ward, Conjecture 4](results/compound-infinity-interval/) | For any compound sequence, all gaps between successive maximum multiplicities form an initial interval $1,\ldots,D$, including gaps seen only finitely often. Other [three-generator examples](results/compound-infinity-interval/components/) can have any positive number of components. | [✅](lean/IntervalAll.lean) | [Proof](results/compound-infinity-interval/PROOF.md) |
 | [Sharp test for power counts in permutation packings](results/power-cutoff/) | At overlap $m>0$, testing against the base $N(2)$ first suffices at $\max(3,\lceil m/3\rceil)$ copies, except that $8,9$ need four and $12$ needs five. | [✅](lean/Cutoff.lean) | [Proof](results/power-cutoff/PROOF.md) |
 | [Reznick’s planar mediated-set dichotomy](results/planar-mediated-sets/) | For an even lattice triangle, the greatest mediated set is either the vertices and edge midpoints or every lattice point in the triangle. | [✅](lean/MedGreatest.lean) | [Proof](results/planar-mediated-sets/PROOF.md) |
 | [How closely does Shapley–Shubik power track voting weight?](results/shapley-rate/) | For quota $q$ and weight cap $\delta$, the worst-case total absolute error is of order $\min(1,\sqrt{\delta/\min(q,1-q)})$ under either tie rule. | [✅](lean/SSIOrder.lean) | [Proof](results/shapley-rate/PROOF.md) |

@@ -1110,5 +1110,11 @@
   "PrismCount": ["PrismCount.positive_derivative_bound", "PrismCount.weights_eq_one", "PrismCount.interval_count_bound", "PrismCount.prism_count"],
   "WeakRealAnswer": ["WeakReal.no_uniform_bound", "WeakReal.obstruction", "WeakReal.increase"],
   "WeakRealFiber": ["WeakReal.Connected", "WeakReal.Degree", "WeakReal.level", "WeakReal.coordinates", "WeakReal.bounded", "WeakReal.corner"],
-  "WeakRealNorm": ["WeakReal.len", "WeakReal.weight", "WeakReal.power", "WeakReal.nonneg", "WeakReal.left_le", "WeakReal.mono", "WeakReal.increment", "WeakReal.adjacent"]
+  "WeakRealNorm": ["WeakReal.len", "WeakReal.weight", "WeakReal.power", "WeakReal.nonneg", "WeakReal.left_le", "WeakReal.mono", "WeakReal.increment", "WeakReal.adjacent"],
+  "TripleAnswer": ["TripleSpectrum.lower", "TripleSpectrum.upper", "TripleSpectrum.Components", "TripleSpectrum.spectrum", "TripleSpectrum.decomposition", "TripleSpectrum.arbitrary_components"],
+  "TripleBlocks": ["TripleSpectrum.Allowed", "TripleSpectrum.mass", "TripleSpectrum.height", "TripleSpectrum.Reaches", "TripleSpectrum.Gap", "TripleSpectrum.Delta", "TripleSpectrum.residual", "TripleSpectrum.indices", "TripleSpectrum.earlier", "TripleSpectrum.later"],
+  "TripleBoundary": ["TripleSpectrum.Cut", "TripleSpectrum.first_low", "TripleSpectrum.previous", "TripleSpectrum.small_index"],
+  "TripleFamily": ["TripleSpectrum.middle", "TripleSpectrum.last", "TripleSpectrum.Minimal", "TripleSpectrum.valid_family", "TripleSpectrum.minimal", "TripleSpectrum.short"],
+  "TripleSmall": ["TripleSpectrum.short_all", "TripleSpectrum.connected_example", "TripleSpectrum.small_valid", "TripleSpectrum.small_minimal"],
+  "TripleTransition": ["TripleSpectrum.gap_shape", "TripleSpectrum.gap_of_shape", "TripleSpectrum.occurrence", "TripleSpectrum.high", "TripleSpectrum.recurring"]
 }

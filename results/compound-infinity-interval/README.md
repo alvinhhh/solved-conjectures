@@ -18,6 +18,10 @@ With at least two generators, $D\ge b_1$. With one generator, $D=0$ and the set 
 
 The proof reduces a large gap to a smaller element whenever factorizations on opposite sides share a generator. In the remaining case the first prefix exhibiting both sides identifies a single exchange. Adding copies of the smallest generator then makes the gap pass through every required intermediate size.
 
+## What changes for other generating sets?
+
+With three minimal generators the gap set can split into **any prescribed positive number of intervals**, even when the smallest generator is three. For instance, $\langle3,26,37\rangle$ gives $[1,6]$, $[8,11]$, $[14,16]$ and $[20,21]$. The [companion theorem](components/README.md) gives the complete sets in a family, a test for individual large gaps and the [Lean proof](../../lean/TripleAnswer.lean). This addresses the classification direction on p. 61. The general classification of three-generator sets remains open.
+
 ## Sources and prior work
 
 Use the [definition on pp. 57–58](https://vadim.sdsu.edu/reu/2023-3.pdf#page=57), including $1<a_i<b_i$ and triangular coprimality. The different $b_i$ need not be ordered. The bottom example in Figure 8 has a reversed first inequality and falls outside the stated definition.
