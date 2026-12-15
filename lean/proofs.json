@@ -1034,5 +1034,11 @@
   "LineTenths": ["ThresholdMarket.Wire.lower", "ThresholdMarket.Wire.upper", "ThresholdMarket.Wire.digit", "ThresholdMarket.Wire.bracket", "ThresholdMarket.Wire.digit_bounds", "ThresholdMarket.Wire.compare_sum"],
   "LineDigits": ["ThresholdMarket.Wire.round_game", "ThresholdMarket.Wire.fields", "ThresholdMarket.Wire.encode", "ThresholdMarket.Wire.valid", "ThresholdMarket.Wire.valid_length", "ThresholdMarket.Wire.valid_encode", "ThresholdMarket.Wire.shorten", "ThresholdMarket.Wire.shorten_correct"],
   "LineReduce": ["ThresholdMarket.Wire.emptyGame", "ThresholdMarket.Wire.source", "ThresholdMarket.Wire.source_write", "ThresholdMarket.Wire.accepts", "ThresholdMarket.Wire.accepts_write", "ThresholdMarket.Wire.accepts_bad", "ThresholdMarket.Wire.reduce", "ThresholdMarket.Wire.reduces", "ThresholdMarket.Wire.reduce_correct", "ThresholdMarket.Wire.sparseMap", "ThresholdMarket.Wire.fixedMap", "ThresholdMarket.Wire.sparse_reduces", "ThresholdMarket.Wire.fixed_reduces"],
-  "LineAnswer": ["ThresholdMarket.Wire.compose", "ThresholdMarket.Wire.both"]
+  "LineAnswer": ["ThresholdMarket.Wire.compose", "ThresholdMarket.Wire.both"],
+  "GapModel": ["IntervalGap.block", "IntervalGap.pair", "IntervalGap.triple", "IntervalGap.lossTwo", "IntervalGap.lossThree", "IntervalGap.GapTwo", "IntervalGap.GapThree", "IntervalGap.block_eq", "IntervalGap.block_min", "IntervalGap.block_pos", "IntervalGap.block_unique", "IntervalGap.fixed_assignment", "IntervalGap.pair_le", "IntervalGap.triple_le", "IntervalGap.triple_swap"],
+  "GapCells": ["IntervalGap.cut", "IntervalGap.cut_bounds", "IntervalGap.cut_lt", "IntervalGap.pair_exact", "IntervalGap.outer_unused", "IntervalGap.drop_far", "IntervalGap.push_bound", "IntervalGap.stationary"],
+  "GapAssignment": ["IntervalGap.charge", "IntervalGap.Least", "IntervalGap.charge_nonneg_left", "IntervalGap.outer_left", "IntervalGap.outer_right", "IntervalGap.pair_charge_le", "IntervalGap.triple_charge_le", "IntervalGap.separated", "IntervalGap.divided"],
+  "GapBalance": ["IntervalGap.balance", "IntervalGap.gap_block", "IntervalGap.two_moments"],
+  "GapExclude": ["IntervalGap.right_exclusion"],
+  "GapAnswer": ["IntervalGap.reflect_two", "IntervalGap.reflect_three", "IntervalGap.reflect_hit", "IntervalGap.no_simultaneous", "IntervalGap.open_318"]
 }

@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **65** | 64 ✅ · 0 🟢 · 1 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1036 [modules](lean/README.md) · 6132 [declarations](lean/proofs.json) |
+| **66** | 65 ✅ · 0 🟢 · 1 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1042 [modules](lean/README.md) · 6173 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -79,6 +79,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Kurz on approximating Shapley–Shubik power](results/shapley-rounding/) | If $k$ voters hold all but $\delta$ of the power, a game on those voters approximates the full vector with total error at most $2(1+k(2+2^{k+1}))\delta$. | [✅](lean/AEApprox.lean) | [Proof](results/shapley-rounding/PROOF.md) |
 | [Emanouilidis–Wang and Wang–Cheng on two exponential rates](results/critical-direction/) | Adding $h(1,c)$ preserves likelihood-ratio order for all admissible pairs exactly on $[-1,c_*]$. Three stationary equations determine the endpoint, where the ratio still increases strictly. | [✅](lean/DirectionEqual.lean) | [Proof](results/critical-direction/PROOF.md) |
 | [El Maazouz and Pitman’s Bernoulli clock (Question 3.8)](results/bernoulli-clock/) | An exact formula gives the greatest multiplier with nonnegative degree-$n$ Bernstein coefficients. The maximizing indices and all ties follow a pattern modulo four. | [✅](lean/ClockGreatest.lean) | [Proof](results/bernoulli-clock/PROOF.md) |
+| [Barua et al. · Open 3.18](results/interval-gap/) | For any two separated uniform intervals, an optimal pair meeting the gap rules out an optimal triple meeting both intervals and the gap under the same mixture. | [✅](lean/GapAnswer.lean) | [Proof](results/interval-gap/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
