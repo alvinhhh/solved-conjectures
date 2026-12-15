@@ -1102,5 +1102,8 @@
   "MallardObstruction": ["Mallard.invariant", "Mallard.Narrow", "Mallard.thick", "Mallard.packet_small", "Mallard.isolated"],
   "MallardProducts": ["Mallard.product", "Mallard.complement", "Mallard.extra", "Mallard.product_base", "Mallard.mallard"],
   "MallardReduce": ["Mallard.reduce", "Mallard.presents"],
-  "MallardUnique": ["Mallard.Normal", "Mallard.old_mod", "Mallard.gap", "Mallard.old_unique", "Mallard.unique"]
+  "MallardUnique": ["Mallard.Normal", "Mallard.old_mod", "Mallard.gap", "Mallard.old_unique", "Mallard.unique"],
+  "FisherAmp": ["RadialDesign.amp", "RadialDesign.tau", "RadialDesign.contract"],
+  "FisherMoment": ["RadialDesign.radial_pair_energy_sum_le", "RadialDesign.radial_dimension_bound", "RadialDesign.radial_card_bound", "RadialDesign.radial_equality_rigidity", "RadialDesign.harmonic_row_sum", "RadialDesign.harmonic_row_diagonal", "RadialDesign.harmonic_radial_theorem"],
+  "FisherPair": ["RadialDesign.paired", "RadialDesign.certified_bound"]
 }

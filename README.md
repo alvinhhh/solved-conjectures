@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **78** | 73 ✅ · 0 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1104 [modules](lean/README.md) · 6555 [declarations](lean/proofs.json) |
+| **79** | 73 ✅ · 1 🟢 · 5 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1107 [modules](lean/README.md) · 6567 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -92,6 +92,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Alimi et al. · Full participation in Bakers and Millers](results/bakers-millers/) | Deciding whether a pure equilibrium keeps everyone away from home is strongly NP-complete in general and polynomial in the five uniform cost classes. | [🟡](lean/BakersMillers.lean) | [Proof](results/bakers-millers/PROOF.md) |
 | [Araújo et al. · Problem 7.2](results/transformation-submonoids/) | Joint point observations give a presentation of the partial inner automorphism monoid of any transformation submonoid, with separate tests in the synchronizing case. | [✅](lean/TransformQuotient.lean) | [Proof](results/transformation-submonoids/PROOF.md) |
 | [Cyrusian et al. · Mallard monoids, Remark 6](results/mallard-presentation/) | With the indices of Example 2.5.3, the proposed presentation is minimal exactly for $n\ge3$. The theorem allows arbitrary pairwise coprime odd factors at least three. | [✅](lean/MallardAnswer.lean) | [Proof](results/mallard-presentation/PROOF.md) |
+| [Khandhawit · Conjecture 4.2 and three cases of 4.3](results/fisher-rigidity/) | For 240 points in $\mathbb R^8$ with at least one away from the center, a constant fourteenth-power distance sum forces $E_8$. The unrestricted-radius Fisher bound holds for powers 8, 12 and 14 in every dimension $d\ge2$. | [🟢](lean/FisherPair.lean) | [Proof](results/fisher-rigidity/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
