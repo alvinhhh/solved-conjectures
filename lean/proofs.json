@@ -1151,5 +1151,7 @@
   "OrderAnswer": ["DigraphOrder.degree_two_formula"],
   "CircleMedian": ["CircularCost.loss", "CircularCost.weight", "CircularCost.gaps", "CircularCost.difference", "CircularCost.lower", "CircularCost.median"],
   "CircleBinomial": ["CircularCost.mass", "CircularCost.excess", "CircularCost.excess_eq", "CircularCost.mean_gap"],
-  "CircleLattice": ["CircularCost.lattice", "CircularCost.walkIdentity", "CircularCost.lattice_formula", "CircularCost.perturb", "CircularCost.assignment_stability"]
+  "CircleLattice": ["CircularCost.lattice", "CircularCost.walkIdentity", "CircularCost.lattice_formula", "CircularCost.perturb", "CircularCost.assignment_stability"],
+  "SharedTrace": ["OrderCover.Edge", "OrderCover.move", "OrderCover.finish", "OrderCover.trace", "OrderCover.trace_bound", "OrderCover.trace_append", "OrderCover.serves", "OrderCover.fan", "OrderCover.branch", "OrderCover.row", "OrderCover.row_serves"],
+  "SharedCover": ["OrderCover.branch_bound", "OrderCover.row_bound", "OrderCover.covers", "OrderCover.edges", "OrderCover.shared_cover"]
 }
