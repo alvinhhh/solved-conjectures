@@ -1131,5 +1131,9 @@
   "ExpressBound": ["ExpressPath.Layout", "ExpressPath.block_route", "ExpressPath.two_pointers"],
   "AffinityTensor": ["ChannelGrid.bitMass", "ChannelGrid.average", "ChannelGrid.coeff", "ChannelGrid.coeff_sum", "ChannelGrid.cancel_bit", "ChannelGrid.recover", "ChannelGrid.depends"],
   "AffinityEdge": ["ChannelGrid.prob", "ChannelGrid.Midpoint", "ChannelGrid.coefficient", "ChannelGrid.same_start", "ChannelGrid.Edges", "ChannelGrid.active_axis", "ChannelGrid.inactive_axes"],
-  "AffinityAnswer": ["ChannelGrid.bit", "ChannelGrid.coordinate"]
+  "AffinityAnswer": ["ChannelGrid.bit", "ChannelGrid.coordinate"],
+  "FarPrefix": ["FarBasis.batch", "FarBasis.batch_count", "FarBasis.above", "FarBasis.weight_layers", "FarBasis.survives"],
+  "FarDistance": ["FarBasis.dist", "FarBasis.edits", "FarBasis.distance_identity", "FarBasis.split_hits", "FarBasis.forced_bound", "FarBasis.limit", "FarBasis.certified"],
+  "FarSpread": ["FarBasis.mass", "FarBasis.sparse"],
+  "FarAnswer": ["FarBasis.cost", "FarBasis.penalty", "FarBasis.rounded"]
 }

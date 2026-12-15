@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **85** | 75 ✅ · 1 🟢 · 9 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1133 [modules](lean/README.md) · 6749 [declarations](lean/proofs.json) |
+| **86** | 75 ✅ · 1 🟢 · 10 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1137 [modules](lean/README.md) · 6766 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -99,6 +99,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Huang and Tian · fixed-priority firing words](results/priority-chip-firing/) | A prefix test characterizes all active cyclic words and constructs their least starting piles. Written supplements count orbits and give the sharp leading transient for each fixed graph and order. | [✅](lean/ChipCriterion.lean) | [Proof](results/priority-chip-firing/PROOF.md) |
 | [Lerner and Lerner · two-pointer paths](results/express-lists/) | Two pointers suffice for $\lg n + O(\lg\lg n)$ hops and $O(\lg n)$ retained hashes. The construction also allows unbounded growth. Lean proves the route bound given the layout. | [🟡](lean/ExpressBound.lean) | [Proof](results/express-lists/PROOF.md) |
 | [Vu Khac Ky · equality for independent binary channels](results/hellinger-equality/) | At interior affinities, equality forces a signed minimum-affinity coordinate in the reversal set. The proof treats boundary channels and randomized signs. Lean verifies the product-grid rigidity step. | [🟡](lean/AffinityAnswer.lean) | [Proof](results/hellinger-equality/PROOF.md) |
+| [Goswami et al. · Farthest Matroid Basis](results/farthest-matroid-basis/) | A deterministic PTAS for every matroid given by an independence oracle. Branch on batches of edits or round a distribution with small edit frequencies. Lean checks the batch, frequency and final distance bounds. | [🟡](lean/FarAnswer.lean) | [Proof](results/farthest-matroid-basis/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
