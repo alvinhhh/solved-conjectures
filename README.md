@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **88** | 76 ✅ · 1 🟢 · 11 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1144 [modules](lean/README.md) · 6806 [declarations](lean/proofs.json) |
+| **89** | 77 ✅ · 1 🟢 · 11 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1150 [modules](lean/README.md) · 6839 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -102,6 +102,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Goswami et al. · Farthest Matroid Basis](results/farthest-matroid-basis/) | A deterministic PTAS for every matroid given by an independence oracle. Branch on batches of edits or round a distribution with small edit frequencies. Lean checks the batch, frequency and final distance bounds. | [🟡](lean/FarAnswer.lean) | [Proof](results/farthest-matroid-basis/PROOF.md) |
 | [Chen and Yeung · joint perfect codes](results/joint-perfect-codes/) | With positive detection width $s$, equality holds exactly for binary complementary pairs of length $2c+s+1$. Crossing any correction-ball boundary forces the replacement symbol. | [✅](lean/JointAnswer.lean) | [Proof](results/joint-perfect-codes/PROOF.md) |
 | [Pääkkönen · optimal integer masks](results/integer-masks/) | Every finite prior admits exact optimal masks. A finite computation gives the critical budget, with infinitely many linear pieces below it. Lean verifies the reduction to a finite window given a gap certificate. | [🟡](lean/MaskAnswer.lean) | [Proof](results/integer-masks/PROOF.md) |
+| [Alon · prescribed-order subdigraphs](results/prescribed-outdegree/) | For input minimum out-degree two the exact guarantee on $m$ of $N$ vertices is $\lfloor 2m/N\rfloor$. For general input degree the threshold for guaranteeing one is the maximum directed girth. | [✅](lean/OrderAnswer.lean) | [Proof](results/prescribed-outdegree/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

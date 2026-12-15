@@ -1142,5 +1142,11 @@
   "JointAnswer": ["JointCode.complementary", "JointCode.opposite", "JointCode.parameters", "JointCode.classification"],
   "MaskLaw": ["IntegerMask.Prior", "IntegerMask.charge", "IntegerMask.cost", "IntegerMask.Feasible", "IntegerMask.best", "IntegerMask.value", "IntegerMask.le_best", "IntegerMask.best_summable", "IntegerMask.value_mono", "IntegerMask.value_estimate"],
   "MaskWindow": ["IntegerMask.inside", "IntegerMask.cut", "IntegerMask.tail", "IntegerMask.lost", "IntegerMask.cut_bounds", "IntegerMask.tail_bounds", "IntegerMask.cut_sum", "IntegerMask.lost_nonneg", "IntegerMask.lost_pos", "IntegerMask.lower", "IntegerMask.lower_global"],
-  "MaskAnswer": ["IntegerMask.improve", "IntegerMask.localization", "IntegerMask.finite_frontier"]
+  "MaskAnswer": ["IntegerMask.improve", "IntegerMask.localization", "IntegerMask.finite_frontier"],
+  "OrderCore": ["DigraphOrder.live", "DigraphOrder.short", "DigraphOrder.two", "DigraphOrder.closed", "DigraphOrder.narrow", "DigraphOrder.min_set", "DigraphOrder.closed_two", "DigraphOrder.narrow_live", "DigraphOrder.pivot"],
+  "OrderHalf": ["DigraphOrder.reaches", "DigraphOrder.half"],
+  "OrderGrow": ["DigraphOrder.atSize", "DigraphOrder.localBound", "DigraphOrder.atSize_mono", "DigraphOrder.interpolate"],
+  "OrderThreshold": ["DigraphOrder.degree", "DigraphOrder.graph", "DigraphOrder.forces", "DigraphOrder.degree_one", "DigraphOrder.degree_two", "DigraphOrder.small", "DigraphOrder.short_necessary", "DigraphOrder.redirect", "DigraphOrder.threshold", "DigraphOrder.half_forces"],
+  "OrderCycle": ["DigraphOrder.step", "DigraphOrder.full_cycle", "DigraphOrder.first_threshold", "DigraphOrder.cyclicTwo", "DigraphOrder.cyclic_graph", "DigraphOrder.cyclic_lower", "DigraphOrder.cyclic_full"],
+  "OrderAnswer": ["DigraphOrder.degree_two_formula"]
 }
