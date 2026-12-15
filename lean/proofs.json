@@ -1135,5 +1135,9 @@
   "FarPrefix": ["FarBasis.batch", "FarBasis.batch_count", "FarBasis.above", "FarBasis.weight_layers", "FarBasis.survives"],
   "FarDistance": ["FarBasis.dist", "FarBasis.edits", "FarBasis.distance_identity", "FarBasis.split_hits", "FarBasis.forced_bound", "FarBasis.limit", "FarBasis.certified"],
   "FarSpread": ["FarBasis.mass", "FarBasis.sparse"],
-  "FarAnswer": ["FarBasis.cost", "FarBasis.penalty", "FarBasis.rounded"]
+  "FarAnswer": ["FarBasis.cost", "FarBasis.penalty", "FarBasis.rounded"],
+  "JointVolume": ["JointCode.ball", "JointCode.volume", "JointCode.shell_count", "JointCode.ball_count"],
+  "JointCover": ["JointCode.corrects", "JointCode.perfect", "JointCode.in_ball", "JointCode.fill", "JointCode.common_ring"],
+  "JointEdge": ["JointCode.exit_edge", "JointCode.only_symbol", "JointCode.binary"],
+  "JointAnswer": ["JointCode.complementary", "JointCode.opposite", "JointCode.parameters", "JointCode.classification"]
 }
