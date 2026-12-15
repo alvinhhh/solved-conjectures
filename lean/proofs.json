@@ -1046,5 +1046,10 @@
   "GapLimit": ["CubicGaps.scale", "CubicGaps.curve", "CubicGaps.height", "CubicGaps.gap", "CubicGaps.scale_pos", "CubicGaps.gap_limit"],
   "HousingSlots": ["Housing.block_down", "Housing.best_exists", "Housing.deletion_iff", "Housing.eliminates", "Housing.pruning_correct"],
   "HousingUnits": ["Housing.addSquare_eq", "Housing.rank_bound", "Housing.label_factorization"],
-  "HousingWeights": ["Housing.square_expansion", "Housing.dot_difference", "Housing.comparison_preserved", "Housing.compression_correct"]
+  "HousingWeights": ["Housing.square_expansion", "Housing.dot_difference", "Housing.comparison_preserved", "Housing.compression_correct"],
+  "ActionExtend": ["ActionTable.extend", "ActionTable.support"],
+  "ActionInner": ["ActionTable.decode_spec", "ActionTable.canonical", "ActionTable.represents_product", "ActionTable.sound", "ActionTable.unit_graph", "ActionTable.complete", "ActionTable.problem_7_7"],
+  "ActionProject": ["ActionTable.initial_ok", "ActionTable.fits_initial", "ActionTable.normalize_exact", "ActionTable.exact_ext", "ActionTable.exact_outer", "ActionTable.eliminate", "ActionTable.glue_ok", "ActionTable.product_exact", "ActionTable.product_spec"],
+  "ActionTable": ["ActionTable.stabilizes", "ActionTable.regular_normalize", "ActionTable.stable", "ActionTable.fits_normalize"],
+  "ActionWires": ["ActionTable.map_ext", "ActionTable.wires_ok", "ActionTable.generator_exact", "ActionTable.wire_spec", "ActionTable.generator_spec"]
 }

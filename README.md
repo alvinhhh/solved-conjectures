@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **68** | 66 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1048 [modules](lean/README.md) · 6204 [declarations](lean/proofs.json) |
+| **69** | 67 ✅ · 0 🟢 · 2 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1053 [modules](lean/README.md) · 6231 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -82,6 +82,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Barua et al. · Open 3.18](results/interval-gap/) | For any two separated uniform intervals, an optimal pair meeting the gap rules out an optimal triple meeting both intervals and the gap under the same mixture. | [✅](lean/GapAnswer.lean) | [Proof](results/interval-gap/PROOF.md) |
 | [Cyrusian et al. · Cubic factorization lengths](results/cubic-length-gaps/) | For $\langle 2,41\rangle$, every point in $(38,41)$ is an accumulation point of the cubic gaps. This refutes all three conjectures in §4.2. | [✅](lean/CubicGapAnswer.lean) | [Proof](results/cubic-length-gaps/PROOF.md) |
 | [Böhm et al. · Stable housing with diversity scores](results/housing-stability/) | Both Simpson problems have polynomial kernels in $n+m$ and are fixed-parameter tractable in either $n$ or $m$ alone. The unit bound also covers Richness. | [🟡](lean/HousingUnits.lean) | [Proof](results/housing-stability/PROOF.md) |
+| [Araújo et al. · Problem 7.7](results/action-tables/) | Canonical tables describe partial inner automorphisms of equivariant endomorphisms for any group acting on a finite set, including nonabelian groups. | [✅](lean/ActionInner.lean) | [Proof](results/action-tables/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
