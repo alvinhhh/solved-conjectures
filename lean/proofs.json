@@ -1125,5 +1125,8 @@
   "ToeplitzEntropy": ["ToeplitzBits.response", "ToeplitzBits.binary", "ToeplitzBits.integer_readout", "ToeplitzBits.chosen", "ToeplitzBits.chosen_card", "ToeplitzBits.determined", "ToeplitzBits.fiber", "ToeplitzBits.entropy", "ToeplitzBits.fiber_bound", "ToeplitzBits.entropy_lower", "ToeplitzBits.entropy_slots"],
   "ToeplitzAnswer": ["ToeplitzBits.width", "ToeplitzBits.layers", "ToeplitzBits.layout", "ToeplitzBits.fixed_matrix", "ToeplitzBits.conjecture_one"],
   "ChipWord": ["PriorityChip.degree", "PriorityChip.delta", "PriorityChip.first", "PriorityChip.deterministic", "PriorityChip.Orbit", "PriorityChip.change", "PriorityChip.Closed", "PriorityChip.Admissible", "PriorityChip.change_step", "PriorityChip.all_starts"],
-  "ChipCriterion": ["PriorityChip.Test", "PriorityChip.demands", "PriorityChip.minimum", "PriorityChip.min_le", "PriorityChip.necessary", "PriorityChip.realize", "PriorityChip.word_iff", "PriorityChip.turn", "PriorityChip.cyclic_word"]
+  "ChipCriterion": ["PriorityChip.Test", "PriorityChip.demands", "PriorityChip.minimum", "PriorityChip.min_le", "PriorityChip.necessary", "PriorityChip.realize", "PriorityChip.word_iff", "PriorityChip.turn", "PriorityChip.cyclic_word"],
+  "ExpressTree": ["ExpressPath.Route", "ExpressPath.descent", "ExpressPath.Left", "ExpressPath.node", "ExpressPath.Tree", "ExpressPath.tree_route", "ExpressPath.one_live"],
+  "ExpressPhase": ["ExpressPath.Gates", "ExpressPath.small_moves", "ExpressPath.weight", "ExpressPath.toll", "ExpressPath.stop", "ExpressPath.one_round", "ExpressPath.phase_route", "ExpressPath.local_route"],
+  "ExpressBound": ["ExpressPath.Layout", "ExpressPath.block_route", "ExpressPath.two_pointers"]
 }

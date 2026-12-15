@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **83** | 75 ✅ · 1 🟢 · 7 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1127 [modules](lean/README.md) · 6715 [declarations](lean/proofs.json) |
+| **84** | 75 ✅ · 1 🟢 · 8 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1130 [modules](lean/README.md) · 6733 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -97,6 +97,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Hamano, Sainose and Hibi · Conjecture 4.3](results/castelnuovo-bound/) | For $d\ge3$ and $c\ge2$ interior lattice points, equality in the volume bound permits exactly $d+1\le b\le dc+2d+2$ boundary lattice points. | [🟡](lean/PrismCount.lean) | [Proof](results/castelnuovo-bound/PROOF.md) |
 | [Clifford, Jalsenius and Sach · Conjecture 1](results/toeplitz-entropy/) | A fixed binary Toeplitz matrix with $h$ rows and $\lfloor h\lg h\rfloor$ columns yields at least $h\lg h/12$ bits of output entropy on independent fair bits. | [✅](lean/ToeplitzAnswer.lean) | [Proof](results/toeplitz-entropy/PROOF.md) |
 | [Huang and Tian · fixed-priority firing words](results/priority-chip-firing/) | A prefix test characterizes all active cyclic words and constructs their least starting piles. Written supplements count orbits and give the sharp leading transient for each fixed graph and order. | [✅](lean/ChipCriterion.lean) | [Proof](results/priority-chip-firing/PROOF.md) |
+| [Lerner and Lerner · two-pointer paths](results/express-lists/) | Two pointers suffice for $\lg n + O(\lg\lg n)$ hops and $O(\lg n)$ retained hashes. The construction also allows unbounded growth. Lean proves the route bound given the layout. | [🟡](lean/ExpressBound.lean) | [Proof](results/express-lists/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
