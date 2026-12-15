@@ -1090,5 +1090,6 @@
   "SingletonForce": ["SingletonRatio.homogeneous", "SingletonRatio.force_chain"],
   "SingletonBlock": ["SingletonRatio.Pinned", "SingletonRatio.Witness", "SingletonRatio.to_witness", "SingletonRatio.pad_one", "SingletonRatio.pad", "SingletonRatio.block"],
   "SingletonGrowth": ["SingletonRatio.weaken", "SingletonRatio.block_lower", "SingletonRatio.all_sizes", "SingletonRatio.beats_base", "SingletonRatio.superexponential"],
-  "SingletonLimit": ["SingletonRatio.ratios", "SingletonRatio.maxRatio", "SingletonRatio.ratio_bound", "SingletonRatio.root_limit", "SingletonRatio.log_limit"]
+  "SingletonLimit": ["SingletonRatio.ratios", "SingletonRatio.maxRatio", "SingletonRatio.ratio_bound", "SingletonRatio.root_limit", "SingletonRatio.log_limit"],
+  "PmmsLift": ["PmmsLift.monotone", "PmmsLift.outside", "PmmsLift.restrict_part", "PmmsLift.restricted_split", "PmmsLift.mixed_large", "PmmsLift.two_free", "PmmsLift.old_only", "PmmsLift.isolated", "PmmsLift.old_avoids_holder", "PmmsLift.holders", "PmmsLift.two_types", "PmmsLift.nine_goods", "PmmsLift.project"]
 }

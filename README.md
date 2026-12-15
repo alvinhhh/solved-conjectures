@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **74** | 71 ✅ · 0 🟢 · 3 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1092 [modules](lean/README.md) · 6465 [declarations](lean/proofs.json) |
+| **75** | 71 ✅ · 0 🟢 · 4 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1093 [modules](lean/README.md) · 6478 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -88,6 +88,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Böhm et al. · One approval and Simpson diversity](results/housing-vacancy/) | A polynomial-time algorithm finds an agent-stable assignment or decides that none exists when each applicant approves at most one unit. | [🟡](lean/HousingVacancy.lean) | [Proof](results/housing-vacancy/PROOF.md) |
 | [Araújo et al. · Problem 7.13](results/inner-monoid-classes/) | Natural conjugacy and local units characterize all three named classes with zero for arbitrary semigroups. | [✅](lean/InnerClasses.lean) | [Proof](results/inner-monoid-classes/PROOF.md) |
 | [Newton · Growth of reduced polymatroid ratios](results/singleton-ratios/) | The growth constant is infinite. The largest singleton ratio eventually exceeds every fixed exponential, even for truncated sums of nonnegative weights. | [✅](lean/SingletonLimit.lean) | [Proof](results/singleton-ratios/PROOF.md) |
+| [Wu, Hou and Dong · Two pairwise maximin share bounds](results/pmms-lift/) | Cloning preserves the optimal factors $(\sqrt{79}-5)/4$ at surplus 19 and $87151/88293$ at surplus 6 for every larger number of agents. | [🟡](lean/PmmsLift.lean) | [Proof](results/pmms-lift/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
