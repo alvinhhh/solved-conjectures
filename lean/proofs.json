@@ -1214,5 +1214,18 @@
   "SlowClaw": ["Slow.attained", "Slow.obstruction"],
   "SlowBoard": ["Slow.budget_of_le", "Slow.cost_mono", "Slow.board", "Slow.board_adj", "Slow.board_free", "Slow.squares"],
   "SlowRectangle": ["Slow.rectangle"],
-  "SlowAnswer": ["Slow.recurrence", "Slow.claw_free_value", "Slow.hereditary", "Slow.any_board", "Slow.conjecture_3_12", "Slow.conjecture_3_10", "Slow.conjecture_3_11"]
+  "SlowAnswer": ["Slow.recurrence", "Slow.claw_free_value", "Slow.hereditary", "Slow.any_board", "Slow.conjecture_3_12", "Slow.conjecture_3_10", "Slow.conjecture_3_11"],
+  "DeficitBase": ["Deficit.mass", "Deficit.weight", "Deficit.squares", "Deficit.F", "Deficit.score", "Deficit.radicand", "Deficit.ceilRoot", "Deficit.corrected", "Deficit.qStar"],
+  "DeficitReduce": ["Deficit.compression", "Deficit.two_terms"],
+  "DeficitRoot": ["Deficit.four_score", "Deficit.radicand_large", "Deficit.ceilRoot_spec", "Deficit.root_large", "Deficit.root_lower", "Deficit.root_upper"],
+  "IrrModel": ["Irr.arc", "Irr.valence", "Irr.Admissible", "Irr.Parts", "Irr.Cliques", "Irr.block", "Irr.high", "Irr.losses", "Irr.base", "Irr.finalSum"],
+  "IrrCut": ["Irr.CutAux.arc_nonneg", "Irr.CutAux.arc_le_one", "Irr.CutAux.arc_self", "Irr.CutAux.arc_comm", "Irr.CutAux.inside_le", "Irr.CutAux.inside_eq", "Irr.CutAux.valence_nonneg", "Irr.CutAux.mem_block", "Irr.CutAux.mem_high", "Irr.CutAux.low_eq", "Irr.CutAux.split_sum", "Irr.CutAux.block_clique", "Irr.CutAux.to_high_le", "Irr.CutAux.block_card_le", "Irr.cut"],
+  "IrrLosses": ["Irr.IrrLosses.twice_choose_two", "Irr.IrrLosses.sum_two", "Irr.IrrLosses.sum_three", "Irr.from_cut"],
+  "IrrThreshold": ["Irr.step", "Irr.step_spec", "Irr.root_bound", "Irr.step_lower", "Irr.root_size", "Irr.step_range", "Irr.two_class_score"],
+  "IrrTrades": ["Irr.Plan", "Irr.plan"],
+  "IrrShape": ["Irr.Bands", "Irr.sizes", "Irr.levels", "Irr.levels_injective", "Irr.sizes_sum", "Irr.levels_sum", "Irr.class_totals"],
+  "IrrBalance": ["Irr.balance"],
+  "IrrPlace": ["Irr.place"],
+  "IrrAccounting": ["Irr.valence_eq_degree", "Irr.edge_sum", "Irr.Good", "Irr.admissible_iff", "Irr.required", "Irr.sum_parts"],
+  "IrrAnswer": ["Irr.realize", "Irr.attained", "Irr.complete_graph"]
 }
