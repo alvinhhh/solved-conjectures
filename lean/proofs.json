@@ -1191,5 +1191,8 @@
   "AnimalWitness": ["DirectedAnimals.Quota.exampleAt", "DirectedAnimals.Quota.threshold", "DirectedAnimals.Quota.example_area", "DirectedAnimals.Quota.example_positive"],
   "AnimalThreshold": ["DirectedAnimals.Quota.least_profile", "DirectedAnimals.Quota.first_unique", "DirectedAnimals.Quota.below", "DirectedAnimals.Quota.above", "DirectedAnimals.Quota.source_threshold"],
   "AnimalJump": ["DirectedAnimals.Quota.boundary_front", "DirectedAnimals.Quota.example_finish", "DirectedAnimals.Quota.first_difference"],
-  "AnimalCount": ["DirectedAnimals.Quota.OfArea", "DirectedAnimals.Quota.intervals", "DirectedAnimals.Quota.rows_interval", "DirectedAnimals.Quota.finite_fixed", "DirectedAnimals.Quota.splitRows", "DirectedAnimals.Quota.finite_area", "DirectedAnimals.Quota.total_count", "DirectedAnimals.Quota.acute_count", "DirectedAnimals.Quota.bridge_count", "DirectedAnimals.Quota.sourceCount", "DirectedAnimals.Quota.count_frame", "DirectedAnimals.Quota.acute_step"]
+  "AnimalCount": ["DirectedAnimals.Quota.OfArea", "DirectedAnimals.Quota.intervals", "DirectedAnimals.Quota.rows_interval", "DirectedAnimals.Quota.finite_fixed", "DirectedAnimals.Quota.splitRows", "DirectedAnimals.Quota.finite_area", "DirectedAnimals.Quota.total_count", "DirectedAnimals.Quota.acute_count", "DirectedAnimals.Quota.bridge_count", "DirectedAnimals.Quota.sourceCount", "DirectedAnimals.Quota.count_frame", "DirectedAnimals.Quota.acute_step"],
+  "ThetaMetric": ["ThetaGap.V", "ThetaGap.ends", "ThetaGap.table", "ThetaGap.graph", "ThetaGap.edges", "ThetaGap.connected", "ThetaGap.metric"],
+  "ThetaResolve": ["ThetaGap.VertexSet", "ThetaGap.EdgeSet", "ThetaGap.MinimumSize", "ThetaGap.vSet", "ThetaGap.eSet", "ThetaGap.vertex_upper", "ThetaGap.entry", "ThetaGap.edge_upper", "ThetaGap.vertex_lower"],
+  "ThetaAnswer": ["ThetaGap.edge_lower", "ThetaGap.Core", "ThetaGap.core", "ThetaGap.further_question"]
 }

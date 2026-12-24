@@ -12,7 +12,7 @@ The first ten counts, starting at one site, are $1,1,3,8,23,69,214,680,2202,7241
 
 ## Where did growth start?
 
-For a uniform shape with known row sizes, choose a pair of sites in the same row uniformly from all such pairs. Its row has exactly the distribution of the starting row. With sizes $(1,3,4,2,1)$, the three possible rows contain 3, 6 and 1 pairs respectively. Of the 200 shapes, 60, 120 and 20 start in those rows.
+For a uniform shape with at least two sites and known row sizes, choose a pair of sites in the same row uniformly from all such pairs. Its row has exactly the distribution of the starting row. With sizes $(1,3,4,2,1)$, the three possible rows contain 3, 6 and 1 pairs respectively. Of the 200 shapes, 60, 120 and 20 start in those rows.
 
 There is also a sharp answer when only the number of sites $n$ and the span $w$ are given. Number the rows $0,\ldots,w$ from the bottom. For $2k+1<w$, rows $k$ and $k+1$ are equally frequent as starts until $n=2w+k$. From that size onward the inner row wins strictly. Its first lead is **one** if $k=0$ and **two** otherwise.
 

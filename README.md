@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **93** | 79 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1193 [modules](lean/README.md) · 7054 [declarations](lean/proofs.json) |
+| **94** | 80 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1196 [modules](lean/README.md) · 7074 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -107,6 +107,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Becker et al. · unidirectional order graphs](results/order-graphs/) | The edge lower bound of Theorem 7 is asymptotically exact. Reserving logarithmically many attributes lets each history serve many prefix chains. | [🟡](lean/SharedCover.lean) | [Proof](results/order-graphs/PROOF.md) |
 | [Becker et al. · repeated labels in order graphs](results/repeated-labels/) | Repetition saves edges already at dimension 14. The [written asymptotic](results/repeated-labels/PROOF.md#5-the-bidirectional-minimum) is $(1+o(1))\binom d{\lfloor d/2\rfloor}$ when either endpoint is allowed. | [✅](lean/OrderSaving.lean) | [Proof](results/repeated-labels/PROOF.md) |
 | [Bacher · full acute directed animals](results/acute-animals/) · *Research direction* | The count factors over adjacent rows. At span $w$, moving the source from row $k$ to $k+1$ toward the middle first increases the count at $2w+k$ sites. | [✅](lean/AnimalCount.lean) | [Proof](results/acute-animals/PROOF.md) |
+| [Mostafa · metric dimensions on a theta core](results/theta-core-gap/) | No. A graph on 12 vertices with core $\Theta(1,2,4)$ has metric dimension 3 and edge metric dimension 5. | [✅](lean/ThetaAnswer.lean) | [Proof](results/theta-core-gap/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
