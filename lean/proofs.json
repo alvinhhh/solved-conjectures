@@ -1194,5 +1194,17 @@
   "AnimalCount": ["DirectedAnimals.Quota.OfArea", "DirectedAnimals.Quota.intervals", "DirectedAnimals.Quota.rows_interval", "DirectedAnimals.Quota.finite_fixed", "DirectedAnimals.Quota.splitRows", "DirectedAnimals.Quota.finite_area", "DirectedAnimals.Quota.total_count", "DirectedAnimals.Quota.acute_count", "DirectedAnimals.Quota.bridge_count", "DirectedAnimals.Quota.sourceCount", "DirectedAnimals.Quota.count_frame", "DirectedAnimals.Quota.acute_step"],
   "ThetaMetric": ["ThetaGap.V", "ThetaGap.ends", "ThetaGap.table", "ThetaGap.graph", "ThetaGap.edges", "ThetaGap.connected", "ThetaGap.metric"],
   "ThetaResolve": ["ThetaGap.VertexSet", "ThetaGap.EdgeSet", "ThetaGap.MinimumSize", "ThetaGap.vSet", "ThetaGap.eSet", "ThetaGap.vertex_upper", "ThetaGap.entry", "ThetaGap.edge_upper", "ThetaGap.vertex_lower"],
-  "ThetaAnswer": ["ThetaGap.edge_lower", "ThetaGap.Core", "ThetaGap.core", "ThetaGap.further_question"]
+  "ThetaAnswer": ["ThetaGap.edge_lower", "ThetaGap.Core", "ThetaGap.core", "ThetaGap.further_question"],
+  "TriplingBase": ["Tripling.width", "Tripling.capacity", "Tripling.weight"],
+  "TriplingMean": ["Tripling.window", "Tripling.window_split", "Tripling.window_mono", "Tripling.avg_mono"],
+  "TriplingOrder": ["Tripling.Order", "Tripling.Greedy", "Tripling.value", "Tripling.left", "Tripling.missed"],
+  "TriplingGreedy": ["Tripling.greedy_exists"],
+  "TriplingAccount": ["Tripling.value_eq", "Tripling.compare_value"],
+  "TriplingCapSmall": ["Tripling.Cap.capacity_prefix_small"],
+  "TriplingCapHarm": ["Tripling.Cap.harm", "Tripling.Cap.harm_succ", "Tripling.Cap.harm_step0", "Tripling.Cap.harm_step1", "Tripling.Cap.harm_step2", "Tripling.Cap.harm_lower0", "Tripling.Cap.harm_lower1", "Tripling.Cap.harm_lower2"],
+  "TriplingCapLarge": ["Tripling.Cap.slack", "Tripling.Cap.width_low", "Tripling.Cap.width_high", "Tripling.Cap.slack_low", "Tripling.Cap.slack_high", "Tripling.Cap.slack_high_factored", "Tripling.Cap.slack_nonneg", "Tripling.Cap.slack_nonpos", "Tripling.Cap.sum_slack_low", "Tripling.Cap.sum_slack_high", "Tripling.Cap.slack_total0", "Tripling.Cap.slack_total1", "Tripling.Cap.slack_total2", "Tripling.Cap.slack_total", "Tripling.Cap.slack_prefix", "Tripling.Cap.capacity_prefix_large"],
+  "TriplingCapacity": ["Tripling.capacity_prefix"],
+  "TriplingSum": ["Tripling.suffix_sum"],
+  "TriplingResidual": ["Tripling.envelope", "Tripling.envelope_le", "Tripling.envelope_nonneg", "Tripling.envelope_anti", "Tripling.selected", "Tripling.left_average", "Tripling.missed_anti", "Tripling.missed_zero", "Tripling.recurrence"],
+  "TriplingAnswer": ["Tripling.padded", "Tripling.padded_value", "Tripling.greedy_bound", "Tripling.decreasing_selection"]
 }

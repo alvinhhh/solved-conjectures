@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **94** | 80 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1196 [modules](lean/README.md) · 7074 [declarations](lean/proofs.json) |
+| **95** | 81 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1208 [modules](lean/README.md) · 7129 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -108,6 +108,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Becker et al. · repeated labels in order graphs](results/repeated-labels/) | Repetition saves edges already at dimension 14. The [written asymptotic](results/repeated-labels/PROOF.md#5-the-bidirectional-minimum) is $(1+o(1))\binom d{\lfloor d/2\rfloor}$ when either endpoint is allowed. | [✅](lean/OrderSaving.lean) | [Proof](results/repeated-labels/PROOF.md) |
 | [Bacher · full acute directed animals](results/acute-animals/) · *Research direction* | The count factors over adjacent rows. At span $w$, moving the source from row $k$ to $k+1$ toward the middle first increases the count at $2w+k$ sites. | [✅](lean/AnimalCount.lean) | [Proof](results/acute-animals/PROOF.md) |
 | [Mostafa · metric dimensions on a theta core](results/theta-core-gap/) | No. A graph on 12 vertices with core $\Theta(1,2,4)$ has metric dimension 3 and edge metric dimension 5. | [✅](lean/ThetaAnswer.lean) | [Proof](results/theta-core-gap/PROOF.md) |
+| [Born, Disser, Stahlberg and Thelen · cumulative incremental selection](results/cumulative-selection/) | A single greedy order achieves $10/3$ for every horizon with decreasing rewards, improving the upper bound of $7$. The optimal constant remains open. | [✅](lean/TriplingAnswer.lean) | [Proof](results/cumulative-selection/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
