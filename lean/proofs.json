@@ -1206,5 +1206,13 @@
   "TriplingCapacity": ["Tripling.capacity_prefix"],
   "TriplingSum": ["Tripling.suffix_sum"],
   "TriplingResidual": ["Tripling.envelope", "Tripling.envelope_le", "Tripling.envelope_nonneg", "Tripling.envelope_anti", "Tripling.selected", "Tripling.left_average", "Tripling.missed_anti", "Tripling.missed_zero", "Tripling.recurrence"],
-  "TriplingAnswer": ["Tripling.padded", "Tripling.padded_value", "Tripling.greedy_bound", "Tripling.decreasing_selection"]
+  "TriplingAnswer": ["Tripling.padded", "Tripling.padded_value", "Tripling.greedy_bound", "Tripling.decreasing_selection"],
+  "SlowDefs": ["Slow.Free", "Slow.ClawFree", "Slow.Proper", "Slow.Coloring", "Slow.chromatic", "Slow.Budget", "Slow.cost"],
+  "SlowFlip": ["Slow.flip"],
+  "SlowExchange": ["Slow.exchange"],
+  "SlowValue": ["Slow.optimal", "Slow.budget_lower", "Slow.equality"],
+  "SlowClaw": ["Slow.attained", "Slow.obstruction"],
+  "SlowBoard": ["Slow.budget_of_le", "Slow.cost_mono", "Slow.board", "Slow.board_adj", "Slow.board_free", "Slow.squares"],
+  "SlowRectangle": ["Slow.rectangle"],
+  "SlowAnswer": ["Slow.recurrence", "Slow.claw_free_value", "Slow.hereditary", "Slow.any_board", "Slow.conjecture_3_12", "Slow.conjecture_3_10", "Slow.conjecture_3_11"]
 }

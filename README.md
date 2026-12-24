@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **95** | 81 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1208 [modules](lean/README.md) · 7129 [declarations](lean/proofs.json) |
+| **96** | 82 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1216 [modules](lean/README.md) · 7157 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -109,6 +109,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Bacher · full acute directed animals](results/acute-animals/) · *Research direction* | The count factors over adjacent rows. At span $w$, moving the source from row $k$ to $k+1$ toward the middle first increases the count at $2w+k$ sites. | [✅](lean/AnimalCount.lean) | [Proof](results/acute-animals/PROOF.md) |
 | [Mostafa · metric dimensions on a theta core](results/theta-core-gap/) | No. A graph on 12 vertices with core $\Theta(1,2,4)$ has metric dimension 3 and edge metric dimension 5. | [✅](lean/ThetaAnswer.lean) | [Proof](results/theta-core-gap/PROOF.md) |
 | [Born, Disser, Stahlberg and Thelen · cumulative incremental selection](results/cumulative-selection/) | A single greedy order achieves $10/3$ for every horizon with decreasing rewards, improving the upper bound of $7$. The optimal constant remains open. | [✅](lean/TriplingAnswer.lean) | [Proof](results/cumulative-selection/PROOF.md) |
+| [Mahoney and Rose IV · slow coloring of rook graphs](results/slow-coloring/) | All three conjectures hold. Equality with the chromatic sum on every induced subgraph characterizes claw-free graphs. On $H\square K_n$ with $m\le n$ vertices in $H$, both values are $m\binom{n+1}{2}$. | [✅](lean/SlowAnswer.lean) | [Proof](results/slow-coloring/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
