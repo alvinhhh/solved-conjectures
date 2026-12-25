@@ -1255,5 +1255,10 @@
   "ArrivalAverage": ["Arrivals.backMap", "Arrivals.back_symmetric", "Arrivals.back_legal", "Arrivals.back_mass", "Arrivals.total_bound"],
   "ArrivalReduction": ["Arrivals.TwoLevels", "Arrivals.two_degrees"],
   "ArrivalLimit": ["Arrivals.Unrestricted", "Arrivals.global_of_finite"],
-  "ArrivalAnswer": ["Arrivals.two_levels_suffice", "Arrivals.degree_order"]
+  "ArrivalAnswer": ["Arrivals.two_levels_suffice", "Arrivals.degree_order"],
+  "ShareModel": ["PairShares.Item", "PairShares.Person", "PairShares.Partition", "PairShares.Row", "PairShares.Market", "PairShares.inBundle", "PairShares.value", "PairShares.Maximin", "PairShares.Whole", "PairShares.Preserves", "PairShares.twelve", "PairShares.three", "PairShares.base", "PairShares.intended", "PairShares.three_cases", "PairShares.sum_items"],
+  "ShareMarks": ["PairShares.marks", "PairShares.leader", "PairShares.indicator_le", "PairShares.mark_rigidity"],
+  "ShareScale": ["PairShares.scaled", "PairShares.value_scale", "PairShares.value_total", "PairShares.value_bound", "PairShares.mark_total", "PairShares.intended_share", "PairShares.common_total", "PairShares.mms", "PairShares.forced"],
+  "ShareCells": ["PairShares.base_loss"],
+  "ShareAnswer": ["PairShares.positive", "PairShares.loss", "PairShares.witness", "PairShares.pairwise_upper"]
 }
