@@ -1320,5 +1320,12 @@
   "TopsAnswer": ["TopsVote.reach_self", "TopsVote.exists_two_ne", "TopsVote.no_all_open_or_decided", "TopsVote.ratDegree_le_half", "TopsVote.ratDegree_eq_half_iff", "TopsVote.ratDegree_eq_half_iff_fintype"],
   "TopsBridge": ["TopsVote.ListAnonymous", "TopsVote.ListWinnerMonotone", "TopsVote.ListUnanimous", "TopsVote.ofList", "TopsVote.ofList_coe", "TopsVote.winnerMonotone_ofList", "TopsVote.unanimous_ofList", "TopsVote.list_ratDegree_eq_half_iff"],
   "TopsProfile": ["TopsVote.ListSafeManipulation", "TopsVote.ListKnownManipulable", "TopsVote.listRatDegree", "TopsVote.ofList_profile", "TopsVote.listSafe_iff", "TopsVote.listKnown_iff", "TopsVote.leastOr_congr", "TopsVote.listRatDegree_eq", "TopsVote.listRatDegree_eq_half_iff"],
-  "TopsListAnswer": ["TopsVote.ListReach", "TopsVote.ListOpen", "TopsVote.ListDecided", "TopsVote.ofList_append", "TopsVote.listReach_iff", "TopsVote.listOpen_iff", "TopsVote.listDecided_iff", "TopsVote.list_answer"]
+  "TopsListAnswer": ["TopsVote.ListReach", "TopsVote.ListOpen", "TopsVote.ListDecided", "TopsVote.ofList_append", "TopsVote.listReach_iff", "TopsVote.listOpen_iff", "TopsVote.listDecided_iff", "TopsVote.list_answer"],
+  "RoomProbeModel": ["RoomProbe.Agent", "RoomProbe.Instance", "RoomProbe.Matching", "RoomProbe.Blocks", "RoomProbe.Stable", "RoomProbe.Forward", "RoomProbe.Knowledge", "RoomProbe.Consistent", "RoomProbe.revealed", "RoomProbe.Light", "RoomProbe.Algo", "RoomProbe.Algo.run", "RoomProbe.Algo.Probed", "RoomProbe.Algo.knowledge", "RoomProbe.Algo.knowledge_apply", "RoomProbe.Algo.run_rankOf", "RoomProbe.Algo.run_nameAt", "RoomProbe.Algo.probed_rankOf", "RoomProbe.Algo.probed_nameAt", "RoomProbe.mem_revealed", "RoomProbe.Instance.rank_pos", "RoomProbe.Instance.rank_surj", "RoomProbe.forward_asymm"],
+  "RoomProbeCount": ["RoomProbe.exists_free_pair", "RoomProbe.nonforward_count", "RoomProbe.exists_candidates", "RoomProbe.heavy_count_bound"],
+  "RoomProbeComplete": ["RoomProbe.exists_fresh", "RoomProbe.extend_to_equiv", "RoomProbe.row_completion"],
+  "RoomProbeBudget": ["RoomProbe.probedSet", "RoomProbe.mem_probedSet", "RoomProbe.probedSet_card_le", "RoomProbe.revealed_sum_le", "RoomProbe.heavy_card_mul_le"],
+  "RoomProbeCycle": ["RoomProbe.forward_iff_mod"],
+  "RoomProbeAnswer": ["RoomProbe.exists_blocking_instance", "RoomProbe.run_congr", "RoomProbe.knowledge_consistent", "RoomProbe.probe_lower_bound_core", "RoomProbe.Correct", "RoomProbe.correct_forces_heavy_rows", "RoomProbe.correct_probe_bound", "RoomProbe.probe_lower_bound", "RoomProbe.RunInvariant", "RoomProbe.AdversarySucceeds", "RoomProbe.worst_case_probes_of_adversary"],
+  "RoomProbeAdversary": ["RoomProbe.adversary_succeeds", "RoomProbe.worst_case_probes"]
 }

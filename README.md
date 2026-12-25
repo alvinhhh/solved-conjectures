@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **109** | 92 ✅ · 2 🟢 · 15 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1322 [modules](lean/README.md) · 7804 [declarations](lean/proofs.json) |
+| **110** | 92 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1329 [modules](lean/README.md) · 7853 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -123,6 +123,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Minimum order for a clique isolation sequence](results/clique-isolation/) | AFTD OP-2629. The sum of the prescribed entries is the minimum, with or without a zero tail. The minimizing graph is unique up to isomorphism (written). | [✅](lean/IsoCliqueAnswer.lean) | [Proof](results/clique-isolation/PROOF.md) |
 | [Total cycle isolation exceeds the proposed bound](results/cycle-isolation/) | AFTD OP-4375. The square of a 15-cycle needs four vertices to isolate 6-cycles under the totality condition, exceeding 30/8. | [✅](lean/RingCycleAnswer.lean) | [Proof](results/cycle-isolation/PROOF.md) |
 | [When a minority can veto without deciding](results/minority-veto/) | Yoshimura, §3.2. The RAT-degree attains its upper bound exactly when every minority ballot list leaves all alternatives possible or fixes the winner. | [✅](lean/TopsListAnswer.lean) | [Proof](results/minority-veto/PROOF.md) |
+| [Optimal search for threshold-stable roommates](results/roommates-search/) | Hegarty, end of §4. Finding an $(n-1)$-stable matching for $2n$ agents takes $\Theta(n^2)$ time on explicit lists, even allowing randomization with bounded error. | [🟡](lean/RoomProbeAdversary.lean) | [Proof](results/roommates-search/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
