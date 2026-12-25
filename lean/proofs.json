@@ -1497,5 +1497,8 @@
   "BobExchange": ["BobExchange.transfer_schedule", "BobExchange.preserve_pool"],
   "MixedPrefix": ["MixedPrefix.odds", "MixedPrefix.capacity", "MixedPrefix.needed", "MixedPrefix.Plan", "MixedPrefix.decompose", "MixedPrefix.plan_totals", "MixedPrefix.allocate", "MixedPrefix.prefix_optimum"],
   "MixedLower": ["MixedLower.g", "MixedLower.q", "MixedLower.F", "MixedLower.eps", "MixedLower.g_nonneg", "MixedLower.g_mono", "MixedLower.g_le", "MixedLower.g_even", "MixedLower.q_nonneg", "MixedLower.two_q", "MixedLower.sum_g_eq", "MixedLower.sum_g_nonneg", "MixedLower.sum_g_append_ge", "MixedLower.caseI_small_e", "MixedLower.caseI_small", "MixedLower.caseI_large_e", "MixedLower.caseI_large", "MixedLower.caseII_eats", "MixedLower.caseII_parity", "MixedLower.caseII", "MixedLower.caseII_total"],
-  "MixedFormula": ["MixedFormula.admissible_prefix", "MixedFormula.rush_bound"]
+  "MixedFormula": ["MixedFormula.admissible_prefix", "MixedFormula.rush_bound"],
+  "ColourPatch": ["ColourPatch.covers", "ColourPatch.outside", "ColourPatch.count", "ColourPatch.balanced", "ColourPatch.split_count", "ColourPatch.enlarge", "ColourPatch.keep_cover", "ColourPatch.replaceBlock", "ColourPatch.replace_balanced", "ColourPatch.remainder", "ColourPatch.smallBlocks", "ColourPatch.augment"],
+  "ColourCovers": ["ColourCovers.Family", "ColourCovers.hits", "ColourCovers.enough", "ColourCovers.positive", "ColourCovers.valid", "ColourCovers.finalCover", "ColourCovers.Exchange", "ColourCovers.blocks", "ColourCovers.stuck", "ColourCovers.obstruction_of_stuck", "ColourCovers.stuck_of_obstruction", "ColourCovers.cover_criterion"],
+  "ColourRoute": ["ColourPatch.Step", "ColourPatch.Route", "ColourPatch.restrictTo", "ColourPatch.restore", "ColourPatch.lift_step", "ColourPatch.lift_route", "ColourPatch.shortRoutes", "ColourPatch.use_short", "ColourPatch.patch_remaining", "ColourPatch.global_route"]
 }

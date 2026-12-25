@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **152** | 112 ✅ · 2 🟢 · 38 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1499 [modules](lean/README.md) · 9335 [declarations](lean/proofs.json) |
+| **153** | 112 ✅ · 2 🟢 · 39 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1502 [modules](lean/README.md) · 9369 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -166,6 +166,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The colouring game with singletons, triples and larger parts](results/triple-parts/) | Jayasinghe, Open problem 5.1. An exact formula for the game chromatic number of complete multipartite graphs with singleton parts, triples and arbitrary parts of size at least four. | [🟡](lean/PoolAnswer.lean) | [Proof](results/triple-parts/PROOF.md) |
 | [An optimal opening rule for Bob on every complete multipartite graph](results/largest-opening/) | Obszarski, Turowski and Zięba, Open problem 1 in version 2. Strategy (B1′) is optimal. At an empty pool Bob opens a largest part if its size is at least three and a smallest part otherwise. | [🟡](lean/BobExchange.lean) | [Proof](results/largest-opening/PROOF.md) |
 | [The game chromatic number of every complete multipartite graph](results/part-formula/) | Obszarski, Turowski and Zięba, Open problem 2 in version 2. A parity test on initial segments handles singletons together with pairs. Combined with the other cases this gives an explicit formula, linear to evaluate after sorting. | [🟡](lean/MixedFormula.lean) | [Proof](results/part-formula/PROOF.md) |
+| [A finite test for recolourability of all clique blowups](results/clique-recolouring/) | For the question of Huang, Ma and Zhang, a bound depending only on the base graph suffices to test all palettes and positive clique sizes. Passing gives a uniform linear diameter bound. The criterion uses maximal independent sets, with the structural classification left open. | [🟡](lean/ColourRoute.lean) | [Proof](results/clique-recolouring/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
