@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **130** | 103 ✅ · 2 🟢 · 25 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1397 [modules](lean/README.md) · 8492 [declarations](lean/proofs.json) |
+| **131** | 104 ✅ · 2 🟢 · 25 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1401 [modules](lean/README.md) · 8517 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -144,6 +144,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [An exact representation group at fixed genus](results/bitrade-representations/) | Bonetta-Martin and McCourt, Question 4. For every k ≥ 3 one constituent of a toroidal Latin bitrade embeds in an abelian group precisely when it contains a subgroup isomorphic to (ℤ/2)ᵏ. | [✅](lean/TwinAnswer.lean) | [Proof](results/bitrade-representations/PROOF.md) |
 | [Partial inner maps of endomorphism monoids](results/endomorphism-domains/) | Araújo et al., Problems 7.10–7.12. A common lifting criterion gives normal forms, products and domain tests for independence algebras and free objects, including a word description for each band variety. | [🟡](lean/BandGauge.lean) | [Proof](results/endomorphism-domains/PROOF.md) |
 | [When do stable groups lose welfare?](results/hedonic-types/) | Hanaka, Ikeyama and Ono, §6, and Jung v1.1.0. Three neighborhood types have sharp supremum two, four allow unbounded loss. Twin cover breaks at two. The price is one at maximum degree three, at most 36/35 for graphs one edge from a forest, and can grow linearly for graphs one vertex from a forest. | [🟡](lean/HedonicTypes.lean) | [Proof](results/hedonic-types/PROOF.md) |
+| [The centered five-point window for sums of uniforms](results/centered-five/) | Chaudhary and Khandelwal, supplement §S3. The region is the convex hull of all balanced nonnegative integer histograms of mass m, omitting just the pure outer pair when m is 2 modulo 4. Every retained histogram is realized by a single permutation. | [✅](lean/WindowAnswer.lean) | [Proof](results/centered-five/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

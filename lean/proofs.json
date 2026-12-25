@@ -1395,5 +1395,9 @@
   "BandTables": ["BandTables.Table", "BandTables.outLift", "BandTables.inLift", "BandTables.Valid", "BandTables.decode", "BandTables.tab", "BandTables.tab_decode", "BandTables.tab_valid", "BandTables.lifts", "BandTables.valid_iff", "BandTables.graph_dom", "BandTables.unique", "BandTables.description"],
   "InnerCuts": ["InnerCuts.unitAt", "InnerCuts.test", "InnerCuts.Cut", "InnerCuts.graph", "InnerCuts.localPair", "InnerCuts.Form", "InnerCuts.backwards", "InnerCuts.slide", "InnerCuts.append_one", "InnerCuts.form_of_mem", "InnerCuts.cut_id", "InnerCuts.normal_form"],
   "InnerRange": ["InnerCuts.imageDom", "InnerCuts.image_cut", "InnerCuts.image_local", "InnerCuts.image_back"],
-  "HedonicTypes": ["HedonicTypes.window", "HedonicTypes.no_split", "HedonicTypes.dilution", "HedonicTypes.parameters", "HedonicTypes.four_types", "HedonicTypes.feedback_boundary", "HedonicTypes.repack", "HedonicTypes.balanced", "HedonicTypes.Row", "HedonicTypes.origins", "HedonicTypes.destinations", "HedonicTypes.better", "HedonicTypes.decidableBetter", "HedonicTypes.local_table"]
+  "HedonicTypes": ["HedonicTypes.window", "HedonicTypes.no_split", "HedonicTypes.dilution", "HedonicTypes.parameters", "HedonicTypes.four_types", "HedonicTypes.feedback_boundary", "HedonicTypes.repack", "HedonicTypes.balanced", "HedonicTypes.Row", "HedonicTypes.origins", "HedonicTypes.destinations", "HedonicTypes.better", "HedonicTypes.decidableBetter", "HedonicTypes.local_table"],
+  "WindowBlocks": ["FiveWindow.Hits", "FiveWindow.glue", "FiveWindow.empty", "FiveWindow.fixed", "FiveWindow.adjacent", "FiveWindow.triL", "FiveWindow.triR", "FiveWindow.double", "FiveWindow.withFixed", "FiveWindow.withAdjacent", "FiveWindow.withTriL", "FiveWindow.withTriR"],
+  "WindowClass": ["FiveWindow.Admissible", "FiveWindow.necessary", "FiveWindow.realize", "FiveWindow.hits_iff"],
+  "WindowSpace": ["FiveWindow.xray", "FiveWindow.region", "FiveWindow.Band", "FiveWindow.displacement", "FiveWindow.perm_hull", "FiveWindow.face"],
+  "WindowAnswer": ["FiveWindow.tuple", "FiveWindow.generators", "FiveWindow.centered_five"]
 }
