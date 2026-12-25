@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **149** | 112 ✅ · 2 🟢 · 35 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1489 [modules](lean/README.md) · 9182 [declarations](lean/proofs.json) |
+| **150** | 112 ✅ · 2 🟢 · 36 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1492 [modules](lean/README.md) · 9279 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -163,6 +163,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [A diassociative van Rees loop that fails the Moufang identity](results/diassociative-van-rees/) | Kinyon and Wanless, Problem 3. A commutative loop of order 243 has exponent three in every loop isotope and every pair generates a group, yet the Moufang identity fails. | [✅](lean/ReesAnswer.lean) | [Proof](results/diassociative-van-rees/PROOF.md) |
 | [When does averaging increase a Lévy law?](results/levy-weights/) | Liu and Mao, p. 22. An exact criterion for stochastic dominance at all times, including infinite variation. The best uniform shift for independent copies is a constant times the entropy gain. | [🟡](lean/LevyDrift.lean) | [Proof](results/levy-weights/PROOF.md) |
 | [Verifying the committee core on restricted domains](results/lex-core/) | Pierczyński–Skowron, Question 2. Verification is polynomial for recursively single-top-crossing strict rankings and coNP-complete for strict rankings with a common favorite, candidate-interval approvals and voter-interval approvals. | [🟡](lean/LexCore.lean) | [Proof](results/lex-core/PROOF.md) |
+| [The colouring game with singletons, triples and larger parts](results/triple-parts/) | Jayasinghe, Open problem 5.1. An exact formula for the game chromatic number of complete multipartite graphs with singleton parts, triples and arbitrary parts of size at least four. | [🟡](lean/PoolAnswer.lean) | [Proof](results/triple-parts/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
