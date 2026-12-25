@@ -1260,5 +1260,20 @@
   "ShareMarks": ["PairShares.marks", "PairShares.leader", "PairShares.indicator_le", "PairShares.mark_rigidity"],
   "ShareScale": ["PairShares.scaled", "PairShares.value_scale", "PairShares.value_total", "PairShares.value_bound", "PairShares.mark_total", "PairShares.intended_share", "PairShares.common_total", "PairShares.mms", "PairShares.forced"],
   "ShareCells": ["PairShares.base_loss"],
-  "ShareAnswer": ["PairShares.positive", "PairShares.loss", "PairShares.witness", "PairShares.pairwise_upper"]
+  "ShareAnswer": ["PairShares.positive", "PairShares.loss", "PairShares.witness", "PairShares.pairwise_upper"],
+  "GossipModel": ["Gossip.Arcs", "Gossip.Labels", "Gossip.Path", "Gossip.Connects", "Gossip.Routing", "Gossip.Pivot"],
+  "GossipGraph": ["Gossip.Pair", "Gossip.Node", "Gossip.incident", "Gossip.between", "Gossip.other", "Gossip.unique_pair", "Gossip.outside", "Gossip.graph", "Gossip.time", "Gossip.terminals", "Gossip.oriented", "Gossip.connects"],
+  "GossipCuts": ["Gossip.reserved", "Gossip.off_pair", "Gossip.forced_pair", "Gossip.blocked"],
+  "GossipFamily": ["Gossip.no_pivot", "Gossip.terminal_counterexample"],
+  "GossipMulti": ["Gossip.Calls.Network", "Gossip.Calls.Times", "Gossip.Calls.support", "Gossip.Calls.Path", "Gossip.Calls.Connects", "Gossip.Calls.Routing", "Gossip.Calls.Pivot", "Gossip.Calls.Knows"],
+  "GossipPaths": ["Gossip.Calls.paths_iff"],
+  "GossipTwo": ["Gossip.Calls.two_terminals"],
+  "GossipDistance": ["Gossip.rooted_rank"],
+  "GossipPivot": ["Gossip.Calls.pivot_suffices"],
+  "GossipColors": ["Gossip.Calls.Colors", "Gossip.Calls.layer", "Gossip.Calls.seed", "Gossip.Calls.Certificate", "Gossip.Calls.sources", "Gossip.Calls.payload", "Gossip.Calls.extract", "Gossip.Calls.Nested", "Gossip.Calls.payload_sources", "Gossip.Calls.payload_nested"],
+  "GossipSchedule": ["Gossip.Calls.Schedule", "Gossip.Calls.schedule", "Gossip.Calls.realize"],
+  "GossipParents": ["Gossip.Calls.fed", "Gossip.Calls.Choice", "Gossip.Calls.choose_parents"],
+  "GossipPrune": ["Gossip.Calls.Choice.keep_seed", "Gossip.Calls.Choice.certificate"],
+  "GossipForest": ["Gossip.Calls.serves", "Gossip.Calls.Forests", "Gossip.Calls.pack", "Gossip.Calls.requests_iff", "Gossip.Calls.terminals_iff"],
+  "GossipAnswer": ["Gossip.single", "Gossip.single_pivot", "Gossip.Calls.shift", "Gossip.Calls.positive_iff", "Gossip.Calls.pair_iff", "Gossip.Calls.terminal_failure"]
 }

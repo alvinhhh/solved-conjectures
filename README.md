@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **100** | 86 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1262 [modules](lean/README.md) · 7394 [declarations](lean/proofs.json) |
+| **101** | 87 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1277 [modules](lean/README.md) · 7459 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -114,6 +114,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Attacking robbers on triangle-free graphs](results/attacking-robber/) | For every $k\ge1$ a connected triangle-free graph has ordinary cop number $k$ and attacking cop number $2k$. This answers Question 7.1. | [✅](lean/BackupAnswer.lean) | [Proof](results/attacking-robber/PROOF.md) |
 | [Online fractional matching in degree order](results/degree-ordered-matching/) | Decreasing degree order gives no improvement, even with the full degree list in advance and only two different degrees. The best ratio stays at $0.5261048\ldots$. | [✅](lean/ArrivalAnswer.lean) | [Proof](results/degree-ordered-matching/PROOF.md) |
 | [Maximin shares with a free choice of pair](results/pairwise-intersections/) | For three agents, no factor above $30/31$ is possible in general, even with free choice of both agents and both partitions. Twelve goods rule out the proposed $38/39$ target. | [✅](lean/ShareAnswer.lean) | [Proof](results/pairwise-intersections/PROOF.md) |
+| [Directed gossip for prescribed pairs](results/terminal-gossip/) | Arc-disjoint out-forests indexed by source sets characterize feasibility. One gathering point suffices for two terminals and can fail for every larger terminal count. | [✅](lean/GossipAnswer.lean) | [Proof](results/terminal-gossip/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
