@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **119** | 99 ✅ · 2 🟢 · 18 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1359 [modules](lean/README.md) · 8107 [declarations](lean/proofs.json) |
+| **120** | 99 ✅ · 2 🟢 · 19 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1360 [modules](lean/README.md) · 8174 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -133,6 +133,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The joint law of reverse partial sums](results/joint-sums/) | Zeng, Zou, Su and Hu, (6.2). Two independent draws from a smooth mixture of Lomax laws disprove the proposed joint order despite scalar dominance. | [✅](lean/JointSums.lean) | [Proof](results/joint-sums/PROOF.md) |
 | [Compound negative binomial risk](results/compound-pareto/) | Zeng, Zou, Su and Hu, §5. Even geometric counts with Pareto jumps reverse the proposed stochastic order. The written proof extends this to every negative binomial shape and probability in the interior. | [✅](lean/ZengCounterexample.lean) | [Proof](results/compound-pareto/PROOF.md) |
 | [Prophet gains against a value-dependent order](results/prophet-retention/) | Banerjee, Jiang and Munagala, p. 37. For each fixed informed ratio between one half and one, the gain against an almighty order is positive but can be arbitrarily small. A perfect informed ratio remains perfect. | [🟡](lean/ProphetRetention.lean) | [Proof](results/prophet-retention/PROOF.md) |
+| [Correlation in deferred acceptance](results/school-lotteries/) | Csáji and Pejó, §7.4, question 3. With top owners and second-tier outsiders, a directed cycle exactly characterizes when lotteries fixed before reports can improve on independent tie-breaking. | [🟡](lean/TieChoice.lean) | [Proof](results/school-lotteries/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
