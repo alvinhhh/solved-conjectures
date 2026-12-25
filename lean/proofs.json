@@ -1479,5 +1479,8 @@
   "BranchMoment": ["BranchOrder.test_integrable", "BranchOrder.cx_moment"],
   "BranchFrame": ["BranchOrder.Valid", "BranchOrder.Valid.pos", "BranchOrder.Valid.rpos", "BranchOrder.Valid.rlt", "BranchOrder.Segment", "BranchOrder.Frame", "BranchOrder.branch", "BranchOrder.seg_pos", "BranchOrder.seg_neg", "BranchOrder.seg_lt", "BranchOrder.branch_law", "BranchOrder.inc_char", "BranchOrder.branch_char", "BranchOrder.inc_moment", "BranchOrder.branch_moment"],
   "BranchAnswer": ["BranchOrder.forward", "BranchOrder.edge", "BranchOrder.necessary", "BranchOrder.ordered_iff", "BranchOrder.factor_direction", "BranchOrder.factor_iff"],
-  "BranchPath": ["BranchOrder.arc", "BranchOrder.arc_valid", "BranchOrder.arc_right", "BranchOrder.arc_corners", "BranchOrder.arc_order", "BranchOrder.forced_right"]
+  "BranchPath": ["BranchOrder.arc", "BranchOrder.arc_valid", "BranchOrder.arc_right", "BranchOrder.arc_corners", "BranchOrder.arc_order", "BranchOrder.forced_right"],
+  "ReesAnswer": ["ReesPlane.LoopLaw", "ReesPlane.AllCubes", "ReesPlane.loop_law", "ReesPlane.all_cubes", "ReesPlane.Subloop", "ReesPlane.Generated", "ReesPlane.Diassociative", "ReesPlane.divisions", "ReesPlane.chart_contains", "ReesPlane.diassociative", "ReesPlane.Moufang", "ReesPlane.failure", "ReesPlane.problem_three"],
+  "ReesLines": ["ReesPlane.scale", "ReesPlane.chart", "ReesPlane.chart_add"],
+  "ReesProduct": ["ReesPlane.K", "ReesPlane.Point", "ReesPlane.mul", "ReesPlane.size", "ReesPlane.unit", "ReesPlane.comm", "ReesPlane.neg_mul", "ReesPlane.square", "ReesPlane.cancel", "ReesPlane.balance", "ReesPlane.braid"]
 }
