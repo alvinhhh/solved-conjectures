@@ -1365,5 +1365,11 @@
   "SVWitness": ["AssocTest.oct", "AssocTest.core", "AssocTest.witness"],
   "JacobiSector": ["JacobiRegion.rising", "JacobiRegion.rising_pos", "JacobiRegion.sector", "JacobiRegion.sector_volume"],
   "JacobiSigns": ["JacobiRegion.region", "JacobiRegion.volume_region"],
-  "JacobiVolume": ["JacobiRegion.binom", "JacobiRegion.jacobi", "JacobiRegion.jacobi_sum", "JacobiRegion.jacobi_volume", "JacobiRegion.legendre_region", "JacobiRegion.legendre_volume"]
+  "JacobiVolume": ["JacobiRegion.binom", "JacobiRegion.jacobi", "JacobiRegion.jacobi_sum", "JacobiRegion.jacobi_volume", "JacobiRegion.legendre_region", "JacobiRegion.legendre_volume"],
+  "CombLists": ["CombModel.hits", "CombModel.steps", "CombModel.slots", "CombModel.forced", "CombModel.put", "CombModel.arrange", "CombModel.residual"],
+  "CombArrange": ["CombModel.put_product", "CombModel.arrange_product", "CombModel.put_length", "CombModel.arrange_length", "CombModel.put_dvd", "CombModel.put_chain", "CombModel.arrange_chain", "CombModel.power_lcm", "CombModel.put_hits", "CombModel.arrange_hits", "CombModel.hits_zero", "CombModel.chain_product", "CombModel.chain_quotient"],
+  "CombCounts": ["CombModel.hits_steps", "CombModel.merge_counts", "CombModel.forced_spacing", "CombModel.forced_last", "CombModel.double_floor", "CombModel.slots_supply"],
+  "CombWords": ["CombModel.steps_length", "CombModel.slots_length", "CombModel.steps_product", "CombModel.slots_positive", "CombModel.slots_product", "CombModel.Digits", "CombModel.digits_card", "CombModel.strip", "CombModel.tokens", "CombModel.bases", "CombModel.Colors", "CombModel.Objects", "CombModel.rotate", "CombModel.rotate_zero", "CombModel.rotate_add", "CombModel.rotate_free", "CombModel.colors_card", "CombModel.objects_card"],
+  "CombReduce": ["CombModel.strip_prod", "CombModel.strip_hits", "CombModel.no_threes", "CombModel.strip_supply", "CombModel.quotient_size", "CombModel.uncoloured_coprime", "CombModel.budget", "CombModel.tokens_enough"],
+  "CombAnswer": ["CombModel.comb_product", "CombModel.model_card", "CombModel.extend", "CombModel.extend_zero", "CombModel.extend_add", "CombModel.extend_inj", "CombModel.act", "CombModel.act_zero", "CombModel.act_add", "CombModel.act_free", "CombModel.alternative_model"]
 }
