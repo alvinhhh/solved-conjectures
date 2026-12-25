@@ -145,7 +145,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Partial inner maps of endomorphism monoids](results/endomorphism-domains/) | Araújo et al., Problems 7.10–7.12. A common lifting criterion gives normal forms, products and domain tests for independence algebras and free objects, including a word description for each band variety. | [🟡](lean/BandGauge.lean) | [Proof](results/endomorphism-domains/PROOF.md) |
 | [When do stable groups lose welfare?](results/hedonic-types/) | Hanaka, Ikeyama and Ono, §6, and Jung v1.1.0. Three neighborhood types have sharp supremum two, four allow unbounded loss. Twin cover breaks at two. The price is one at maximum degree three, at most 36/35 for graphs one edge from a forest, and can grow linearly for graphs one vertex from a forest. | [🟡](lean/HedonicTypes.lean) | [Proof](results/hedonic-types/PROOF.md) |
 | [The centered five-point window for sums of uniforms](results/centered-five/) | Chaudhary and Khandelwal, supplement §S3. The region is the convex hull of all balanced nonnegative integer histograms of mass m, omitting just the pure outer pair when m is 2 modulo 4. Every retained histogram is realized by a single permutation. | [✅](lean/WindowAnswer.lean) | [Proof](results/centered-five/PROOF.md) |
-| [The maximum permanent at order four](results/order-four-permanent/) | Taranenko, order-four maximum problem and Conjecture 2 on transversals. The zero-sum array over the Klein four group attains the maximum in every dimension. Every maximizer is binary. A written classification adds just the cyclic case in even dimensions, up to relabelling. | [✅](lean/FourStability.lean) | [Proof](results/order-four-permanent/PROOF.md) |
+| [The maximum permanent at order four](results/order-four-permanent/) | The Klein array gives Taranenko’s exact maximum for arbitrary arrays in odd dimensions, completing [Stone’s even and binary cases](#corrections). Every maximizer is binary. The classification up to relabelling is written. | [✅](lean/FourStability.lean) | [Proof](results/order-four-permanent/PROOF.md) |
 | [Three-homogeneous Latin trades of every binary rank](results/three-homogeneous-trades/) | Cavenagh’s conjecture on p. 338. For every binary rank at least two, a trade and its disjoint mate are both minimal and each requires that rank. | [✅](lean/CavAnswer.lean) | [Proof](results/three-homogeneous-trades/PROOF.md) |
 | [The first grid that rules out a sum of two uniforms](results/lattice-atom-cap/) | Chaudhary and Khandelwal, §7. A finite list gives the exact first rejecting refinement for every grid and law. Lean verifies a sharp family and an atom bound. The general algorithm and worst-case growth are proved in writing. | [🟡](lean/GridAnswer.lean) | [Proof](results/lattice-atom-cap/PROOF.md) |
 
@@ -172,6 +172,10 @@ Each entry links to the source, the complete argument, the closest prior work lo
 AI systems developed the proofs and performed independent checks. These results have not been peer reviewed. Each novelty review describes the sources searched and the limits of that search. Corrections and withdrawals will be recorded in the relevant entry.
 
 ## Corrections
+
+**25 December 2026 · [The maximum permanent at order four](results/order-four-permanent/)**
+
+We missed [Blake Stone’s earlier proof](https://github.com/blakestone-x/math/blob/8573891beee06893aec9725bae682663aeadb46c/Combinatorics/Taranenko-Order4-Polystochastic-Even-Maximum-20261224/paper.tex) for binary arrays in every dimension and arbitrary arrays in even dimensions. This includes Taranenko’s Conjecture 2 on Latin hypercubes. The open case settled here is the exact maximum over arbitrary arrays in odd dimensions. The proof and Lean statements are unchanged.
 
 **25 December 2026 · [Minimum spread under the doubling rule](results/doubling-spread/)**
 

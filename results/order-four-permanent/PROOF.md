@@ -2,6 +2,8 @@
 
 [Statement and sources](README.md) · [Lean theorem](../../lean/FourAnswer.lean) · [Stability](../../lean/FourStability.lean) · [Finite checks](verify.py)
 
+**Priority correction, 25 December 2026 UTC.** [Blake Stone](https://github.com/blakestone-x/math/blob/8573891beee06893aec9725bae682663aeadb46c/Combinatorics/Taranenko-Order4-Polystochastic-Even-Maximum-20261224/paper.tex) proved the maximum for arbitrary arrays in even dimensions and binary arrays in all dimensions. The argument below settles the remaining odd-dimensional case with unrestricted entries. See the [comparison and formal scope](README.md#questions-and-prior-work).
+
 Let $I$ have four symbols and let $d\ge2$. A polystochastic array $A$ on $I^d$ has nonnegative real entries summing to one on each line, where one coordinate varies and all others are fixed. Write $x\perp y$ when $x$ and $y$ differ in every coordinate. A diagonal is an unordered set of four pairwise such points.
 
 **Theorem.** The maximum is
@@ -159,4 +161,4 @@ An $n$-dimensional Latin hypercube of order four gives a zero-one array in dimen
 $$
 8^{n-2}\bigl(3^n+2+3(-1)^{n+1}\bigr).
 $$
-The iterated Klein group table attains it for all $n\ge1$, and the cyclic group table attains it for odd $n$. This proves the maximality assertion of [Taranenko, Conjecture 2](https://arxiv.org/pdf/1612.01797v3#page=6). The values on the two group tables are already given in Theorem 6 there.
+The iterated Klein group table attains it for all $n\ge1$, and the cyclic group table attains it for odd $n$. This recovers the maximality assertion already proved by Stone for [Taranenko, Conjecture 2](https://arxiv.org/pdf/1612.01797v3#page=6). The values on the two group tables are already given in Theorem 6 there.
