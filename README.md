@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **127** | 102 ✅ · 2 🟢 · 23 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1378 [modules](lean/README.md) · 8374 [declarations](lean/proofs.json) |
+| **128** | 103 ✅ · 2 🟢 · 23 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1387 [modules](lean/README.md) · 8410 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -141,6 +141,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Adjustment cost under batched arrivals](results/ordinal-arrivals/) | AFTD OP-4470. With a common ranking, a deterministic online policy changes Oₙ(h√t) old owners at batch t. A fixed schedule forces Ωₙ(hT√T) total changes even with foresight. | [🟡](lean/AnchorFull.lean) | [Proof](results/ordinal-arrivals/PROOF.md) |
 | [One recourse rule for two rankings](results/paired-rankings/) | AFTD OP-4471. A common random seed gives the simultaneous bounds B_L = min(m, K + m/L + hL). Each rule has a matching lower curve for one L independent of both budgets. | [🟡](lean/PairedRanks.lean) | [Proof](results/paired-rankings/PROOF.md) |
 | [A uniform error bound for ordinal EF1 lotteries](results/uniform-recourse/) | AFTD OP-4472. For all 1 ≤ h ≤ m, the eighth power of the relative error from √((h−1/2)m) is at most 46⁸ h/m, including odd m. | [🟡](lean/DominoRate.lean) | [Proof](results/uniform-recourse/PROOF.md) |
+| [An exact representation group at fixed genus](results/bitrade-representations/) | Bonetta-Martin and McCourt, Question 4. For every k ≥ 3 one constituent of a toroidal Latin bitrade embeds in an abelian group precisely when it contains a subgroup isomorphic to (ℤ/2)ᵏ. | [✅](lean/TwinAnswer.lean) | [Proof](results/bitrade-representations/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
