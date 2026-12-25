@@ -1245,5 +1245,15 @@
   "BackupGrid": ["Backup.Grid.Label", "Backup.Grid.Tag", "Backup.Grid.Point", "Backup.Grid.Line", "Backup.Grid.toggle", "Backup.Grid.twice", "Backup.Grid.toggles", "Backup.Grid.jump", "Backup.Grid.straight", "Backup.Grid.undo", "Backup.Grid.rev", "Backup.Grid.mask", "Backup.Grid.layout", "Backup.Grid.dest", "Backup.Grid.dest_size", "Backup.Grid.dest_mem"],
   "BackupRows": ["Backup.Grid.enough", "Backup.Grid.mask_equal", "Backup.Grid.row", "Backup.Grid.unique", "Backup.Grid.sparse"],
   "BackupLocal": ["Backup.Grid.OneAway", "Backup.Grid.two_tags", "Backup.Grid.point_local", "Backup.Grid.line_local", "Backup.Grid.frame"],
-  "BackupAnswer": ["Backup.Board.Frame.shelter", "Backup.Board.Frame.exact", "Backup.question_7_1"]
+  "BackupAnswer": ["Backup.Board.Frame.shelter", "Backup.Board.Frame.exact", "Backup.question_7_1"],
+  "ArrivalModel": ["Arrivals.Net", "Arrivals.Weights", "Arrivals.mass", "Arrivals.Legal", "Arrivals.Binary", "Arrivals.Beats", "Arrivals.degree", "Arrivals.Sorted", "Arrivals.Visible", "Arrivals.Ordered", "Arrivals.Same", "Arrivals.FiniteRule"],
+  "ArrivalLayers": ["Arrivals.Pair", "Arrivals.Back", "Arrivals.Other", "Arrivals.Site", "Arrivals.cross", "Arrivals.within", "Arrivals.board", "Arrivals.mirror", "Arrivals.phase", "Arrivals.profile", "Arrivals.serial", "Arrivals.times"],
+  "ArrivalDegrees": ["Arrivals.row_count", "Arrivals.board_degree"],
+  "ArrivalCausal": ["Arrivals.same_lift"],
+  "ArrivalCopy": ["Arrivals.expand", "Arrivals.expand_binary", "Arrivals.expand_legal", "Arrivals.expand_mass"],
+  "ArrivalCompress": ["Arrivals.core", "Arrivals.core_row", "Arrivals.core_col", "Arrivals.core_mass", "Arrivals.core_loss"],
+  "ArrivalAverage": ["Arrivals.backMap", "Arrivals.back_symmetric", "Arrivals.back_legal", "Arrivals.back_mass", "Arrivals.total_bound"],
+  "ArrivalReduction": ["Arrivals.TwoLevels", "Arrivals.two_degrees"],
+  "ArrivalLimit": ["Arrivals.Unrestricted", "Arrivals.global_of_finite"],
+  "ArrivalAnswer": ["Arrivals.two_levels_suffice", "Arrivals.degree_order"]
 }

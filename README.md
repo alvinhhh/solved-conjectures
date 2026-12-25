@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **98** | 84 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1247 [modules](lean/README.md) · 7313 [declarations](lean/proofs.json) |
+| **99** | 85 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1257 [modules](lean/README.md) · 7360 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -112,6 +112,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Mahoney and Rose IV · slow coloring of rook graphs](results/slow-coloring/) | All three conjectures hold. Equality with the chromatic sum on every induced subgraph characterizes claw-free graphs. On $H\square K_n$ with $m\le n$ vertices in $H$, both values are $m\binom{n+1}{2}$. | [✅](lean/SlowAnswer.lean) | [Proof](results/slow-coloring/PROOF.md) |
 | [Luo · edge-irregulators of complete graphs](results/complete-irregulator/) | Closed formula throughout the missing range $D>2t$. Two deficit sizes suffice, and balancing three cliques attains the lower bound. | [✅](lean/IrrAnswer.lean) | [Proof](results/complete-irregulator/PROOF.md) |
 | [Attacking robbers on triangle-free graphs](results/attacking-robber/) | For every $k\ge1$ a connected triangle-free graph has ordinary cop number $k$ and attacking cop number $2k$. This answers Question 7.1. | [✅](lean/BackupAnswer.lean) | [Proof](results/attacking-robber/PROOF.md) |
+| [Online fractional matching in degree order](results/degree-ordered-matching/) | Decreasing degree order gives no improvement, even with the full degree list in advance and only two different degrees. The best ratio stays at $0.5261048\ldots$. | [✅](lean/ArrivalAnswer.lean) | [Proof](results/degree-ordered-matching/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
