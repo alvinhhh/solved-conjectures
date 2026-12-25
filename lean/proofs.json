@@ -1494,5 +1494,8 @@
   "BobSchedule": ["BobSchedule.Plays", "BobSchedule.schedule"],
   "BobTransfer": ["BobTransfer.transfer", "BobTransfer.even_cost"],
   "BobSmall": ["BobSmall.alice", "BobSmall.bobZero", "BobSmall.bob", "BobSmall.alice_terminal", "BobSmall.bob_terminal", "BobSmall.alice_le_eat", "BobSmall.alice_le_open_one", "BobSmall.alice_le_open_two", "BobSmall.alice_eq_eat_at_one", "BobSmall.alice_eq_open_one_at_zero", "BobSmall.alice_eq_open_two_at_zero", "BobSmall.alice_attains", "BobSmall.bobZero_ge_open_one", "BobSmall.bobZero_ge_open_two", "BobSmall.bobZero_eq_open_one", "BobSmall.bobZero_eq_open_two", "BobSmall.bob_eq_eat", "BobSmall.bob_ge_open_one", "BobSmall.bob_ge_open_two"],
-  "BobExchange": ["BobExchange.transfer_schedule", "BobExchange.preserve_pool"]
+  "BobExchange": ["BobExchange.transfer_schedule", "BobExchange.preserve_pool"],
+  "MixedPrefix": ["MixedPrefix.odds", "MixedPrefix.capacity", "MixedPrefix.needed", "MixedPrefix.Plan", "MixedPrefix.decompose", "MixedPrefix.plan_totals", "MixedPrefix.allocate", "MixedPrefix.prefix_optimum"],
+  "MixedLower": ["MixedLower.g", "MixedLower.q", "MixedLower.F", "MixedLower.eps", "MixedLower.g_nonneg", "MixedLower.g_mono", "MixedLower.g_le", "MixedLower.g_even", "MixedLower.q_nonneg", "MixedLower.two_q", "MixedLower.sum_g_eq", "MixedLower.sum_g_nonneg", "MixedLower.sum_g_append_ge", "MixedLower.caseI_small_e", "MixedLower.caseI_small", "MixedLower.caseI_large_e", "MixedLower.caseI_large", "MixedLower.caseII_eats", "MixedLower.caseII_parity", "MixedLower.caseII", "MixedLower.caseII_total"],
+  "MixedFormula": ["MixedFormula.admissible_prefix", "MixedFormula.rush_bound"]
 }

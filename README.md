@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **151** | 112 ✅ · 2 🟢 · 37 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1496 [modules](lean/README.md) · 9304 [declarations](lean/proofs.json) |
+| **152** | 112 ✅ · 2 🟢 · 38 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1499 [modules](lean/README.md) · 9335 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -165,6 +165,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Verifying the committee core on restricted domains](results/lex-core/) | Pierczyński–Skowron, Question 2. Verification is polynomial for recursively single-top-crossing strict rankings and coNP-complete for strict rankings with a common favorite, candidate-interval approvals and voter-interval approvals. | [🟡](lean/LexCore.lean) | [Proof](results/lex-core/PROOF.md) |
 | [The colouring game with singletons, triples and larger parts](results/triple-parts/) | Jayasinghe, Open problem 5.1. An exact formula for the game chromatic number of complete multipartite graphs with singleton parts, triples and arbitrary parts of size at least four. | [🟡](lean/PoolAnswer.lean) | [Proof](results/triple-parts/PROOF.md) |
 | [An optimal opening rule for Bob on every complete multipartite graph](results/largest-opening/) | Obszarski, Turowski and Zięba, Open problem 1 in version 2. Strategy (B1′) is optimal. At an empty pool Bob opens a largest part if its size is at least three and a smallest part otherwise. | [🟡](lean/BobExchange.lean) | [Proof](results/largest-opening/PROOF.md) |
+| [The game chromatic number of every complete multipartite graph](results/part-formula/) | Obszarski, Turowski and Zięba, Open problem 2 in version 2. A parity test on initial segments handles singletons together with pairs. Combined with the other cases this gives an explicit formula, linear to evaluate after sorting. | [🟡](lean/MixedFormula.lean) | [Proof](results/part-formula/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
