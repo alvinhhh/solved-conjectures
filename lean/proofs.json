@@ -1298,5 +1298,8 @@
   "PairGapPowers": ["PairGap.stability_power"],
   "PairGapComponents": ["PairGap.Shrink", "PairGap.Shrink.blocks", "PairGap.Shrink.vertices", "PairGap.Shrink.edges", "PairGap.Shrink.weight", "PairGap.Shrink.B", "PairGap.Shrink.m", "PairGap.Shrink.omitted", "PairGap.Shrink.touched", "PairGap.Shrink.special", "PairGap.Shrink.doubles", "PairGap.Shrink.b", "PairGap.Shrink.good", "PairGap.Shrink.eligible", "PairGap.Shrink.overlap", "PairGap.Shrink.NoReturn", "PairGap.Shrink.incidence", "PairGap.Shrink.touch_bound", "PairGap.Shrink.total", "PairGap.Shrink.omitted_touch", "PairGap.Shrink.intact", "PairGap.Shrink.linked", "PairGap.Shrink.single", "PairGap.Shrink.double_bound", "PairGap.Shrink.good_sizes", "PairGap.Shrink.eligible_count", "PairGap.Shrink.component_bound", "PairGap.Shrink.PrivateBinary", "PairGap.Shrink.private_eligible", "PairGap.Shrink.free_eligible"],
   "PairGapTrajectory": ["PairGap.Shrink.History", "PairGap.Shrink.noReturn_of_history"],
-  "PairGapStability": ["PairGap.Shrink.matchings", "PairGap.Shrink.covered", "PairGap.Shrink.GraphEstimate", "PairGap.Shrink.coverage", "PairGap.Shrink.antichains", "PairGap.Shrink.Chains", "PairGap.Shrink.stability_of_noReturn", "PairGap.Shrink.stability"]
+  "PairGapStability": ["PairGap.Shrink.matchings", "PairGap.Shrink.covered", "PairGap.Shrink.GraphEstimate", "PairGap.Shrink.coverage", "PairGap.Shrink.antichains", "PairGap.Shrink.Chains", "PairGap.Shrink.stability_of_noReturn", "PairGap.Shrink.stability"],
+  "IsoCliqueLower": ["CliqueIsolation.IsClique", "CliqueIsolation.Isolates", "CliqueIsolation.IsNumber", "CliqueIsolation.exists_number", "CliqueIsolation.sum_le_card"],
+  "IsoCliqueBuild": ["CliqueIsolation.construct"],
+  "IsoCliqueAnswer": ["CliqueIsolation.minimum_order", "CliqueIsolation.minimum_order_exact"]
 }
