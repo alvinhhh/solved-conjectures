@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **148** | 112 ✅ · 2 🟢 · 34 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1488 [modules](lean/README.md) · 9153 [declarations](lean/proofs.json) |
+| **149** | 112 ✅ · 2 🟢 · 35 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1489 [modules](lean/README.md) · 9182 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -162,6 +162,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Convex order along one-sided stable branches](results/stable-branches/) | Simon, §7, p. 26. An ordered path exists if boundary contact is allowed. At prescribed maximum height H the right half must stay at H and then follow the boundary. A strictly interior descent is impossible. | [🟡](lean/BranchPath.lean) | [Proof](results/stable-branches/PROOF.md) |
 | [A diassociative van Rees loop that fails the Moufang identity](results/diassociative-van-rees/) | Kinyon and Wanless, Problem 3. A commutative loop of order 243 has exponent three in every loop isotope and every pair generates a group, yet the Moufang identity fails. | [✅](lean/ReesAnswer.lean) | [Proof](results/diassociative-van-rees/PROOF.md) |
 | [When does averaging increase a Lévy law?](results/levy-weights/) | Liu and Mao, p. 22. An exact criterion for stochastic dominance at all times, including infinite variation. The best uniform shift for independent copies is a constant times the entropy gain. | [🟡](lean/LevyDrift.lean) | [Proof](results/levy-weights/PROOF.md) |
+| [Verifying the committee core on restricted domains](results/lex-core/) | Pierczyński–Skowron, Question 2. Verification is polynomial for recursively single-top-crossing strict rankings and coNP-complete for strict rankings with a common favorite, candidate-interval approvals and voter-interval approvals. | [🟡](lean/LexCore.lean) | [Proof](results/lex-core/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
