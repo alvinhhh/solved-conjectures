@@ -1520,5 +1520,11 @@
   "ColourLogLinStructure": ["ColourFormal.MinCE.no_light"],
   "ColourLogDischargeArith": ["ColourFormal.type3", "ColourFormal.type4_poly", "ColourFormal.type4_three"],
   "ColourLogDischarge": ["ColourFormal.gv", "ColourFormal.gv_nonneg", "ColourFormal.gv_le_one", "ColourFormal.gv_wit", "ColourFormal.le_gv", "ColourFormal.gv_base", "ColourFormal.gv_three", "ColourFormal.gv_four", "ColourFormal.surplus", "ColourFormal.sum_gv", "ColourFormal.exists_light"],
-  "ColourLogAnswer": ["ColourFormal.lg", "ColourFormal.logBound", "ColourFormal.exists_mu", "ColourFormal.rec_log", "ColourFormal.list_recolouring_log", "ColourFormal.six_list_recolouring_log", "ColourFormal.logBound_le", "ColourFormal.mad_gap", "ColourFormal.six_list_diameter_log"]
+  "ColourLogAnswer": ["ColourFormal.lg", "ColourFormal.logBound", "ColourFormal.exists_mu", "ColourFormal.rec_log", "ColourFormal.list_recolouring_log", "ColourFormal.six_list_recolouring_log", "ColourFormal.logBound_le", "ColourFormal.mad_gap", "ColourFormal.six_list_diameter_log"],
+  "NineTokenAnswer": ["NineToken.exclude_inner", "NineToken.lower_bound_of_searches", "NineToken.size_45_attained", "NineToken.minimum_of_searches"],
+  "NineTokenGraph": ["NineToken.card_assemble", "NineToken.step_iff", "NineToken.dominates_iff", "NineToken.decompose"],
+  "NineTokenInner": ["NineToken.missing_restrict", "NineToken.incidence_sum", "NineToken.score_sum", "NineToken.delete_nine", "NineToken.delete_eight", "NineToken.delete_seven", "NineToken.deletion_chain"],
+  "NineTokenOuter": ["NineToken.independent_relabel", "NineToken.one_edge_independent", "NineToken.exceptional_independent", "NineToken.independent_bound", "NineToken.exclude_outer"],
+  "NineTokenReduction": ["NineToken.replace_duplicates", "NineToken.reduce_domination", "NineToken.residual_cover", "NineToken.outer_budget", "NineToken.independent_forced", "NineToken.outer_tight"],
+  "NineTokenWitness": ["NineToken.masks_complete", "NineToken.witness_covers", "NineToken.witness_legal", "NineToken.witness_size", "NineToken.witness_dominates", "NineToken.upper_bound"]
 }

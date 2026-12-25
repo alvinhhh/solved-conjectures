@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **154** | 113 ✅ · 2 🟢 · 39 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1522 [modules](lean/README.md) · 9539 [declarations](lean/proofs.json) |
+| **155** | 113 ✅ · 3 🟢 · 39 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1528 [modules](lean/README.md) · 9571 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -168,6 +168,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The game chromatic number of every complete multipartite graph](results/part-formula/) | Obszarski, Turowski and Zięba, Open problem 2 in version 2. A parity test on initial segments handles singletons together with pairs. Combined with the other cases this gives an explicit formula, linear to evaluate after sorting. | [🟡](lean/MixedFormula.lean) | [Proof](results/part-formula/PROOF.md) |
 | [A finite test for recolourability of all clique blowups](results/clique-recolouring/) | For the question of Huang, Ma and Zhang, a bound depending only on the base graph suffices to test all palettes and positive clique sizes. Passing gives a uniform linear diameter bound. The criterion uses maximal independent sets, with the structural classification left open. | [🟡](lean/ColourRoute.lean) | [Proof](results/clique-recolouring/PROOF.md) |
 | [Six-list recolouring below 15/4](results/six-list-recolouring/) | Logarithmic dependence on the reciprocal density gap, giving $O(n\log n)$ diameter for arbitrary six-lists. | [✅](lean/ColourLogAnswer.lean) | [Proof](results/six-list-recolouring/PROOF.md) |
+| [Saving two in four-token domination](results/four-token-domination/) | No. The domination number for $K_{2,9}$ is 45, exceeding the proposed upper bound of 44. | [🟢](lean/NineTokenAnswer.lean) | [Proof](results/four-token-domination/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
