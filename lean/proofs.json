@@ -1290,5 +1290,8 @@
   "VoteTrade": ["RigidVote.total_mass", "RigidVote.balanced", "RigidVote.row_count", "RigidVote.column_count", "RigidVote.same_weight", "RigidVote.columns_needed"],
   "VoteMinimal": ["RigidVote.Weighted.least", "RigidVote.Weighted.monotone", "RigidVote.Weighted.minimal"],
   "VoteLines": ["RigidVote.contest", "RigidVote.Rigid", "RigidVote.row_ne", "RigidVote.col_ne", "RigidVote.column_swing", "RigidVote.rows_and_columns", "RigidVote.shortest"],
-  "VoteAnswer": ["RigidVote.not_almost", "RigidVote.grid_cover", "RigidVote.Example", "RigidVote.exact_length", "RigidVote.no_constant"]
+  "VoteAnswer": ["RigidVote.not_almost", "RigidVote.grid_cover", "RigidVote.Example", "RigidVote.exact_length", "RigidVote.no_constant"],
+  "SpectralExt": ["ExtremalPair.sum_count", "ExtremalPair.maximum_count"],
+  "SpectralExtGrowth": ["ExtremalPair.SumBlock", "ExtremalPair.MaximumBlock", "ExtremalPair.sum_block_count", "ExtremalPair.maximum_block_count", "ExtremalPair.simultaneous_gap", "ExtremalPair.unbounded_gaps"],
+  "SpectralExtComparison": ["ExtremalPair.twin_decrease", "ExtremalPair.deletion_cost", "ExtremalPair.maximum_balance", "ExtremalPair.cubic_estimate", "ExtremalPair.maximum_estimates", "ExtremalPair.sum_comparison"]
 }

@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **104** | 89 ✅ · 2 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1292 [modules](lean/README.md) · 7554 [declarations](lean/proofs.json) |
+| **105** | 89 ✅ · 2 🟢 · 14 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1295 [modules](lean/README.md) · 7568 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -118,6 +118,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Strict switching in bottom-up tree automata](results/strict-tree-blocks/) | Two components with a single shared state refute Conjecture 1 for every exact block length, including one. | [✅](lean/BoardAnswer.lean) | [Proof](results/strict-tree-blocks/PROOF.md) |
 | [A new budget generator for partizan octal games](results/octal-budgets/) | Liang, Problem 8.5, last alternative. Both witness pairs of 0.51:0.17 have normalized unit ↑², and every mixed support lies in {6, 12, 18, 24}. | [🟢](lean/OctalBudget.lean) | [Proof](results/octal-budgets/PROOF.md) |
 | [Shortest certificates in weighted voting games](results/long-certificates/) | Kvasov–Slinko, §3. No constant bound. Every r ≥ 3 is attained as the shortest g-certificate length on r² + 1 players without dummies. | [✅](lean/VoteAnswer.lean) | [Proof](results/long-certificates/PROOF.md) |
+| [Balanced extremizers for normalized algebraic connectivity](results/spectral-extrema/) | Sun, Zhang and Das, Problem 2, second question. Up to order N the balanced family attains the minimum for O(N^{7/8}) orders for the maximum and at most N/2 + O(N^{3/4}) for the sum. | [🟡](lean/SpectralExtComparison.lean) | [Proof](results/spectral-extrema/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
