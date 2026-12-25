@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **126** | 102 ✅ · 2 🟢 · 22 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1377 [modules](lean/README.md) · 8354 [declarations](lean/proofs.json) |
+| **127** | 102 ✅ · 2 🟢 · 23 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1378 [modules](lean/README.md) · 8374 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -140,6 +140,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Fairness among maximum Nash welfare allocations](results/mnw-ties/) | Lin and Zhou, §6, second question. Choosing among optima improves the sharp uniform PMMS and MMS factors to 2/3 and 1/2 simultaneously. The EFX factor stays 1/2. The PMMS formula is sharp at every real ratio. | [🟡](lean/MnwTies.lean) | [Proof](results/mnw-ties/PROOF.md) |
 | [Adjustment cost under batched arrivals](results/ordinal-arrivals/) | AFTD OP-4470. With a common ranking, a deterministic online policy changes Oₙ(h√t) old owners at batch t. A fixed schedule forces Ωₙ(hT√T) total changes even with foresight. | [🟡](lean/AnchorFull.lean) | [Proof](results/ordinal-arrivals/PROOF.md) |
 | [One recourse rule for two rankings](results/paired-rankings/) | AFTD OP-4471. A common random seed gives the simultaneous bounds B_L = min(m, K + m/L + hL). Each rule has a matching lower curve for one L independent of both budgets. | [🟡](lean/PairedRanks.lean) | [Proof](results/paired-rankings/PROOF.md) |
+| [A uniform error bound for ordinal EF1 lotteries](results/uniform-recourse/) | AFTD OP-4472. For all 1 ≤ h ≤ m, the eighth power of the relative error from √((h−1/2)m) is at most 46⁸ h/m, including odd m. | [🟡](lean/DominoRate.lean) | [Proof](results/uniform-recourse/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
