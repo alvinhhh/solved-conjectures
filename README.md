@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **116** | 97 ✅ · 2 🟢 · 17 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1356 [modules](lean/README.md) · 8075 [declarations](lean/proofs.json) |
+| **117** | 98 ✅ · 2 🟢 · 17 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1357 [modules](lean/README.md) · 8087 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -130,6 +130,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Uniform quantization and convex order](results/uniform-convex-order/) | Xu and Berger, Remark 5.13. Only the quadratic exponent preserves convex order. For each other exponent above one the order can reverse strictly at every target size of at least two. | [✅](lean/XuReversal.lean) | [Proof](results/uniform-convex-order/PROOF.md) |
 | [Consistency and positive-seat laminar proportionality](results/laminar-consistency/) | Papasotiropoulos and Schierreich, after Theorem 8. With 66 candidates and 65 seats, consistency is impossible even with positive seat counts throughout the laminar recursion. | [🟡](lean/LaminarConsistency.lean) | [Proof](results/laminar-consistency/PROOF.md) |
 | [The sharp bound for palindromic conjugates](results/theta-conjugates/) | Currie, Maity and Rampersad, §7, and AFTD OP-4089. A nonfixed word has at most three distinct fixed conjugates under an antimorphic involution. Three occur. | [✅](lean/ThetaConjugates.lean) | [Proof](results/theta-conjugates/PROOF.md) |
+| [The joint law of reverse partial sums](results/joint-sums/) | Zeng, Zou, Su and Hu, (6.2). Two independent draws from a smooth mixture of Lomax laws disprove the proposed joint order despite scalar dominance. | [✅](lean/JointSums.lean) | [Proof](results/joint-sums/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
