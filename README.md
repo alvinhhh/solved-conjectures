@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **117** | 98 ✅ · 2 🟢 · 17 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1357 [modules](lean/README.md) · 8087 [declarations](lean/proofs.json) |
+| **118** | 99 ✅ · 2 🟢 · 17 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1358 [modules](lean/README.md) · 8101 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -131,6 +131,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Consistency and positive-seat laminar proportionality](results/laminar-consistency/) | Papasotiropoulos and Schierreich, after Theorem 8. With 66 candidates and 65 seats, consistency is impossible even with positive seat counts throughout the laminar recursion. | [🟡](lean/LaminarConsistency.lean) | [Proof](results/laminar-consistency/PROOF.md) |
 | [The sharp bound for palindromic conjugates](results/theta-conjugates/) | Currie, Maity and Rampersad, §7, and AFTD OP-4089. A nonfixed word has at most three distinct fixed conjugates under an antimorphic involution. Three occur. | [✅](lean/ThetaConjugates.lean) | [Proof](results/theta-conjugates/PROOF.md) |
 | [The joint law of reverse partial sums](results/joint-sums/) | Zeng, Zou, Su and Hu, (6.2). Two independent draws from a smooth mixture of Lomax laws disprove the proposed joint order despite scalar dominance. | [✅](lean/JointSums.lean) | [Proof](results/joint-sums/PROOF.md) |
+| [Compound negative binomial risk](results/compound-pareto/) | Zeng, Zou, Su and Hu, §5. Even geometric counts with Pareto jumps reverse the proposed stochastic order. The written proof extends this to every negative binomial shape and probability in the interior. | [✅](lean/ZengCounterexample.lean) | [Proof](results/compound-pareto/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
