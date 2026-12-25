@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **128** | 103 ✅ · 2 🟢 · 23 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1387 [modules](lean/README.md) · 8410 [declarations](lean/proofs.json) |
+| **129** | 103 ✅ · 2 🟢 · 24 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1396 [modules](lean/README.md) · 8478 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -142,6 +142,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [One recourse rule for two rankings](results/paired-rankings/) | AFTD OP-4471. A common random seed gives the simultaneous bounds B_L = min(m, K + m/L + hL). Each rule has a matching lower curve for one L independent of both budgets. | [🟡](lean/PairedRanks.lean) | [Proof](results/paired-rankings/PROOF.md) |
 | [A uniform error bound for ordinal EF1 lotteries](results/uniform-recourse/) | AFTD OP-4472. For all 1 ≤ h ≤ m, the eighth power of the relative error from √((h−1/2)m) is at most 46⁸ h/m, including odd m. | [🟡](lean/DominoRate.lean) | [Proof](results/uniform-recourse/PROOF.md) |
 | [An exact representation group at fixed genus](results/bitrade-representations/) | Bonetta-Martin and McCourt, Question 4. For every k ≥ 3 one constituent of a toroidal Latin bitrade embeds in an abelian group precisely when it contains a subgroup isomorphic to (ℤ/2)ᵏ. | [✅](lean/TwinAnswer.lean) | [Proof](results/bitrade-representations/PROOF.md) |
+| [Partial inner maps of endomorphism monoids](results/endomorphism-domains/) | Araújo et al., Problems 7.10–7.12. A common lifting criterion gives normal forms, products and domain tests for independence algebras and free objects, including a word description for each band variety. | [🟡](lean/BandGauge.lean) | [Proof](results/endomorphism-domains/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

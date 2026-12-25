@@ -1385,5 +1385,14 @@
   "TwinOrbit": ["TwinTrade.patterns"],
   "TwinPairs": ["TwinTrade.pairs"],
   "TwinStars": ["TwinTrade.stars"],
-  "TwinTorsion": ["TwinTrade.force_cube"]
+  "TwinTorsion": ["TwinTrade.force_cube"],
+  "BandArrows": ["BandTables.carries", "BandTables.square", "BandTables.square_swap", "BandTables.square_local", "BandTables.carries_to", "BandTables.square_image", "BandTables.image_square", "BandTables.classification", "BandTables.square_product"],
+  "BandBasis": ["BandTables.bases", "BandTables.simultaneous", "BandTables.bases_of_free"],
+  "BandDomains": ["BandTables.support", "BandTables.ker", "BandTables.fits", "BandTables.test_iff", "BandTables.recover", "BandTables.cut_ext", "BandTables.Constants", "BandTables.probes", "BandTables.endos", "BandTables.band_constants"],
+  "BandGauge": ["BandTables.stabilizer", "BandTables.hull_closed", "BandTables.ker_closed"],
+  "BandHull": ["BandTables.hull", "BandTables.support_hull", "BandTables.hull_recover", "BandTables.hull_unit", "BandTables.hull_transport", "BandTables.ker_transport"],
+  "BandProduct": ["BandTables.agree", "BandTables.graph_eq", "BandTables.representation", "BandTables.pull", "BandTables.graph_mul", "BandTables.product", "BandTables.identity", "BandTables.problem_7_12"],
+  "BandTables": ["BandTables.Table", "BandTables.outLift", "BandTables.inLift", "BandTables.Valid", "BandTables.decode", "BandTables.tab", "BandTables.tab_decode", "BandTables.tab_valid", "BandTables.lifts", "BandTables.valid_iff", "BandTables.graph_dom", "BandTables.unique", "BandTables.description"],
+  "InnerCuts": ["InnerCuts.unitAt", "InnerCuts.test", "InnerCuts.Cut", "InnerCuts.graph", "InnerCuts.localPair", "InnerCuts.Form", "InnerCuts.backwards", "InnerCuts.slide", "InnerCuts.append_one", "InnerCuts.form_of_mem", "InnerCuts.cut_id", "InnerCuts.normal_form"],
+  "InnerRange": ["InnerCuts.imageDom", "InnerCuts.image_cut", "InnerCuts.image_local", "InnerCuts.image_back"]
 }
