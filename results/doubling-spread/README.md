@@ -4,11 +4,13 @@
 
 **🟡 Partial Lean · Unrefereed · 25 December 2026 UTC**
 
+**Priority correction · 25 December 2026.** [JuryBu’s earlier solution](https://github.com/JuryBu/swarm_math/blob/9772cfb8e32d08bc250e318656766a9b3f06dee7/results/58_freudenberg_schurenberg_doubling_spread_q4_lean4/README.md) of Freudenberg and Schürenberg’s fourth question in §6 gives the same minimum spread for every number of fields. It also treats the rule that forbids emptying a field. We missed this 23 December result in our original search and have removed the entry from the count of original resolutions.
+
 [Freudenberg and Schürenberg, §6, fourth question](https://arxiv.org/html/2612.34504v1#S6) ask for the smallest reachable difference between the largest and smallest counts in a doubling game.
 
 For $k\ge3$ divide the initial counts by their gcd $g$. If the normalized game can reach a fair state, the minimum in the original game is $0$ or $g$ according as the normalized total is or is not divisible by $k$. **Otherwise it is exactly $2g$.** The [test](PROOF.md#formula) uses a division with remainder and a count of odd entries. One and two fields are covered [separately](PROOF.md#one-and-two-fields).
 
-The source gives the fairness criterion and the basic transfers. The additional step is to reach targets using both even neighbors of an odd value, retiring the smaller even targets first. No earlier solution of the minimum-spread question was found in a bounded search.
+The source gives the fairness criterion and the basic transfers. The additional step is to reach targets using both even neighbors of an odd value, retiring the smaller even targets first.
 
 ## Verification
 

@@ -2,6 +2,8 @@
 
 [Overview and verification](README.md)
 
+**Priority correction · 25 December 2026.** [JuryBu’s earlier solution](https://github.com/JuryBu/swarm_math/blob/9772cfb8e32d08bc250e318656766a9b3f06dee7/results/58_freudenberg_schurenberg_doubling_spread_q4_lean4/README.md) of Freudenberg and Schürenberg’s fourth question in §6 gives the same minimum spread for every number of fields. It also treats the rule that forbids emptying a field. We missed this 23 December result in our original search and have removed the entry from the count of original resolutions.
+
 Tom Freudenberg and Torben Schürenberg ask in [§6, fourth question](https://arxiv.org/html/2612.34504v1#S6) how close one can get to equal counts when a fair distribution is unreachable. Their Theorem 2 decides fairness. We use it **after dividing out the full initial gcd** and show how to miss fairness by just one additional unit on this scale.
 
 ## Formula
@@ -101,4 +103,4 @@ $$
 \min_{0\le j<N}|N-2z_j|.
 $$
 
-On unequal positive counts the first coordinate becomes either $2x$ or $2x-N$, according to which field pays. At equality the next unordered state is $(0,N)$, with spread $N$ represented by residue zero. This state is locked. The first $N$ residues exhaust the orbit before repetition or absorption. This is the elementary two-field dynamics of the source. The new target argument concerns $k\ge3$.
+On unequal positive counts the first coordinate becomes either $2x$ or $2x-N$, according to which field pays. At equality the next unordered state is $(0,N)$, with spread $N$ represented by residue zero. This state is locked. The first $N$ residues exhaust the orbit before repetition or absorption. This is the elementary two-field dynamics of the source. The target argument concerns $k\ge3$.

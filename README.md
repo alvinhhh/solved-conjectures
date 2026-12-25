@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **109** | 91 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1316 [modules](lean/README.md) · 7741 [declarations](lean/proofs.json) |
+| **108** | 91 ✅ · 2 🟢 · 15 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1316 [modules](lean/README.md) · 7741 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -121,7 +121,6 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Balanced extremizers for normalized algebraic connectivity](results/spectral-extrema/) | Sun, Zhang and Das, Problem 2, second question. Up to order N the balanced family attains the minimum for O(N^{7/8}) orders for the maximum and at most N/2 + O(N^{3/4}) for the sum. | [🟡](lean/SpectralExtComparison.lean) | [Proof](results/spectral-extrema/PROOF.md) |
 | [Linear stability for stable pairs](results/rotation-stability/) | Xu, §9. The uncovered men and discarded rotation incidences total at most 20000 times the entropy deficit. The linear coverage rate is sharp. | [🟡](lean/PairGapStability.lean) | [Proof](results/rotation-stability/PROOF.md) |
 | [Minimum order for a clique isolation sequence](results/clique-isolation/) | AFTD OP-2629. The sum of the prescribed entries is the minimum, with or without a zero tail. The minimizing graph is unique up to isomorphism (written). | [✅](lean/IsoCliqueAnswer.lean) | [Proof](results/clique-isolation/PROOF.md) |
-| [Minimum spread under the doubling rule](results/doubling-spread/) | Freudenberg and Schürenberg, §6. For at least three fields, failure of fairness after division by the initial gcd forces and permits spread exactly twice that gcd. | [🟡](lean/CupSpreadOriginal.lean) | [Proof](results/doubling-spread/PROOF.md) |
 | [Total cycle isolation exceeds the proposed bound](results/cycle-isolation/) | AFTD OP-4375. The square of a 15-cycle needs four vertices to isolate 6-cycles under the totality condition, exceeding 30/8. | [✅](lean/RingCycleAnswer.lean) | [Proof](results/cycle-isolation/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
@@ -131,6 +130,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Baxter–Shattuck’s vincular patterns](results/vincular-wilf/) | [An earlier-dated proof](#corrections) establishes the counting equivalence. This proof compares legal insertion sites. | ⬜ | [Proof](results/vincular-wilf/PROOF.md) |
 | [Code-loop representations](results/code-loop-types/) | [An earlier-dated counterexample](#corrections) uses 50 coordinates. The example here uses 23. | [✅](lean/CodeLoopTypes.lean) | [Proof](results/code-loop-types/PROOF.md) |
 | [Dyadic-prefix quantization](results/dyadic-prefix/) | [SCOPE already proved Conjecture 1.5](#corrections). The same argument works from $n=k+1$. | [✅](lean/DyadicAnswer.lean) | [Proof](results/dyadic-prefix/PROOF.md) |
+| [Minimum spread under the doubling rule](results/doubling-spread/) | [JuryBu already gave the full formula](#corrections). | [🟡](lean/CupSpreadOriginal.lean) | [Proof](results/doubling-spread/PROOF.md) |
 
 ## Verification
 
@@ -146,6 +146,10 @@ Each entry links to the source, the complete argument, the closest prior work lo
 AI systems developed the proofs and performed independent checks. These results have not been peer reviewed. Each novelty review describes the sources searched and the limits of that search. Corrections and withdrawals will be recorded in the relevant entry.
 
 ## Corrections
+
+**25 December 2026 · [Minimum spread under the doubling rule](results/doubling-spread/)**
+
+We missed [JuryBu’s earlier solution](https://github.com/JuryBu/swarm_math/blob/9772cfb8e32d08bc250e318656766a9b3f06dee7/results/58_freudenberg_schurenberg_doubling_spread_q4_lean4/README.md) of Freudenberg and Schürenberg’s fourth question in §6 gives the same minimum spread for every number of fields. It also treats the rule that forbids emptying a field. The earlier result appeared on 23 December 2026. We withdraw the claim of a new resolution and exclude it from the original count. The [proof](results/doubling-spread/PROOF.md) and partial formalization remain available.
 
 **12 December 2026 · [Dyadic-prefix quantization](results/dyadic-prefix/)**
 
