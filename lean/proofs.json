@@ -1454,5 +1454,15 @@
   "KZMatches": ["CyclicGrowth.Matches", "CyclicGrowth.matches_of_retains", "CyclicGrowth.matches_ties"],
   "KZRational": ["CyclicGrowth.rational_vertex", "CyclicGrowth.clears_vertex"],
   "KZAnswer": ["CyclicGrowth.finite_growth"],
-  "StabilityComplexity": ["StabilityComplexity.Block", "StabilityComplexity.Stable", "StabilityComplexity.Rectangle", "StabilityComplexity.stable_iff", "StabilityComplexity.Encoding", "StabilityComplexity.Encoding.block_iff", "StabilityComplexity.forced", "StabilityComplexity.span", "StabilityComplexity.short_span", "StabilityComplexity.rotation_bound", "StabilityComplexity.Sizes", "StabilityComplexity.votes", "StabilityComplexity.Sizes.base", "StabilityComplexity.Sizes.many", "StabilityComplexity.support", "StabilityComplexity.exact_block", "StabilityComplexity.Ordinary", "StabilityComplexity.Ordinary.iff_no_rectangle", "StabilityComplexity.ring_blocks", "StabilityComplexity.eligible", "StabilityComplexity.common", "StabilityComplexity.few_eligible", "StabilityComplexity.tight_eligible", "StabilityComplexity.eligible_sum", "StabilityComplexity.omission_test"]
+  "StabilityComplexity": ["StabilityComplexity.Block", "StabilityComplexity.Stable", "StabilityComplexity.Rectangle", "StabilityComplexity.stable_iff", "StabilityComplexity.Encoding", "StabilityComplexity.Encoding.block_iff", "StabilityComplexity.forced", "StabilityComplexity.span", "StabilityComplexity.short_span", "StabilityComplexity.rotation_bound", "StabilityComplexity.Sizes", "StabilityComplexity.votes", "StabilityComplexity.Sizes.base", "StabilityComplexity.Sizes.many", "StabilityComplexity.support", "StabilityComplexity.exact_block", "StabilityComplexity.Ordinary", "StabilityComplexity.Ordinary.iff_no_rectangle", "StabilityComplexity.ring_blocks", "StabilityComplexity.eligible", "StabilityComplexity.common", "StabilityComplexity.few_eligible", "StabilityComplexity.tight_eligible", "StabilityComplexity.eligible_sum", "StabilityComplexity.omission_test"],
+  "PowersCore": ["PowerLaw.axis", "PowerLaw.chord", "PowerLaw.Modal", "PowerLaw.Powers", "PowerLaw.window", "PowerLaw.LC", "PowerLaw.LogWindows", "PowerLaw.NoDip", "PowerLaw.strict_axis", "PowerLaw.continuous_axis", "PowerLaw.scale", "PowerLaw.split_chord", "PowerLaw.tilt_chord"],
+  "PowersSlide": ["PowerLaw.sliding"],
+  "PowersTilt": ["PowerLaw.Tests", "PowerLaw.rational_tests", "PowerLaw.all_tests", "PowerLaw.powers_windows", "PowerLaw.windows_sliding"],
+  "PowersSteps": ["PowerLaw.no_turns"],
+  "PowersMode": ["PowerLaw.OneTurn", "PowerLaw.modal_turn", "PowerLaw.mode_of_turn", "PowerLaw.mode_of_windows", "PowerLaw.windows_powers", "PowerLaw.test_equivalence"],
+  "PowersRange": ["PowerLaw.restrict_turn", "PowerLaw.extend_turn"],
+  "PowersLaw": ["PowerLaw.Unimodal", "PowerLaw.modal_cdf", "PowerLaw.cdf_axis", "PowerLaw.axis_law", "PowerLaw.mass_window"],
+  "PowersReflect": ["PowerLaw.unimodal_reflect", "PowerLaw.reflect_iff"],
+  "PowersAnswer": ["PowerLaw.Good", "PowerLaw.IntervalLC", "PowerLaw.window_law", "PowerLaw.real_power", "PowerLaw.dense_powers_iff", "PowerLaw.all_powers_iff", "PowerLaw.rational_suffices"],
+  "PowersClosed": ["PowerLaw.spectrum", "PowerLaw.closed_spectrum"]
 }

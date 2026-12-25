@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **142** | 111 ✅ · 2 🟢 · 29 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1456 [modules](lean/README.md) · 8947 [declarations](lean/proofs.json) |
+| **143** | 111 ✅ · 2 🟢 · 30 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1466 [modules](lean/README.md) · 8991 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -156,6 +156,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Steiner quasigroups from different columns of one van Rees loop](results/van-rees-keys/) | Kinyon and Wanless, Problem 5. An order-81 loop gives two classes even under isotopy, with 27 keys in one class and 54 in the other. | [✅](lean/KeyComparison.lean) | [Proof](results/van-rees-keys/PROOF.md) |
 | [Exponential denominators for group extreme functions](results/cyclic-denominators/) | Köppe and Zhou, §2.6 and Appendix B.1. Maximum denominators grow exponentially. Lean verifies the finite lower bound at residue one. The continuous extension and the facet-height application are written. | [🟡](lean/KZAnswer.lean) | [Proof](results/cyclic-denominators/PROOF.md) |
 | [The complexity of committee stability](results/stability-complexity/) | Scriven and Kohli, first direction on p. 25. For fixed rational 0 < p ≤ r < 1, existence is Σ₂ᴾ-complete, including (½,½). It is polynomial for p > r. At r = 1 it is NP-complete for ½ < p < 1 and polynomial otherwise. With a single omission, the center is polynomial even though checking a specified omission is coNP-complete. | [🟡](lean/StabilityComplexity.lean) | [Proof](results/stability-complexity/PROOF.md) |
+| [When every real power is unimodal](results/unimodal-powers/) | Simon, Remarks 5(b). For a nonconstant positive variable this is equivalent to Simon’s density condition (1.1). The unrestricted product definition gives a different answer. Lean verifies the interval characterization and dense tests. The density argument and realization of closed sets are written. | [🟡](lean/PowersClosed.lean) | [Proof](results/unimodal-powers/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
