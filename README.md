@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **107** | 90 ✅ · 2 🟢 · 15 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1303 [modules](lean/README.md) · 7623 [declarations](lean/proofs.json) |
+| **108** | 90 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1312 [modules](lean/README.md) · 7717 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -121,6 +121,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Balanced extremizers for normalized algebraic connectivity](results/spectral-extrema/) | Sun, Zhang and Das, Problem 2, second question. Up to order N the balanced family attains the minimum for O(N^{7/8}) orders for the maximum and at most N/2 + O(N^{3/4}) for the sum. | [🟡](lean/SpectralExtComparison.lean) | [Proof](results/spectral-extrema/PROOF.md) |
 | [Linear stability for stable pairs](results/rotation-stability/) | Xu, §9. The uncovered men and discarded rotation incidences total at most 20000 times the entropy deficit. The linear coverage rate is sharp. | [🟡](lean/PairGapStability.lean) | [Proof](results/rotation-stability/PROOF.md) |
 | [Minimum order for a clique isolation sequence](results/clique-isolation/) | AFTD OP-2629. The sum of the prescribed entries is the minimum, with or without a zero tail. The minimizing graph is unique up to isomorphism (written). | [✅](lean/IsoCliqueAnswer.lean) | [Proof](results/clique-isolation/PROOF.md) |
+| [Minimum spread under the doubling rule](results/doubling-spread/) | Freudenberg and Schürenberg, §6. For at least three fields, failure of fairness after division by the initial gcd forces and permits spread exactly twice that gcd. | [🟡](lean/CupSpreadOriginal.lean) | [Proof](results/doubling-spread/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
