@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **124** | 102 ✅ · 2 🟢 · 20 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1374 [modules](lean/README.md) · 8283 [declarations](lean/proofs.json) |
+| **125** | 102 ✅ · 2 🟢 · 21 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1376 [modules](lean/README.md) · 8321 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -138,6 +138,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Jacobi polynomials as volumes in the original dimension](results/jacobi-volumes/) | Nevskii, §4 after (4.8). In every dimension an explicit region gives the full Jacobi family on t ≥ 1, including both Chebyshev families, and recovers his region exactly for Legendre polynomials. | [✅](lean/JacobiVolume.lean) | [Proof](results/jacobi-volumes/PROOF.md) |
 | [A comb-word model for A347855](results/ternary-combs/) | Oshima, Otsuki and Murakami, §5. Ternary rotations partition an alternative model for A347855 into orbits of size 3ⁿ when 3 does not divide n. | [✅](lean/CombAnswer.lean) | [Proof](results/ternary-combs/PROOF.md) |
 | [Fairness among maximum Nash welfare allocations](results/mnw-ties/) | Lin and Zhou, §6, second question. Choosing among optima improves the sharp uniform PMMS and MMS factors to 2/3 and 1/2 simultaneously. The EFX factor stays 1/2. The PMMS formula is sharp at every real ratio. | [🟡](lean/MnwTies.lean) | [Proof](results/mnw-ties/PROOF.md) |
+| [Adjustment cost under batched arrivals](results/ordinal-arrivals/) | AFTD OP-4470. With a common ranking, a deterministic online policy changes Oₙ(h√t) old owners at batch t. A fixed schedule forces Ωₙ(hT√T) total changes even with foresight. | [🟡](lean/AnchorFull.lean) | [Proof](results/ordinal-arrivals/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
