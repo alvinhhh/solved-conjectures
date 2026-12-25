@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **102** | 88 ✅ · 1 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1282 [modules](lean/README.md) · 7490 [declarations](lean/proofs.json) |
+| **103** | 88 ✅ · 2 🟢 · 13 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1285 [modules](lean/README.md) · 7515 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -116,6 +116,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Maximin shares with a free choice of pair](results/pairwise-intersections/) | For three agents, no factor above $30/31$ is possible in general, even with free choice of both agents and both partitions. Twelve goods rule out the proposed $38/39$ target. | [✅](lean/ShareAnswer.lean) | [Proof](results/pairwise-intersections/PROOF.md) |
 | [Directed gossip for prescribed pairs](results/terminal-gossip/) | Arc-disjoint out-forests indexed by source sets characterize feasibility. One gathering point suffices for two terminals and can fail for every larger terminal count. | [✅](lean/GossipAnswer.lean) | [Proof](results/terminal-gossip/PROOF.md) |
 | [Strict switching in bottom-up tree automata](results/strict-tree-blocks/) | Two components with a single shared state refute Conjecture 1 for every exact block length, including one. | [✅](lean/BoardAnswer.lean) | [Proof](results/strict-tree-blocks/PROOF.md) |
+| [A new budget generator for partizan octal games](results/octal-budgets/) | Liang, Problem 8.5, last alternative. Both witness pairs of 0.51:0.17 have normalized unit ↑², and every mixed support lies in {6, 12, 18, 24}. | [🟢](lean/OctalBudget.lean) | [Proof](results/octal-budgets/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
