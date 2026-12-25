@@ -1399,5 +1399,13 @@
   "WindowBlocks": ["FiveWindow.Hits", "FiveWindow.glue", "FiveWindow.empty", "FiveWindow.fixed", "FiveWindow.adjacent", "FiveWindow.triL", "FiveWindow.triR", "FiveWindow.double", "FiveWindow.withFixed", "FiveWindow.withAdjacent", "FiveWindow.withTriL", "FiveWindow.withTriR"],
   "WindowClass": ["FiveWindow.Admissible", "FiveWindow.necessary", "FiveWindow.realize", "FiveWindow.hits_iff"],
   "WindowSpace": ["FiveWindow.xray", "FiveWindow.region", "FiveWindow.Band", "FiveWindow.displacement", "FiveWindow.perm_hull", "FiveWindow.face"],
-  "WindowAnswer": ["FiveWindow.tuple", "FiveWindow.generators", "FiveWindow.centered_five"]
+  "WindowAnswer": ["FiveWindow.tuple", "FiveWindow.generators", "FiveWindow.centered_five"],
+  "FourBase": ["FourPerm.V", "FourPerm.X", "FourPerm.NZ", "FourPerm.Dir", "FourPerm.Mask", "FourPerm.turn", "FourPerm.vec", "FourPerm.rot", "FourPerm.frag", "FourPerm.Poly", "FourPerm.score", "FourPerm.opposite", "FourPerm.pair", "FourPerm.ordered", "FourPerm.permanent", "FourPerm.latin", "FourPerm.V_twice", "FourPerm.X_twice"],
+  "FourDiag": ["FourPerm.diagonals", "FourPerm.permanent_eq"],
+  "FourPair": ["FourPerm.pair_bound", "FourPerm.pair_eq"],
+  "FourRect": ["FourPerm.rect_bound", "FourPerm.rect_eq"],
+  "FourScalar": ["FourPerm.score_strict", "FourPerm.score_bound", "FourPerm.score_formula"],
+  "FourSlices": ["FourPerm.poly_le", "FourPerm.poly_sum", "FourPerm.opposite_eq"],
+  "FourAnswer": ["FourPerm.bound", "FourPerm.latin_poly", "FourPerm.ordered_le", "FourPerm.ordered_latin", "FourPerm.score_total", "FourPerm.upper", "FourPerm.latin_exact", "FourPerm.binary", "FourPerm.maximum"],
+  "FourStability": ["FourPerm.score_gap_even", "FourPerm.score_gap_odd", "FourPerm.stability_of_gap", "FourPerm.stability_even", "FourPerm.stability_odd", "FourPerm.stability"]
 }

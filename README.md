@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **131** | 104 ✅ · 2 🟢 · 25 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1401 [modules](lean/README.md) · 8517 [declarations](lean/proofs.json) |
+| **132** | 105 ✅ · 2 🟢 · 25 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1409 [modules](lean/README.md) · 8562 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -145,6 +145,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Partial inner maps of endomorphism monoids](results/endomorphism-domains/) | Araújo et al., Problems 7.10–7.12. A common lifting criterion gives normal forms, products and domain tests for independence algebras and free objects, including a word description for each band variety. | [🟡](lean/BandGauge.lean) | [Proof](results/endomorphism-domains/PROOF.md) |
 | [When do stable groups lose welfare?](results/hedonic-types/) | Hanaka, Ikeyama and Ono, §6, and Jung v1.1.0. Three neighborhood types have sharp supremum two, four allow unbounded loss. Twin cover breaks at two. The price is one at maximum degree three, at most 36/35 for graphs one edge from a forest, and can grow linearly for graphs one vertex from a forest. | [🟡](lean/HedonicTypes.lean) | [Proof](results/hedonic-types/PROOF.md) |
 | [The centered five-point window for sums of uniforms](results/centered-five/) | Chaudhary and Khandelwal, supplement §S3. The region is the convex hull of all balanced nonnegative integer histograms of mass m, omitting just the pure outer pair when m is 2 modulo 4. Every retained histogram is realized by a single permutation. | [✅](lean/WindowAnswer.lean) | [Proof](results/centered-five/PROOF.md) |
+| [The maximum permanent at order four](results/order-four-permanent/) | Taranenko, order-four maximum problem and Conjecture 2 on transversals. The zero-sum array over the Klein four group attains the maximum in every dimension. Every maximizer is binary. A written classification adds just the cyclic case in even dimensions, up to relabelling. | [✅](lean/FourStability.lean) | [Proof](results/order-four-permanent/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
