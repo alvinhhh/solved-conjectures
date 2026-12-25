@@ -1415,5 +1415,15 @@
   "CavRows": ["BinaryTrade.Wheel.axes", "BinaryTrade.Wheel.column", "BinaryTrade.Wheel.rows", "BinaryTrade.Wheel.cstep", "BinaryTrade.Wheel.columns", "BinaryTrade.Wheel.rotate", "BinaryTrade.Wheel.symbols", "BinaryTrade.Wheel.unique", "BinaryTrade.Wheel.join", "BinaryTrade.Wheel.layout"],
   "CavSymmetry": ["BinaryTrade.inversion"],
   "CavTwo": ["BinaryTrade.rank_two"],
-  "CavWheel": ["BinaryTrade.Wheel", "BinaryTrade.cells", "BinaryTrade.alternate", "BinaryTrade.Wheel.nz", "BinaryTrade.Wheel.plus", "BinaryTrade.Wheel.turn", "BinaryTrade.cells_turn", "BinaryTrade.Wheel.link", "BinaryTrade.Wheel.exclusion", "BinaryTrade.wheel_exists", "BinaryTrade.Wheel.back", "BinaryTrade.Wheel.forward", "BinaryTrade.Wheel.shift", "BinaryTrade.Wheel.other"]
+  "CavWheel": ["BinaryTrade.Wheel", "BinaryTrade.cells", "BinaryTrade.alternate", "BinaryTrade.Wheel.nz", "BinaryTrade.Wheel.plus", "BinaryTrade.Wheel.turn", "BinaryTrade.cells_turn", "BinaryTrade.Wheel.link", "BinaryTrade.Wheel.exclusion", "BinaryTrade.wheel_exists", "BinaryTrade.Wheel.back", "BinaryTrade.Wheel.forward", "BinaryTrade.Wheel.shift", "BinaryTrade.Wheel.other"],
+  "AtomBounds": ["LatticeAtom.total", "LatticeAtom.Counts", "LatticeAtom.Ordinary", "LatticeAtom.offset", "LatticeAtom.Folded", "LatticeAtom.witness", "LatticeAtom.total_witness", "LatticeAtom.counts", "LatticeAtom.ordinary", "LatticeAtom.folded"],
+  "AtomSharp": ["LatticeAtom.Realizable", "LatticeAtom.price", "LatticeAtom.test", "LatticeAtom.price_bound", "LatticeAtom.excess", "LatticeAtom.impossible", "LatticeAtom.sharp"],
+  "AtomUniform": ["LatticeAtom.UnitUniform", "LatticeAtom.GridSum", "LatticeAtom.to_matrix", "LatticeAtom.sharp_uniform"],
+  "AtomMaximum": ["LatticeAtom.defect", "LatticeAtom.defect_bound", "LatticeAtom.defect_witness", "LatticeAtom.maximum"],
+  "GridPair": ["GridScale.Steps", "GridScale.Test", "GridScale.layer", "GridScale.six", "GridScale.pairCost", "GridScale.PairBound", "GridScale.pair_bound", "GridScale.base", "GridScale.exampleLaw", "GridScale.permutation_bound", "GridScale.seam_bound", "GridScale.inner_bound", "GridScale.two_pairs"],
+  "GridLayers": ["GridScale.total", "GridScale.total_add", "GridScale.split_blocks", "GridScale.six_total", "GridScale.pair_total", "GridScale.reflect_cost", "GridScale.from_below", "GridScale.outer_four", "GridScale.outside_bound", "GridScale.layer_bounds"],
+  "GridWeights": ["GridScale.amount", "GridScale.weight_bound", "GridScale.weight_strict"],
+  "GridExtend": ["GridScale.diagonal", "GridScale.tail", "GridScale.score", "GridScale.Excludes", "GridScale.block_bound", "GridScale.diagonal_bound", "GridScale.tail_bound", "GridScale.necessary"],
+  "GridShift": ["GridScale.reached", "GridScale.shifted", "GridScale.witness", "GridScale.reached_cases", "GridScale.shift_steps", "GridScale.shift_sum_prefix", "GridScale.shift_sum", "GridScale.shift_test"],
+  "GridAnswer": ["GridScale.translate", "GridScale.tail_translate", "GridScale.total_translate", "GridScale.score_translate", "GridScale.steps_mono", "GridScale.translate_steps", "GridScale.shift_zero", "GridScale.shift_larger", "GridScale.translated_test", "GridScale.sufficient", "GridScale.exact_refinement"]
 }

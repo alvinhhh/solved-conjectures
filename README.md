@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **133** | 106 ✅ · 2 🟢 · 25 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1417 [modules](lean/README.md) · 8608 [declarations](lean/proofs.json) |
+| **134** | 106 ✅ · 2 🟢 · 26 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1427 [modules](lean/README.md) · 8686 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -147,6 +147,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The centered five-point window for sums of uniforms](results/centered-five/) | Chaudhary and Khandelwal, supplement §S3. The region is the convex hull of all balanced nonnegative integer histograms of mass m, omitting just the pure outer pair when m is 2 modulo 4. Every retained histogram is realized by a single permutation. | [✅](lean/WindowAnswer.lean) | [Proof](results/centered-five/PROOF.md) |
 | [The maximum permanent at order four](results/order-four-permanent/) | Taranenko, order-four maximum problem and Conjecture 2 on transversals. The zero-sum array over the Klein four group attains the maximum in every dimension. Every maximizer is binary. A written classification adds just the cyclic case in even dimensions, up to relabelling. | [✅](lean/FourStability.lean) | [Proof](results/order-four-permanent/PROOF.md) |
 | [Three-homogeneous Latin trades of every binary rank](results/three-homogeneous-trades/) | Cavenagh’s conjecture on p. 338. For every binary rank at least two, a trade and its disjoint mate are both minimal and each requires that rank. | [✅](lean/CavAnswer.lean) | [Proof](results/three-homogeneous-trades/PROOF.md) |
+| [The first grid that rules out a sum of two uniforms](results/lattice-atom-cap/) | Chaudhary and Khandelwal, §7. A finite list gives the exact first rejecting refinement for every grid and law. Lean verifies a sharp family and an atom bound. The general algorithm and worst-case growth are proved in writing. | [🟡](lean/GridAnswer.lean) | [Proof](results/lattice-atom-cap/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
