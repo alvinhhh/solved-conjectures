@@ -1453,5 +1453,6 @@
   "KZTrial": ["CyclicGrowth.seed", "CyclicGrowth.low_seed", "CyclicGrowth.trial"],
   "KZMatches": ["CyclicGrowth.Matches", "CyclicGrowth.matches_of_retains", "CyclicGrowth.matches_ties"],
   "KZRational": ["CyclicGrowth.rational_vertex", "CyclicGrowth.clears_vertex"],
-  "KZAnswer": ["CyclicGrowth.finite_growth"]
+  "KZAnswer": ["CyclicGrowth.finite_growth"],
+  "StabilityComplexity": ["StabilityComplexity.Block", "StabilityComplexity.Stable", "StabilityComplexity.Rectangle", "StabilityComplexity.stable_iff", "StabilityComplexity.Encoding", "StabilityComplexity.Encoding.block_iff", "StabilityComplexity.forced", "StabilityComplexity.span", "StabilityComplexity.short_span", "StabilityComplexity.rotation_bound", "StabilityComplexity.Sizes", "StabilityComplexity.votes", "StabilityComplexity.Sizes.base", "StabilityComplexity.Sizes.many", "StabilityComplexity.support", "StabilityComplexity.exact_block", "StabilityComplexity.Ordinary", "StabilityComplexity.Ordinary.iff_no_rectangle", "StabilityComplexity.ring_blocks", "StabilityComplexity.eligible", "StabilityComplexity.common", "StabilityComplexity.few_eligible", "StabilityComplexity.tight_eligible", "StabilityComplexity.eligible_sum", "StabilityComplexity.omission_test"]
 }

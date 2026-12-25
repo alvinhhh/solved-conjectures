@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **141** | 111 ✅ · 2 🟢 · 28 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1455 [modules](lean/README.md) · 8922 [declarations](lean/proofs.json) |
+| **142** | 111 ✅ · 2 🟢 · 29 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1456 [modules](lean/README.md) · 8947 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -155,6 +155,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Minimum size of a C-loop with a prescribed associator order](results/c-loop-minimum/) | Kinyon, Phillips and Vojtěchovský, Conjecture 5.13. A nonflexible C-loop of order 30 has an associator of order six. Lean verifies the even-order construction. The exact minimum is proved in writing. | [✅](lean/CLoopSize.lean) | [Proof](results/c-loop-minimum/PROOF.md) |
 | [Steiner quasigroups from different columns of one van Rees loop](results/van-rees-keys/) | Kinyon and Wanless, Problem 5. An order-81 loop gives two classes even under isotopy, with 27 keys in one class and 54 in the other. | [✅](lean/KeyComparison.lean) | [Proof](results/van-rees-keys/PROOF.md) |
 | [Exponential denominators for group extreme functions](results/cyclic-denominators/) | Köppe and Zhou, §2.6 and Appendix B.1. Maximum denominators grow exponentially. Lean verifies the finite lower bound at residue one. The continuous extension and the facet-height application are written. | [🟡](lean/KZAnswer.lean) | [Proof](results/cyclic-denominators/PROOF.md) |
+| [The complexity of committee stability](results/stability-complexity/) | Scriven and Kohli, first direction on p. 25. For fixed rational 0 < p ≤ r < 1, existence is Σ₂ᴾ-complete, including (½,½). It is polynomial for p > r. At r = 1 it is NP-complete for ½ < p < 1 and polynomial otherwise. With a single omission, the center is polynomial even though checking a specified omission is coNP-complete. | [🟡](lean/StabilityComplexity.lean) | [Proof](results/stability-complexity/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
