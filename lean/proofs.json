@@ -1293,5 +1293,10 @@
   "VoteAnswer": ["RigidVote.not_almost", "RigidVote.grid_cover", "RigidVote.Example", "RigidVote.exact_length", "RigidVote.no_constant"],
   "SpectralExt": ["ExtremalPair.sum_count", "ExtremalPair.maximum_count"],
   "SpectralExtGrowth": ["ExtremalPair.SumBlock", "ExtremalPair.MaximumBlock", "ExtremalPair.sum_block_count", "ExtremalPair.maximum_block_count", "ExtremalPair.simultaneous_gap", "ExtremalPair.unbounded_gaps"],
-  "SpectralExtComparison": ["ExtremalPair.twin_decrease", "ExtremalPair.deletion_cost", "ExtremalPair.maximum_balance", "ExtremalPair.cubic_estimate", "ExtremalPair.maximum_estimates", "ExtremalPair.sum_comparison"]
+  "SpectralExtComparison": ["ExtremalPair.twin_decrease", "ExtremalPair.deletion_cost", "ExtremalPair.maximum_balance", "ExtremalPair.cubic_estimate", "ExtremalPair.maximum_estimates", "ExtremalPair.sum_comparison"],
+  "PairGapPrune": ["PairGap.Independent", "PairGap.choices", "PairGap.mem_choices", "PairGap.Independent.mono", "PairGap.prune", "PairGap.prune_count"],
+  "PairGapPowers": ["PairGap.stability_power"],
+  "PairGapComponents": ["PairGap.Shrink", "PairGap.Shrink.blocks", "PairGap.Shrink.vertices", "PairGap.Shrink.edges", "PairGap.Shrink.weight", "PairGap.Shrink.B", "PairGap.Shrink.m", "PairGap.Shrink.omitted", "PairGap.Shrink.touched", "PairGap.Shrink.special", "PairGap.Shrink.doubles", "PairGap.Shrink.b", "PairGap.Shrink.good", "PairGap.Shrink.eligible", "PairGap.Shrink.overlap", "PairGap.Shrink.NoReturn", "PairGap.Shrink.incidence", "PairGap.Shrink.touch_bound", "PairGap.Shrink.total", "PairGap.Shrink.omitted_touch", "PairGap.Shrink.intact", "PairGap.Shrink.linked", "PairGap.Shrink.single", "PairGap.Shrink.double_bound", "PairGap.Shrink.good_sizes", "PairGap.Shrink.eligible_count", "PairGap.Shrink.component_bound", "PairGap.Shrink.PrivateBinary", "PairGap.Shrink.private_eligible", "PairGap.Shrink.free_eligible"],
+  "PairGapTrajectory": ["PairGap.Shrink.History", "PairGap.Shrink.noReturn_of_history"],
+  "PairGapStability": ["PairGap.Shrink.matchings", "PairGap.Shrink.covered", "PairGap.Shrink.GraphEstimate", "PairGap.Shrink.coverage", "PairGap.Shrink.antichains", "PairGap.Shrink.Chains", "PairGap.Shrink.stability_of_noReturn", "PairGap.Shrink.stability"]
 }
