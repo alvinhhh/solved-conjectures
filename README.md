@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **115** | 96 ✅ · 2 🟢 · 17 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1344 [modules](lean/README.md) · 8020 [declarations](lean/proofs.json) |
+| **116** | 97 ✅ · 2 🟢 · 17 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1356 [modules](lean/README.md) · 8075 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -129,6 +129,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Lazy burning under two triplings of Steiner systems](results/lazy-tripling/) | Non-affine nondegenerate examples grow under direct product in every order $3^{m+1}$ for $m\ge3$. Bose tripling increases the rank only at orders one and three. | [✅](lean/BurnSmall.lean) | [Proof](results/lazy-tripling/PROOF.md) |
 | [Uniform quantization and convex order](results/uniform-convex-order/) | Xu and Berger, Remark 5.13. Only the quadratic exponent preserves convex order. For each other exponent above one the order can reverse strictly at every target size of at least two. | [✅](lean/XuReversal.lean) | [Proof](results/uniform-convex-order/PROOF.md) |
 | [Consistency and positive-seat laminar proportionality](results/laminar-consistency/) | Papasotiropoulos and Schierreich, after Theorem 8. With 66 candidates and 65 seats, consistency is impossible even with positive seat counts throughout the laminar recursion. | [🟡](lean/LaminarConsistency.lean) | [Proof](results/laminar-consistency/PROOF.md) |
+| [The sharp bound for palindromic conjugates](results/theta-conjugates/) | Currie, Maity and Rampersad, §7, and AFTD OP-4089. A nonfixed word has at most three distinct fixed conjugates under an antimorphic involution. Three occur. | [✅](lean/ThetaConjugates.lean) | [Proof](results/theta-conjugates/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
