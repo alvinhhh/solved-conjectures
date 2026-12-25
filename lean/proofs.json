@@ -1464,5 +1464,6 @@
   "PowersLaw": ["PowerLaw.Unimodal", "PowerLaw.modal_cdf", "PowerLaw.cdf_axis", "PowerLaw.axis_law", "PowerLaw.mass_window"],
   "PowersReflect": ["PowerLaw.unimodal_reflect", "PowerLaw.reflect_iff"],
   "PowersAnswer": ["PowerLaw.Good", "PowerLaw.IntervalLC", "PowerLaw.window_law", "PowerLaw.real_power", "PowerLaw.dense_powers_iff", "PowerLaw.all_powers_iff", "PowerLaw.rational_suffices"],
-  "PowersClosed": ["PowerLaw.spectrum", "PowerLaw.closed_spectrum"]
+  "PowersClosed": ["PowerLaw.spectrum", "PowerLaw.closed_spectrum"],
+  "FullLocal": ["FullLocal.Top", "FullLocal.Pref", "FullLocal.Pref.no_return", "FullLocal.Pref.outsider", "FullLocal.opposite", "FullLocal.Top.contained", "FullLocal.Pref.forced", "FullLocal.Pref.favorite", "FullLocal.singleton", "FullLocal.Pref.rank_bound", "FullLocal.Pref.keeps_prefix", "FullLocal.Covers", "FullLocal.transversal", "FullLocal.DataPass", "FullLocal.data_in_set", "FullLocal.critical_iff"]
 }
