@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **113** | 95 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1342 [modules](lean/README.md) · 7979 [declarations](lean/proofs.json) |
+| **114** | 96 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1343 [modules](lean/README.md) · 7999 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -127,6 +127,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The cost of local monotonicity](results/local-monotonicity/) | Freixas and Kurz, Conjecture 1. The least raw Banzhaf weight in a blend with the raw Public Good score is $\max(0,(n-3)/(n-1))$, also for strong weighted games. | [✅](lean/CostAnswer.lean) | [Proof](results/local-monotonicity/PROOF.md) |
 | [Phragmén pricing on party-list ballots](results/party-list-prices/) | Faliszewski et al., after Proposition 5. Four projects with positive delivery costs equal within each party have no pure price equilibrium under any tie order. | [✅](lean/PartyPrices.lean) | [Proof](results/party-list-prices/PROOF.md) |
 | [Lazy burning under two triplings of Steiner systems](results/lazy-tripling/) | Non-affine nondegenerate examples grow under direct product in every order $3^{m+1}$ for $m\ge3$. Bose tripling increases the rank only at orders one and three. | [✅](lean/BurnSmall.lean) | [Proof](results/lazy-tripling/PROOF.md) |
+| [Uniform quantization and convex order](results/uniform-convex-order/) | Xu and Berger, Remark 5.13. Only the quadratic exponent preserves convex order. For each other exponent above one the order can reverse strictly at every target size of at least two. | [✅](lean/XuReversal.lean) | [Proof](results/uniform-convex-order/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
