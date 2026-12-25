@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **139** | 110 ✅ · 2 🟢 · 27 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1438 [modules](lean/README.md) · 8801 [declarations](lean/proofs.json) |
+| **140** | 111 ✅ · 2 🟢 · 27 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1446 [modules](lean/README.md) · 8880 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -153,6 +153,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Partial inner automorphisms on finite chains](results/chain-transformations/) | Araújo et al., three cases of Problem 7.8. Explicit normal forms, multiplication and counts for partial transformations and for partial or total nondecreasing maps. Lean verifies the rank-one representation. | [🟡](lean/ChainAnswer.lean) | [Proof](results/chain-transformations/PROOF.md) |
 | [Stability thresholds for two ordered preference domains](results/stability-threshold/) | Scriven and Kohli, p. 25. For $m>k$, the exact universal condition at fixed electorate size is $\lceil kr\rceil\lfloor n/\lceil np\rceil\rfloor\le k$ on single-peaked profiles, single-crossing profiles and their intersection. | [✅](lean/StableThreshold.lean) | [Proof](results/stability-threshold/PROOF.md) |
 | [Minimum size of a C-loop with a prescribed associator order](results/c-loop-minimum/) | Kinyon, Phillips and Vojtěchovský, Conjecture 5.13. A nonflexible C-loop of order 30 has an associator of order six. Lean verifies the even-order construction. The exact minimum is proved in writing. | [✅](lean/CLoopSize.lean) | [Proof](results/c-loop-minimum/PROOF.md) |
+| [Steiner quasigroups from different columns of one van Rees loop](results/van-rees-keys/) | Kinyon and Wanless, Problem 5. An order-81 loop gives two classes even under isotopy, with 27 keys in one class and 54 in the other. | [✅](lean/KeyComparison.lean) | [Proof](results/van-rees-keys/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
