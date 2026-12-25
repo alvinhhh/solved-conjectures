@@ -1473,5 +1473,11 @@
   "StableShape": ["StableModes.TwoTurns", "StableModes.OnePeak", "StableModes.two_turns", "StableModes.one_peak", "StableModes.increasing"],
   "StableScore": ["StableModes.score", "StableModes.threshold", "StableModes.tiltSlope", "StableModes.slope_tilt", "StableModes.analytic_tilt", "StableModes.slope_negative_iff", "StableModes.score_interval", "StableModes.exceptional", "StableModes.past_threshold", "StableModes.below_tail"],
   "StableAnswer": ["StableModes.back", "StableModes.powerDensity", "StableModes.Bimodal", "StableModes.density_eq", "StableModes.power_bimodal"],
-  "StableLaw": ["StableModes.interval_mass", "StableModes.exceptional_power"]
+  "StableLaw": ["StableModes.interval_mass", "StableModes.exceptional_power"],
+  "BranchTangent": ["BranchOrder.supportLine", "BranchOrder.test", "BranchOrder.tangent_at", "BranchOrder.tangent_under", "BranchOrder.test_agrees", "BranchOrder.support_test", "BranchOrder.test_convex", "BranchOrder.test_cont", "BranchOrder.test_bound"],
+  "BranchLaw": ["BranchOrder.UnitLaw", "BranchOrder.Moment", "BranchOrder.Cx", "BranchOrder.Factor", "BranchOrder.moment_conv", "BranchOrder.unit_conv", "BranchOrder.factor_cx", "BranchOrder.factor_chain"],
+  "BranchMoment": ["BranchOrder.test_integrable", "BranchOrder.cx_moment"],
+  "BranchFrame": ["BranchOrder.Valid", "BranchOrder.Valid.pos", "BranchOrder.Valid.rpos", "BranchOrder.Valid.rlt", "BranchOrder.Segment", "BranchOrder.Frame", "BranchOrder.branch", "BranchOrder.seg_pos", "BranchOrder.seg_neg", "BranchOrder.seg_lt", "BranchOrder.branch_law", "BranchOrder.inc_char", "BranchOrder.branch_char", "BranchOrder.inc_moment", "BranchOrder.branch_moment"],
+  "BranchAnswer": ["BranchOrder.forward", "BranchOrder.edge", "BranchOrder.necessary", "BranchOrder.ordered_iff", "BranchOrder.factor_direction", "BranchOrder.factor_iff"],
+  "BranchPath": ["BranchOrder.arc", "BranchOrder.arc_valid", "BranchOrder.arc_right", "BranchOrder.arc_corners", "BranchOrder.arc_order", "BranchOrder.forced_right"]
 }

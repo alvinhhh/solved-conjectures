@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **145** | 111 ✅ · 2 🟢 · 32 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1475 [modules](lean/README.md) · 9053 [declarations](lean/proofs.json) |
+| **146** | 111 ✅ · 2 🟢 · 33 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1481 [modules](lean/README.md) · 9099 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -159,6 +159,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [When every real power is unimodal](results/unimodal-powers/) | Simon, Remarks 5(b). For a nonconstant positive variable this is equivalent to Simon’s density condition (1.1). The unrestricted product definition gives a different answer. Lean verifies the interval characterization and dense tests. The density argument and realization of closed sets are written. | [🟡](lean/PowersClosed.lean) | [Proof](results/unimodal-powers/PROOF.md) |
 | [Full local stability for ranked committees](results/full-local-stability/) | Aziz, Elkind, Faliszewski, Lackner and Skowron, Definition 3 and the question before §6. Existence is Σ₂ᴾ-complete for strict rankings even when an ordinarily locally stable committee is supplied and k+1 divides the electorate size. | [🟡](lean/FullLocal.lean) | [Proof](results/full-local-stability/PROOF.md) |
 | [Modes of powers of stable ratios](results/stable-powers/) | Simon, p. 3 and the question after (12) in Total positivity in stable semigroups. The exceptional powers have exactly two modes. A score threshold classifies independent ratios and the strictly stable positive branches without shifts. | [🟡](lean/StableLaw.lean) | [Proof](results/stable-powers/PROOF.md) |
+| [Convex order along one-sided stable branches](results/stable-branches/) | Simon, §7, p. 26. An ordered path exists if boundary contact is allowed. At prescribed maximum height H the right half must stay at H and then follow the boundary. A strictly interior descent is impossible. | [🟡](lean/BranchPath.lean) | [Proof](results/stable-branches/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
