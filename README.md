@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **111** | 93 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1334 [modules](lean/README.md) · 7918 [declarations](lean/proofs.json) |
+| **112** | 94 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1335 [modules](lean/README.md) · 7939 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -125,6 +125,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [When a minority can veto without deciding](results/minority-veto/) | Yoshimura, §3.2. The RAT-degree attains its upper bound exactly when every minority ballot list leaves all alternatives possible or fixes the winner. | [✅](lean/TopsListAnswer.lean) | [Proof](results/minority-veto/PROOF.md) |
 | [Optimal search for threshold-stable roommates](results/roommates-search/) | Hegarty, end of §4. Finding an $(n-1)$-stable matching for $2n$ agents takes $\Theta(n^2)$ time on explicit lists, even allowing randomization with bounded error. | [🟡](lean/RoomProbeAdversary.lean) | [Proof](results/roommates-search/PROOF.md) |
 | [The cost of local monotonicity](results/local-monotonicity/) | Freixas and Kurz, Conjecture 1. The least raw Banzhaf weight in a blend with the raw Public Good score is $\max(0,(n-3)/(n-1))$, also for strong weighted games. | [✅](lean/CostAnswer.lean) | [Proof](results/local-monotonicity/PROOF.md) |
+| [Phragmén pricing on party-list ballots](results/party-list-prices/) | Faliszewski et al., after Proposition 5. Four projects with positive delivery costs equal within each party have no pure price equilibrium under any tie order. | [✅](lean/PartyPrices.lean) | [Proof](results/party-list-prices/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
