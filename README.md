@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **150** | 112 ✅ · 2 🟢 · 36 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1492 [modules](lean/README.md) · 9279 [declarations](lean/proofs.json) |
+| **151** | 112 ✅ · 2 🟢 · 37 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1496 [modules](lean/README.md) · 9304 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -164,6 +164,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [When does averaging increase a Lévy law?](results/levy-weights/) | Liu and Mao, p. 22. An exact criterion for stochastic dominance at all times, including infinite variation. The best uniform shift for independent copies is a constant times the entropy gain. | [🟡](lean/LevyDrift.lean) | [Proof](results/levy-weights/PROOF.md) |
 | [Verifying the committee core on restricted domains](results/lex-core/) | Pierczyński–Skowron, Question 2. Verification is polynomial for recursively single-top-crossing strict rankings and coNP-complete for strict rankings with a common favorite, candidate-interval approvals and voter-interval approvals. | [🟡](lean/LexCore.lean) | [Proof](results/lex-core/PROOF.md) |
 | [The colouring game with singletons, triples and larger parts](results/triple-parts/) | Jayasinghe, Open problem 5.1. An exact formula for the game chromatic number of complete multipartite graphs with singleton parts, triples and arbitrary parts of size at least four. | [🟡](lean/PoolAnswer.lean) | [Proof](results/triple-parts/PROOF.md) |
+| [An optimal opening rule for Bob on every complete multipartite graph](results/largest-opening/) | Obszarski, Turowski and Zięba, Open problem 1 in version 2. Strategy (B1′) is optimal. At an empty pool Bob opens a largest part if its size is at least three and a smallest part otherwise. | [🟡](lean/BobExchange.lean) | [Proof](results/largest-opening/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
