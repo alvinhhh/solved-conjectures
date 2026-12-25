@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **134** | 106 ✅ · 2 🟢 · 26 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1427 [modules](lean/README.md) · 8686 [declarations](lean/proofs.json) |
+| **135** | 107 ✅ · 2 🟢 · 26 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1431 [modules](lean/README.md) · 8709 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -148,6 +148,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The maximum permanent at order four](results/order-four-permanent/) | The Klein array gives Taranenko’s exact maximum for arbitrary arrays in odd dimensions, completing [Stone’s even and binary cases](#corrections). Every maximizer is binary. The classification up to relabelling is written. | [✅](lean/FourStability.lean) | [Proof](results/order-four-permanent/PROOF.md) |
 | [Three-homogeneous Latin trades of every binary rank](results/three-homogeneous-trades/) | Cavenagh’s conjecture on p. 338. For every binary rank at least two, a trade and its disjoint mate are both minimal and each requires that rank. | [✅](lean/CavAnswer.lean) | [Proof](results/three-homogeneous-trades/PROOF.md) |
 | [The first grid that rules out a sum of two uniforms](results/lattice-atom-cap/) | Chaudhary and Khandelwal, §7. A finite list gives the exact first rejecting refinement for every grid and law. Lean verifies a sharp family and an atom bound. The general algorithm and worst-case growth are proved in writing. | [🟡](lean/GridAnswer.lean) | [Proof](results/lattice-atom-cap/PROOF.md) |
+| [A refined ray with total support can come from a non-ray](results/refinement-descent/) | Chaudhary and Khandelwal, §7(4). Spreading eleven values twice gives a ray whose coarse potential is not a ray. Both tight graphs have total support. The written proof extends the example to every factor $m\ge2$. | [✅](lean/DescentAnswer.lean) | [Proof](results/refinement-descent/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

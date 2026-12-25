@@ -1425,5 +1425,9 @@
   "GridWeights": ["GridScale.amount", "GridScale.weight_bound", "GridScale.weight_strict"],
   "GridExtend": ["GridScale.diagonal", "GridScale.tail", "GridScale.score", "GridScale.Excludes", "GridScale.block_bound", "GridScale.diagonal_bound", "GridScale.tail_bound", "GridScale.necessary"],
   "GridShift": ["GridScale.reached", "GridScale.shifted", "GridScale.witness", "GridScale.reached_cases", "GridScale.shift_steps", "GridScale.shift_sum_prefix", "GridScale.shift_sum", "GridScale.shift_test"],
-  "GridAnswer": ["GridScale.translate", "GridScale.tail_translate", "GridScale.total_translate", "GridScale.score_translate", "GridScale.steps_mono", "GridScale.translate_steps", "GridScale.shift_zero", "GridScale.shift_larger", "GridScale.translated_test", "GridScale.sufficient", "GridScale.exact_refinement"]
+  "GridAnswer": ["GridScale.translate", "GridScale.tail_translate", "GridScale.total_translate", "GridScale.score_translate", "GridScale.steps_mono", "GridScale.translate_steps", "GridScale.shift_zero", "GridScale.shift_larger", "GridScale.translated_test", "GridScale.sufficient", "GridScale.exact_refinement"],
+  "DescentCore": ["XRayDescent.Tight", "XRayDescent.TotalSupport", "XRayDescent.Compatible", "XRayDescent.Ray", "XRayDescent.Normalized", "XRayDescent.spread", "XRayDescent.linear_compatible", "XRayDescent.IsTable", "XRayDescent.table_iff", "XRayDescent.support_of_paths"],
+  "DescentBase": ["XRayDescent.coarse", "XRayDescent.fine", "XRayDescent.levels", "XRayDescent.fineLevels", "XRayDescent.normalized_coarse", "XRayDescent.normalized_fine", "XRayDescent.coarse_min", "XRayDescent.fine_min", "XRayDescent.coarse_not_ray"],
+  "DescentRay": ["XRayDescent.fine_ray"],
+  "DescentAnswer": ["XRayDescent.fine_total", "XRayDescent.coarse_total", "XRayDescent.counterexample"]
 }
