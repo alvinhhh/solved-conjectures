@@ -1444,5 +1444,14 @@
   "KeyLabels": ["VanReesKey.shift", "VanReesKey.shear", "VanReesKey.liftLabel", "VanReesKey.readLabel", "VanReesKey.label", "VanReesKey.model", "VanReesKey.key_normal", "VanReesKey.model_iso"],
   "KeyLaws": ["VanReesKey.ld", "VanReesKey.rd", "VanReesKey.ld_mul", "VanReesKey.mul_ld", "VanReesKey.rd_mul", "VanReesKey.mul_rd", "VanReesKey.loop_law", "VanReesKey.van_rees", "VanReesKey.key", "VanReesKey.in_rows", "VanReesKey.key_comm", "VanReesKey.key_stein", "VanReesKey.zero_formula", "VanReesKey.zero_row", "VanReesKey.zero_van_rees"],
   "KeyLoop": ["VanReesKey.F", "VanReesKey.Point", "VanReesKey.mul", "VanReesKey.size", "VanReesKey.unit", "VanReesKey.cube", "VanReesKey.left_three", "VanReesKey.right_three", "VanReesKey.left_braid", "VanReesKey.right_braid"],
-  "KeyZero": ["VanReesKey.first", "VanReesKey.first_formula", "VanReesKey.first_braid"]
+  "KeyZero": ["VanReesKey.first", "VanReesKey.first_formula", "VanReesKey.first_braid"],
+  "KZBlocks": ["CyclicGrowth.Ties", "CyclicGrowth.step", "CyclicGrowth.gap", "CyclicGrowth.growth", "CyclicGrowth.small_gap", "CyclicGrowth.Clears", "CyclicGrowth.denominator"],
+  "KZPattern": ["CyclicGrowth.coeff", "CyclicGrowth.cost", "CyclicGrowth.used", "CyclicGrowth.score", "CyclicGrowth.coeff_bounds", "CyclicGrowth.score_le", "CyclicGrowth.minimum"],
+  "KZFace": ["CyclicGrowth.poly", "CyclicGrowth.subadditive_iff", "CyclicGrowth.Retains", "CyclicGrowth.vertex_gap"],
+  "KZExtend": ["CyclicGrowth.Low", "CyclicGrowth.Low.extend"],
+  "KZSites": ["CyclicGrowth.left", "CyclicGrowth.right", "CyclicGrowth.scale", "CyclicGrowth.input", "CyclicGrowth.output", "CyclicGrowth.Word", "CyclicGrowth.scale_pos", "CyclicGrowth.Word.range", "CyclicGrowth.Word.unique", "CyclicGrowth.Word.separate", "CyclicGrowth.Word.bounded", "CyclicGrowth.Word.lift_eq", "CyclicGrowth.Word.inject"],
+  "KZTrial": ["CyclicGrowth.seed", "CyclicGrowth.low_seed", "CyclicGrowth.trial"],
+  "KZMatches": ["CyclicGrowth.Matches", "CyclicGrowth.matches_of_retains", "CyclicGrowth.matches_ties"],
+  "KZRational": ["CyclicGrowth.rational_vertex", "CyclicGrowth.clears_vertex"],
+  "KZAnswer": ["CyclicGrowth.finite_growth"]
 }
