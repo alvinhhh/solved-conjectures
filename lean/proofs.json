@@ -1482,5 +1482,9 @@
   "BranchPath": ["BranchOrder.arc", "BranchOrder.arc_valid", "BranchOrder.arc_right", "BranchOrder.arc_corners", "BranchOrder.arc_order", "BranchOrder.forced_right"],
   "ReesAnswer": ["ReesPlane.LoopLaw", "ReesPlane.AllCubes", "ReesPlane.loop_law", "ReesPlane.all_cubes", "ReesPlane.Subloop", "ReesPlane.Generated", "ReesPlane.Diassociative", "ReesPlane.divisions", "ReesPlane.chart_contains", "ReesPlane.diassociative", "ReesPlane.Moufang", "ReesPlane.failure", "ReesPlane.problem_three"],
   "ReesLines": ["ReesPlane.scale", "ReesPlane.chart", "ReesPlane.chart_add"],
-  "ReesProduct": ["ReesPlane.K", "ReesPlane.Point", "ReesPlane.mul", "ReesPlane.size", "ReesPlane.unit", "ReesPlane.comm", "ReesPlane.neg_mul", "ReesPlane.square", "ReesPlane.cancel", "ReesPlane.balance", "ReesPlane.braid"]
+  "ReesProduct": ["ReesPlane.K", "ReesPlane.Point", "ReesPlane.mul", "ReesPlane.size", "ReesPlane.unit", "ReesPlane.comm", "ReesPlane.neg_mul", "ReesPlane.square", "ReesPlane.cancel", "ReesPlane.balance", "ReesPlane.braid"],
+  "LevyBalance": ["LevyWeights.Mixing", "LevyWeights.Weights", "LevyWeights.entropy", "LevyWeights.intensity", "LevyWeights.Shape", "LevyWeights.Weights.le_one", "LevyWeights.Mixing.image_weights", "LevyWeights.Mixing.convex_sum", "LevyWeights.Mixing.entropy_le", "LevyWeights.Mixing.tails"],
+  "LevyLimit": ["LevyWeights.Shape.diff", "LevyWeights.slope_anti", "LevyWeights.slope_exists", "LevyWeights.Shape.slopes", "LevyWeights.tail_order"],
+  "LevyIntegral": ["LevyWeights.window", "LevyWeights.window_bounds", "LevyWeights.window_limit", "LevyWeights.correction", "LevyWeights.correction_limit"],
+  "LevyDrift": ["LevyWeights.weighted_integrable", "LevyWeights.window_difference", "LevyWeights.correction_difference", "LevyWeights.Mixing.gap_mono", "LevyWeights.Tests", "LevyWeights.Mixing.sharp", "LevyWeights.Mixing.zero_rate"]
 }

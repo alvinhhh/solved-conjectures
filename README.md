@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **147** | 112 ✅ · 2 🟢 · 33 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1484 [modules](lean/README.md) · 9126 [declarations](lean/proofs.json) |
+| **148** | 112 ✅ · 2 🟢 · 34 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1488 [modules](lean/README.md) · 9153 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -161,6 +161,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Modes of powers of stable ratios](results/stable-powers/) | Simon, p. 3 and the question after (12) in Total positivity in stable semigroups. The exceptional powers have exactly two modes. A score threshold classifies independent ratios and the strictly stable positive branches without shifts. | [🟡](lean/StableLaw.lean) | [Proof](results/stable-powers/PROOF.md) |
 | [Convex order along one-sided stable branches](results/stable-branches/) | Simon, §7, p. 26. An ordered path exists if boundary contact is allowed. At prescribed maximum height H the right half must stay at H and then follow the boundary. A strictly interior descent is impossible. | [🟡](lean/BranchPath.lean) | [Proof](results/stable-branches/PROOF.md) |
 | [A diassociative van Rees loop that fails the Moufang identity](results/diassociative-van-rees/) | Kinyon and Wanless, Problem 3. A commutative loop of order 243 has exponent three in every loop isotope and every pair generates a group, yet the Moufang identity fails. | [✅](lean/ReesAnswer.lean) | [Proof](results/diassociative-van-rees/PROOF.md) |
+| [When does averaging increase a Lévy law?](results/levy-weights/) | Liu and Mao, p. 22. An exact criterion for stochastic dominance at all times, including infinite variation. The best uniform shift for independent copies is a constant times the entropy gain. | [🟡](lean/LevyDrift.lean) | [Proof](results/levy-weights/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
