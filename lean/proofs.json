@@ -1275,5 +1275,10 @@
   "GossipParents": ["Gossip.Calls.fed", "Gossip.Calls.Choice", "Gossip.Calls.choose_parents"],
   "GossipPrune": ["Gossip.Calls.Choice.keep_seed", "Gossip.Calls.Choice.certificate"],
   "GossipForest": ["Gossip.Calls.serves", "Gossip.Calls.Forests", "Gossip.Calls.pack", "Gossip.Calls.requests_iff", "Gossip.Calls.terminals_iff"],
-  "GossipAnswer": ["Gossip.single", "Gossip.single_pivot", "Gossip.Calls.shift", "Gossip.Calls.positive_iff", "Gossip.Calls.pair_iff", "Gossip.Calls.terminal_failure"]
+  "GossipAnswer": ["Gossip.single", "Gossip.single_pivot", "Gossip.Calls.shift", "Gossip.Calls.positive_iff", "Gossip.Calls.pair_iff", "Gossip.Calls.terminal_failure"],
+  "BoardModel": ["Blackboard.Tree", "Blackboard.Term", "Blackboard.start", "Blackboard.Machine", "Blackboard.possible", "Blackboard.Recognizable", "Blackboard.System", "Blackboard.Step", "Blackboard.Steps", "Blackboard.Mode", "Blackboard.allowed", "Blackboard.Blocks", "Blackboard.Accept", "Blackboard.exampleSystem", "Blackboard.chain", "Blackboard.input"],
+  "BoardCount": ["Blackboard.work", "Blackboard.count", "Blackboard.one_step", "Blackboard.trace_count", "Blackboard.block_count", "Blackboard.necessary"],
+  "BoardWitness": ["Blackboard.pattern", "Blackboard.valid", "Blackboard.diagonal"],
+  "BoardRec": ["Blackboard.duplicate", "Blackboard.regular_iff"],
+  "BoardAnswer": ["Blackboard.not_recognizable", "Blackboard.TwoComponents", "Blackboard.strict_inclusion", "Blackboard.conjecture_one"]
 }
