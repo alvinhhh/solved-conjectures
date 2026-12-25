@@ -1465,5 +1465,13 @@
   "PowersReflect": ["PowerLaw.unimodal_reflect", "PowerLaw.reflect_iff"],
   "PowersAnswer": ["PowerLaw.Good", "PowerLaw.IntervalLC", "PowerLaw.window_law", "PowerLaw.real_power", "PowerLaw.dense_powers_iff", "PowerLaw.all_powers_iff", "PowerLaw.rational_suffices"],
   "PowersClosed": ["PowerLaw.spectrum", "PowerLaw.closed_spectrum"],
-  "FullLocal": ["FullLocal.Top", "FullLocal.Pref", "FullLocal.Pref.no_return", "FullLocal.Pref.outsider", "FullLocal.opposite", "FullLocal.Top.contained", "FullLocal.Pref.forced", "FullLocal.Pref.favorite", "FullLocal.singleton", "FullLocal.Pref.rank_bound", "FullLocal.Pref.keeps_prefix", "FullLocal.Covers", "FullLocal.transversal", "FullLocal.DataPass", "FullLocal.data_in_set", "FullLocal.critical_iff"]
+  "FullLocal": ["FullLocal.Top", "FullLocal.Pref", "FullLocal.Pref.no_return", "FullLocal.Pref.outsider", "FullLocal.opposite", "FullLocal.Top.contained", "FullLocal.Pref.forced", "FullLocal.Pref.favorite", "FullLocal.singleton", "FullLocal.Pref.rank_bound", "FullLocal.Pref.keeps_prefix", "FullLocal.Covers", "FullLocal.transversal", "FullLocal.DataPass", "FullLocal.data_in_set", "FullLocal.critical_iff"],
+  "StableSeed": ["StableModes.NoMinusPlusMinus", "StableModes.diff", "StableModes.Seed", "StableModes.seed_sign", "StableModes.mix", "StableModes.mix_nonneg", "StableModes.mix_down", "StableModes.mix_cross", "StableModes.mix_seed"],
+  "StableIntegral": ["StableModes.prefix_sign", "StableModes.suffix_sign", "StableModes.reweight"],
+  "StableConvolution": ["StableModes.ray", "StableModes.smooth", "StableModes.integrable_ray", "StableModes.smooth_shift", "StableModes.commute", "StableModes.smooth_sign"],
+  "StableLimit": ["StableModes.Built", "StableModes.built_sign", "StableModes.limit_sign", "StableModes.approx_sign", "StableModes.tilt", "StableModes.tilt_derivative_sign"],
+  "StableShape": ["StableModes.TwoTurns", "StableModes.OnePeak", "StableModes.two_turns", "StableModes.one_peak", "StableModes.increasing"],
+  "StableScore": ["StableModes.score", "StableModes.threshold", "StableModes.tiltSlope", "StableModes.slope_tilt", "StableModes.analytic_tilt", "StableModes.slope_negative_iff", "StableModes.score_interval", "StableModes.exceptional", "StableModes.past_threshold", "StableModes.below_tail"],
+  "StableAnswer": ["StableModes.back", "StableModes.powerDensity", "StableModes.Bimodal", "StableModes.density_eq", "StableModes.power_bimodal"],
+  "StableLaw": ["StableModes.interval_mass", "StableModes.exceptional_power"]
 }

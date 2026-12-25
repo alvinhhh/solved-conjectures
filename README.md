@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **144** | 111 ✅ · 2 🟢 · 31 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1467 [modules](lean/README.md) · 9007 [declarations](lean/proofs.json) |
+| **145** | 111 ✅ · 2 🟢 · 32 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1475 [modules](lean/README.md) · 9053 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -158,6 +158,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The complexity of committee stability](results/stability-complexity/) | Scriven and Kohli, first direction on p. 25. For fixed rational 0 < p ≤ r < 1, existence is Σ₂ᴾ-complete, including (½,½). It is polynomial for p > r. At r = 1 it is NP-complete for ½ < p < 1 and polynomial otherwise. With a single omission, the center is polynomial even though checking a specified omission is coNP-complete. | [🟡](lean/StabilityComplexity.lean) | [Proof](results/stability-complexity/PROOF.md) |
 | [When every real power is unimodal](results/unimodal-powers/) | Simon, Remarks 5(b). For a nonconstant positive variable this is equivalent to Simon’s density condition (1.1). The unrestricted product definition gives a different answer. Lean verifies the interval characterization and dense tests. The density argument and realization of closed sets are written. | [🟡](lean/PowersClosed.lean) | [Proof](results/unimodal-powers/PROOF.md) |
 | [Full local stability for ranked committees](results/full-local-stability/) | Aziz, Elkind, Faliszewski, Lackner and Skowron, Definition 3 and the question before §6. Existence is Σ₂ᴾ-complete for strict rankings even when an ordinarily locally stable committee is supplied and k+1 divides the electorate size. | [🟡](lean/FullLocal.lean) | [Proof](results/full-local-stability/PROOF.md) |
+| [Modes of powers of stable ratios](results/stable-powers/) | Simon, p. 3 and the question after (12) in Total positivity in stable semigroups. The exceptional powers have exactly two modes. A score threshold classifies independent ratios and the strictly stable positive branches without shifts. | [🟡](lean/StableLaw.lean) | [Proof](results/stable-powers/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
