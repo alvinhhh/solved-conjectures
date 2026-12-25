@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **160** | 113 ✅ · 3 🟢 · 44 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1540 [modules](lean/README.md) · 9788 [declarations](lean/proofs.json) |
+| **161** | 113 ✅ · 3 🟢 · 45 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1541 [modules](lean/README.md) · 9793 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -174,6 +174,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Raw voting scores and local monotonicity](results/johnston-deegan-packel/) | Exact Johnston share for every voter cap and a 39-voter counterexample to tightness of the Banzhaf–Shift construction. | [🟡](lean/JohnstonRegion.lean) | [Proof](results/johnston-deegan-packel/PROOF.md) |
 | [Path lengths and removal budgets in Borda drafts](results/borda-budgets/) | The maximum path length is $9n/2+O(1)$. The unrestricted budget has a strictly smaller limsup than the permutation-round constant. | [🟡](lean/DraftGap.lean) | [Proof](results/borda-budgets/PROOF.md) |
 | [Counting folded partitions](results/folded-partitions/) | Finite binomial sums for both fold counts and rational generating functions at fixed Durfee size. | [🟡](lean/FoldSuffix.lean) | [Proof](results/folded-partitions/PROOF.md) |
+| [A strict reversal in Cayley pattern avoidance](results/cayley-reversal/) | The pattern 123123 has fewer avoiders than 111234 at every length from 33,888 onward, even though its maximum is smaller. | [🟡](lean/CayleyReversal.lean) | [Proof](results/cayley-reversal/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
