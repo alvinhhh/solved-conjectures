@@ -1283,5 +1283,12 @@
   "BoardAnswer": ["Blackboard.not_recognizable", "Blackboard.TwoComponents", "Blackboard.strict_inclusion", "Blackboard.conjecture_one"],
   "OctalFacts": ["HeapBudget.fuzzySize", "HeapBudget.comparisonSize", "HeapBudget.HeapFacts", "HeapBudget.fuzzySize_small", "HeapBudget.finiteSplit"],
   "OctalInduction": ["HeapBudget.earlier", "HeapBudget.HeapFacts.upNonneg", "HeapBudget.HeapFacts.earlierNonneg", "HeapBudget.HeapFacts.earlierWin", "HeapBudget.HeapFacts.splitThree", "HeapBudget.HeapFacts.earlierSixPair", "HeapBudget.HeapFacts.orderedPair", "HeapBudget.HeapFacts.large", "HeapBudget.HeapFacts.win", "HeapBudget.HeapFacts.negative", "HeapBudget.HeapFacts.zero_iff", "HeapBudget.HeapFacts.small"],
-  "OctalBudget": ["HeapBudget.indicates", "HeapBudget.Budget", "HeapBudget.Mixed", "HeapBudget.shape", "HeapBudget.weight", "HeapBudget.HeapFacts.shape_budget", "HeapBudget.HeapFacts.member_pos", "HeapBudget.HeapFacts.supports"]
+  "OctalBudget": ["HeapBudget.indicates", "HeapBudget.Budget", "HeapBudget.Mixed", "HeapBudget.shape", "HeapBudget.weight", "HeapBudget.HeapFacts.shape_budget", "HeapBudget.HeapFacts.member_pos", "HeapBudget.HeapFacts.supports"],
+  "VoteGrid": ["RigidVote.row", "RigidVote.col", "RigidVote.card_row", "RigidVote.card_col", "RigidVote.magic"],
+  "VoteWeight": ["RigidVote.mass", "RigidVote.weighted"],
+  "VoteModel": ["RigidVote.Grid", "RigidVote.Panel", "RigidVote.Game", "RigidVote.Weighted", "RigidVote.Least", "RigidVote.MinimalWith", "RigidVote.Cover", "RigidVote.Almost", "RigidVote.Swing", "RigidVote.tally", "RigidVote.Certificate"],
+  "VoteTrade": ["RigidVote.total_mass", "RigidVote.balanced", "RigidVote.row_count", "RigidVote.column_count", "RigidVote.same_weight", "RigidVote.columns_needed"],
+  "VoteMinimal": ["RigidVote.Weighted.least", "RigidVote.Weighted.monotone", "RigidVote.Weighted.minimal"],
+  "VoteLines": ["RigidVote.contest", "RigidVote.Rigid", "RigidVote.row_ne", "RigidVote.col_ne", "RigidVote.column_swing", "RigidVote.rows_and_columns", "RigidVote.shortest"],
+  "VoteAnswer": ["RigidVote.not_almost", "RigidVote.grid_cover", "RigidVote.Example", "RigidVote.exact_length", "RigidVote.no_constant"]
 }
