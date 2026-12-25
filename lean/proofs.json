@@ -1429,5 +1429,6 @@
   "DescentCore": ["XRayDescent.Tight", "XRayDescent.TotalSupport", "XRayDescent.Compatible", "XRayDescent.Ray", "XRayDescent.Normalized", "XRayDescent.spread", "XRayDescent.linear_compatible", "XRayDescent.IsTable", "XRayDescent.table_iff", "XRayDescent.support_of_paths"],
   "DescentBase": ["XRayDescent.coarse", "XRayDescent.fine", "XRayDescent.levels", "XRayDescent.fineLevels", "XRayDescent.normalized_coarse", "XRayDescent.normalized_fine", "XRayDescent.coarse_min", "XRayDescent.fine_min", "XRayDescent.coarse_not_ray"],
   "DescentRay": ["XRayDescent.fine_ray"],
-  "DescentAnswer": ["XRayDescent.fine_total", "XRayDescent.coarse_total", "XRayDescent.counterexample"]
+  "DescentAnswer": ["XRayDescent.fine_total", "XRayDescent.coarse_total", "XRayDescent.counterexample"],
+  "CommitteeLine": ["CommitteeLine.Interval", "CommitteeLine.Between", "CommitteeLine.Adjacent", "CommitteeLine.Path", "CommitteeLine.Perfect", "CommitteeLine.Path.lower", "CommitteeLine.first_exchange", "CommitteeLine.Preserved", "CommitteeLine.perfect_of_preserved", "CommitteeLine.interval_paths", "CommitteeLine.Preserved.both", "CommitteeLine.SinglePeaked", "CommitteeLine.Large", "CommitteeLine.Cover", "CommitteeLine.cover_interval", "CommitteeLine.Stable", "CommitteeLine.PSC", "CommitteeLine.Representation", "CommitteeLine.local_preserved", "CommitteeLine.psc_preserved", "CommitteeLine.representation_preserved", "CommitteeLine.stable_paths", "CommitteeLine.solid_paths", "CommitteeLine.jr_paths", "CommitteeLine.pjr_paths", "CommitteeLine.joint_paths"]
 }
