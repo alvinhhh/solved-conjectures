@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **158** | 113 ✅ · 3 🟢 · 42 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1532 [modules](lean/README.md) · 9656 [declarations](lean/proofs.json) |
+| **159** | 113 ✅ · 3 🟢 · 43 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1533 [modules](lean/README.md) · 9681 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -172,6 +172,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Exchange paths on single-crossing profiles](results/committee-crossing/) | Every pair of locally stable committees on a strict single-crossing profile can be joined by at most $4k$ exchanges preserving local stability. | [🟡](lean/SingleCrossing.lean) | [Proof](results/committee-crossing/PROOF.md) |
 | [Support of coherent-system signatures](results/system-signatures/) | Both support conjectures fail. Six-component examples refute all three assertions. | [🟡](lean/SignatureScore.lean) | [Proof](results/system-signatures/PROOF.md) |
 | [Raw voting scores and local monotonicity](results/johnston-deegan-packel/) | Exact Johnston share for every voter cap and a 39-voter counterexample to tightness of the Banzhaf–Shift construction. | [🟡](lean/JohnstonRegion.lean) | [Proof](results/johnston-deegan-packel/PROOF.md) |
+| [Path lengths and removal budgets in Borda drafts](results/borda-budgets/) | The maximum path length is $9n/2+O(1)$. The unrestricted budget has a strictly smaller limsup than the permutation-round constant. | [🟡](lean/DraftGap.lean) | [Proof](results/borda-budgets/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
