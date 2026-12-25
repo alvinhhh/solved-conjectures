@@ -18,6 +18,8 @@ The two zero increments of $u$ are responsible for the change. The coarse equati
 
 ## Scope and related results
 
+**Attribution added 25 December 2026 UTC.** The coarse potential appears in [Chaudhary and Khandelwal’s discussion of cores](https://arxiv.org/pdf/2610.30058v1#page=14). They observe that removing the first increment of their twelve-site example leaves a non-ray. The step that settles their refinement question is to show that spreading the remaining increments produces a ray with total support.
+
 The authors prove forward preservation for connected rays with total support in [Theorem 4.8](https://arxiv.org/pdf/2610.30058v1#page=16). Their [Proposition 4.10](https://arxiv.org/pdf/2610.30058v1#page=16) gives a sufficient condition for the reverse implication and an example where the finer graph lacks total support. Here the refined graph meets the additional hypothesis of their open question.
 
 [The proof](PROOF.md) gives two further results for arbitrary normalized potentials. An exact dimension formula computes the ray condition from the original tight levels and the authors' graph $\Theta(u)$. A separate component criterion determines total support of the spread. Neither decision depends on the factor once $m\ge2$.

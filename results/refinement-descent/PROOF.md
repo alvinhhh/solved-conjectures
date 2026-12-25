@@ -88,6 +88,8 @@ $$
  u=(0,2,2,4,5,6,7,7,8,9,10).
 $$
 
+The increments are $(2,0,2,1,1,1,0,1,1,1)$. Prepending a zero gives exactly the core in [Chaudhary and Khandelwal, §4.1](https://arxiv.org/pdf/2610.30058v1#page=14), where they already note that deleting this zero gives a non-ray. Prepending one zero and spreading all the increments are different operations. We verify the coarse claim below to exhibit the specific direction lost under spreading.
+
 Here $u(i)=i+\mathbf1_{\{1,3,4,5,6\}}(i)$. The following is the complete table of unordered minimizing pairs. It can be checked by addition. The minimum at sum $s$ is $s+1$ for $s=1,3,5,6,13$ and $s$ otherwise.
 
 | Sum | Pairs | Sum | Pairs |

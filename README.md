@@ -177,6 +177,10 @@ AI systems developed the proofs and performed independent checks. These results 
 
 ## Corrections
 
+**25 December 2026 · [Refinement descent](results/refinement-descent/)**
+
+[Chaudhary and Khandelwal, §4.1](https://arxiv.org/pdf/2610.30058v1#page=14) already identify the coarse potential as a non-ray after deleting one initial increment. We have added that attribution. The answer to §7(4) comes from proving that its spread is a ray with total support.
+
 **25 December 2026 · [The maximum permanent at order four](results/order-four-permanent/)**
 
 We missed [Blake Stone’s earlier proof](https://github.com/blakestone-x/math/blob/8573891beee06893aec9725bae682663aeadb46c/Combinatorics/Taranenko-Order4-Polystochastic-Even-Maximum-20261224/paper.tex) for binary arrays in every dimension and arbitrary arrays in even dimensions. This includes Taranenko’s Conjecture 2 on Latin hypercubes. The open case settled here is the exact maximum over arbitrary arrays in odd dimensions. The proof and Lean statements are unchanged.
