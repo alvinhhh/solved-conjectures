@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **110** | 92 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1329 [modules](lean/README.md) · 7853 [declarations](lean/proofs.json) |
+| **111** | 93 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1334 [modules](lean/README.md) · 7918 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -124,6 +124,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Total cycle isolation exceeds the proposed bound](results/cycle-isolation/) | AFTD OP-4375. The square of a 15-cycle needs four vertices to isolate 6-cycles under the totality condition, exceeding 30/8. | [✅](lean/RingCycleAnswer.lean) | [Proof](results/cycle-isolation/PROOF.md) |
 | [When a minority can veto without deciding](results/minority-veto/) | Yoshimura, §3.2. The RAT-degree attains its upper bound exactly when every minority ballot list leaves all alternatives possible or fixes the winner. | [✅](lean/TopsListAnswer.lean) | [Proof](results/minority-veto/PROOF.md) |
 | [Optimal search for threshold-stable roommates](results/roommates-search/) | Hegarty, end of §4. Finding an $(n-1)$-stable matching for $2n$ agents takes $\Theta(n^2)$ time on explicit lists, even allowing randomization with bounded error. | [🟡](lean/RoomProbeAdversary.lean) | [Proof](results/roommates-search/PROOF.md) |
+| [The cost of local monotonicity](results/local-monotonicity/) | Freixas and Kurz, Conjecture 1. The least raw Banzhaf weight in a blend with the raw Public Good score is $\max(0,(n-3)/(n-1))$, also for strong weighted games. | [✅](lean/CostAnswer.lean) | [Proof](results/local-monotonicity/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
