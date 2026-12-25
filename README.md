@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **108** | 90 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1312 [modules](lean/README.md) · 7717 [declarations](lean/proofs.json) |
+| **109** | 91 ✅ · 2 🟢 · 16 🟡 · 0 ⬜ | 3 ([corrections](#corrections)) | 1316 [modules](lean/README.md) · 7741 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -122,6 +122,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Linear stability for stable pairs](results/rotation-stability/) | Xu, §9. The uncovered men and discarded rotation incidences total at most 20000 times the entropy deficit. The linear coverage rate is sharp. | [🟡](lean/PairGapStability.lean) | [Proof](results/rotation-stability/PROOF.md) |
 | [Minimum order for a clique isolation sequence](results/clique-isolation/) | AFTD OP-2629. The sum of the prescribed entries is the minimum, with or without a zero tail. The minimizing graph is unique up to isomorphism (written). | [✅](lean/IsoCliqueAnswer.lean) | [Proof](results/clique-isolation/PROOF.md) |
 | [Minimum spread under the doubling rule](results/doubling-spread/) | Freudenberg and Schürenberg, §6. For at least three fields, failure of fairness after division by the initial gcd forces and permits spread exactly twice that gcd. | [🟡](lean/CupSpreadOriginal.lean) | [Proof](results/doubling-spread/PROOF.md) |
+| [Total cycle isolation exceeds the proposed bound](results/cycle-isolation/) | AFTD OP-4375. The square of a 15-cycle needs four vertices to isolate 6-cycles under the totality condition, exceeding 30/8. | [✅](lean/RingCycleAnswer.lean) | [Proof](results/cycle-isolation/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
