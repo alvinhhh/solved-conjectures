@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **163** | 113 ✅ · 3 🟢 · 47 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1543 [modules](lean/README.md) · 9810 [declarations](lean/proofs.json) |
+| **164** | 113 ✅ · 3 🟢 · 48 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1550 [modules](lean/README.md) · 9913 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -177,6 +177,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [A strict reversal in Cayley pattern avoidance](results/cayley-reversal/) | The pattern 123123 has fewer avoiders than 111234 at every length from 33,888 onward, even though its maximum is smaller. | [🟡](lean/CayleyReversal.lean) | [Proof](results/cayley-reversal/PROOF.md) |
 | [Partial swaps of two qutrits](results/partial-swap/) | An exact pair of three-dimensional states has increasing output mutual information at the midpoint. | [🟡](lean/SwapSign.lean) | [Proof](results/partial-swap/PROOF.md) |
 | [Crossing sharp power-mean bounds](results/yang-contact/) | Yang’s proposed decrease fails at (64, 1). Any two admissible orders give upper bounds crossing exactly once. | [🟡](lean/YangContact.lean) | [Proof](results/yang-contact/PROOF.md) |
+| [Co-chordal covers of Hamming distance graphs](results/cube-covers/) | Selvaraja’s lower bound is strict. At least $2^r+1$ pieces are needed for every integer $r\ge2$ and $n\ge r+3$. | [🟡](lean/CubeLayerCount.lean) | [Proof](results/cube-covers/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
