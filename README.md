@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **180** | 120 ✅ · 3 🟢 · 57 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1613 [modules](lean/README.md) · 10922 [declarations](lean/proofs.json) |
+| **181** | 120 ✅ · 3 🟢 · 58 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1616 [modules](lean/README.md) · 10955 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -194,6 +194,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Uniqueness for the projective 600-cell](results/pframe/) | For $8<p<10$ the uniform distribution on the 60 lines of the 600-cell uniquely minimizes projective frame energy up to isometry. | [🟡](lean/PFrameHermite.lean) | [Proof](results/pframe/PROOF.md) |
 | [Exact zero-sum subset selection](results/euclidean-subsets/) | Exact for all $k$ in dimensions three and four, for $k=4$ in every dimension $n\ge3$, and eventually for every fixed $n\ge3$. | [🟡](lean/EuclidLower.lean) | [Proof](results/euclidean-subsets/PROOF.md) |
 | [Gated Howard iteration with action-dependent discounts](results/aggregate-gating/) | The aggregate cycle gate gives a polynomial bound on policy updates even when the actions have different discounts. | [✅](lean/GatedPolicy.lean) | [Proof](results/aggregate-gating/PROOF.md) |
+| [Complete mappings of finite semigroups](results/rees-zero-criterion/) | A cycle criterion solves the Rees zero-matrix case. Existence is decidable in polynomial time from the full Cayley table. | [🟡](lean/ZeroCertificate.lean) | [Proof](results/rees-zero-criterion/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
