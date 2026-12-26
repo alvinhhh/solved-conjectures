@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **185** | 122 ✅ · 3 🟢 · 60 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1630 [modules](lean/README.md) · 11197 [declarations](lean/proofs.json) |
+| **186** | 122 ✅ · 3 🟢 · 61 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1631 [modules](lean/README.md) · 11208 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -199,6 +199,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Equilibria in project submission games](results/submission-games/) | Equilibrium existence is $\Sigma_2^p$-complete for three budgeting rules. Party-list Phragmén needs only two voters for hardness. Its one-voter problem is $\Delta_2^p$-complete. | [🟡](lean/KeySubmission.lean) | [Proof](results/submission-games/PROOF.md) |
 | [Correlation gap under nonnegative pairwise covariances](results/positive-gap/) | For every nonnegative increasing set function the sharp gap is $4/3$, even with nonnegative correlations required between all pairs of inclusion events. | [✅](lean/GapOptima.lean) | [Proof](results/positive-gap/PROOF.md) |
 | [Constructing complete mappings of matrix monoids](results/matrix-complete-mappings/) | Explicit output-polynomial constructions cover all proper principal factors and all full linear monoids that have a complete mapping. | [🟡](lean/MatrixMatched.lean) | [Proof](results/matrix-complete-mappings/PROOF.md) |
+| [Vertex-transitive completions of oriented graphs](results/transitive-completion/) | The worst minimum host order for a connected oriented graph on $k$ vertices is $(1+o(1))k^2$, both for ordinary and induced containment. | [🟡](lean/VtOrbitalCount.lean) | [Proof](results/transitive-completion/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
