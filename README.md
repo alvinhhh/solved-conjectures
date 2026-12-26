@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **175** | 118 ✅ · 3 🟢 · 54 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1597 [modules](lean/README.md) · 10469 [declarations](lean/proofs.json) |
+| **176** | 119 ✅ · 3 🟢 · 54 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1601 [modules](lean/README.md) · 10495 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -189,6 +189,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Adversarial last-success games](results/turn-game/) | Both implications of the proposed passing rule fail on stationary three-trial Markov chains with strictly positive transitions. | [✅](lean/TurnGame.lean) | [Proof](results/turn-game/PROOF.md) |
 | [Width of configurations of chains](results/chain-width/) | The width is polynomially bounded. It lies between $\Omega(k\log k)$ and $O(k^2\log^2 k)$. | [🟡](lean/ChainSweep.lean) | [Proof](results/chain-width/PROOF.md) |
 | [Binary-utility equal shares with one voter](results/binary-shares/) | A pure equilibrium can fail for party lists under either submission rule, even with one voter and four projects. | [✅](lean/BinaryShares.lean) | [Proof](results/binary-shares/PROOF.md) |
+| [Three two-leaf stars and a triangle](results/star-ramsey/) | At Ramsey order nine, 28 edges suffice instead of the conjectured 30. The written generalization also gives infinitely many examples with distinct star sizes. | [✅](lean/StarRamsey.lean) | [Proof](results/star-ramsey/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
