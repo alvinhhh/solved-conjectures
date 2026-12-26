@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **179** | 119 ✅ · 3 🟢 · 57 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1608 [modules](lean/README.md) · 10779 [declarations](lean/proofs.json) |
+| **180** | 120 ✅ · 3 🟢 · 57 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1613 [modules](lean/README.md) · 10922 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -193,6 +193,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Wojda’s digraph packing bound](results/digraph-packing/) | For every $n\ge 2m\ge4$, the least size of a digraph that can obstruct packing at first size $n-m$ is $2n-\lfloor n/m\rfloor$. | [🟡](lean/ArcRepair.lean) | [Proof](results/digraph-packing/PROOF.md) |
 | [Uniqueness for the projective 600-cell](results/pframe/) | For $8<p<10$ the uniform distribution on the 60 lines of the 600-cell uniquely minimizes projective frame energy up to isometry. | [🟡](lean/PFrameHermite.lean) | [Proof](results/pframe/PROOF.md) |
 | [Exact zero-sum subset selection](results/euclidean-subsets/) | Exact for all $k$ in dimensions three and four, for $k=4$ in every dimension $n\ge3$, and eventually for every fixed $n\ge3$. | [🟡](lean/EuclidLower.lean) | [Proof](results/euclidean-subsets/PROOF.md) |
+| [Gated Howard iteration with action-dependent discounts](results/aggregate-gating/) | The aggregate cycle gate gives a polynomial bound on policy updates even when the actions have different discounts. | [✅](lean/GatedPolicy.lean) | [Proof](results/aggregate-gating/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
