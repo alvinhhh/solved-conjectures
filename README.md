@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **176** | 119 ✅ · 3 🟢 · 54 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1601 [modules](lean/README.md) · 10495 [declarations](lean/proofs.json) |
+| **177** | 119 ✅ · 3 🟢 · 55 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1604 [modules](lean/README.md) · 10573 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -190,6 +190,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Width of configurations of chains](results/chain-width/) | The width is polynomially bounded. It lies between $\Omega(k\log k)$ and $O(k^2\log^2 k)$. | [🟡](lean/ChainSweep.lean) | [Proof](results/chain-width/PROOF.md) |
 | [Binary-utility equal shares with one voter](results/binary-shares/) | A pure equilibrium can fail for party lists under either submission rule, even with one voter and four projects. | [✅](lean/BinaryShares.lean) | [Proof](results/binary-shares/PROOF.md) |
 | [Three two-leaf stars and a triangle](results/star-ramsey/) | At Ramsey order nine, 28 edges suffice instead of the conjectured 30. The written generalization also gives infinitely many examples with distinct star sizes. | [✅](lean/StarRamsey.lean) | [Proof](results/star-ramsey/PROOF.md) |
+| [Wojda’s digraph packing bound](results/digraph-packing/) | For every $n\ge 2m\ge4$, the least size of a digraph that can obstruct packing at first size $n-m$ is $2n-\lfloor n/m\rfloor$. | [🟡](lean/ArcRepair.lean) | [Proof](results/digraph-packing/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
