@@ -1,4 +1,4 @@
-# Eventual exact values for zero-sum subset selection in Euclidean space
+# Exact values for zero-sum subset selection in Euclidean space
 
 Let $n\ge3$, $p=n+1$, $r=\lfloor p/2\rfloor$, $Q=\{r,p-r\}$, and put
 
@@ -8,11 +8,13 @@ $$
 
 For a finite indexed family $F$ of $m\ge k$ vectors in the closed Euclidean unit ball in $\mathbb R^n$ with sum zero, let $M_k(F)$ be the minimum squared norm of a sum of $k$ distinct indices. Write $T(k)^2=\sup_F M_k(F)$, allowing all lengths $m\ge k$ and all repetitions.
 
-[Pinasco, §4 and §5](https://arxiv.org/pdf/2611.39059v1#page=8) gives $T(k)^2=R(p,k)$ for $1\le k\le r$ and $T(k)^2=L$ when $k\bmod p\in Q$. For the remaining cardinalities, [§7](https://arxiv.org/pdf/2611.39059v1#page=11) asks whether the supremum is strictly below $L$ and what its value is. We determine the exact values for all sufficiently large $k$ in each fixed dimension and describe all families attaining them.
+[Pinasco, §4 and §5](https://arxiv.org/pdf/2611.39059v1#page=8) gives $T(k)^2=R(p,k)$ for $1\le k\le r$ and $T(k)^2=L$ when $k\bmod p\in Q$. For the remaining cardinalities, [§7](https://arxiv.org/pdf/2611.39059v1#page=11) asks whether the supremum is strictly below $L$ and what its value is. We determine the value for every $n\ge3$ and every positive $k$. We also classify all attaining families for sufficiently large $k$ in each fixed dimension.
+
+**All cardinalities.** For $1\le k\le r$ use $R(p,k)$ as above. For $(n,k)=(3,3)$ the squared value is $1$. For $(n,k)=(4,3)$ the central residue rule gives $3/2$. For every remaining pair use (1) below. The [uniform upper bound](UNIFORM.md) proves (1) for $p\ge6$ and $k\ge\max(4,\lceil p/2\rceil)$. Its finite range uses exact rational calculations. The matching examples in §1 are valid throughout this range. For $p=4,5$ and $k\ge4$, substituting the possible remainders in (1) gives the formulas in the two chapters below.
 
 The [dimension-three](THREE.md) and [dimension-four](FOUR.md) chapters give the value for every positive $k$ in those dimensions. The [four-index chapter](FOUR-SUBSETS.md) gives all values, maximizing families and possible attaining lengths for $k=4$ and $n\ge3$.
 
-**Theorem.** For each fixed $n\ge3$ and all sufficiently large integers $k$, define, for $q\in Q$,
+**Value formula.** For $n\ge3$ and $k\ge\max(4,\lceil p/2\rceil)$ define, for $q\in Q$,
 
 $$
 a_q=\lfloor (k-q)/p\rfloor,\qquad j_q=k-q-pa_q,
@@ -27,7 +29,7 @@ $$
 \tag{1}
 $$
 
-For every maximizing $q$, there exists an attaining family of length $(p-2)k+2q-p$. Other lengths are possible, as described in §4.
+For every maximizing $q$, there exists an attaining family of length $(p-2)k+2q-p$. For sufficiently large $k$ in each fixed dimension, §4 describes all possibilities.
 
 Along any residue class $k\equiv h\pmod p$,
 
@@ -40,7 +42,7 @@ $$
 
 Here the remainder belongs to $\{0,\ldots,p-1\}$. The limit is positive precisely off the central classes $Q$. In fact the error in replacing the scaled difference by its limit is $O_n(1/k)$ by (1).
 
-[Computing a sufficient threshold](EFFECTIVE.md) gives a terminating procedure for (1). No numerical cutoff is given here. [Dimension three](THREE.md) treats every positive integer $k$ in that dimension.
+Sections 2–4 give a second argument for sufficiently large $k$ at fixed $n$, including the classification. [Computing a sufficient threshold](EFFECTIVE.md) makes the value part of that argument effective. [Dimension three](THREE.md) treats every positive integer $k$ in that dimension.
 
 ## 1. Equalizing the sums of a prescribed type
 
@@ -97,7 +99,7 @@ $$
 
 Every integer $y_i$ has $y_i(y_i-1)\ge0$. Exactly the binary choices $y$ give equality. The family with $D\theta_i=(p-2)b_i+q-1\ge b_i+1$ copies of $v_i$ sums to zero and allows every binary choice, giving minimum $B(b,q)$.
 
-For fixed $k,q$, the value $B$ decreases strictly with $H$ since $2\le q\le p-2$. Strict convexity of $1/d$ gives the minimum $H$ when the $b_i$ differ by at most one. Indeed, moving a unit from a larger count to a smaller count differing by at least two strictly lowers the sum of reciprocals while keeping $d_i>0$. For balanced counts, $j_q$ values of $d_i$ equal $c_q-2$ and the others equal $c_q$. For sufficiently large $k$ we have $c_q>2$ and
+For fixed $k,q$, the value $B$ decreases strictly with $H$ since $2\le q\le p-2$. Strict convexity of $1/d$ gives the minimum $H$ when the $b_i$ differ by at most one. Indeed, moving a unit from a larger count to a smaller count differing by at least two strictly lowers the sum of reciprocals while keeping $d_i>0$. For balanced counts, $j_q$ values of $d_i$ equal $c_q-2$ and the others equal $c_q$. In the range of (1), $c_q>2$ since $a_q=0$ gives $k-1\ge3$ and $a_q\ge1$ gives $(p-2)a_q+q+j_q-1\ge3$. Hence
 
 $$
 H-p^2=\sum_{i<j}\frac{(d_i-d_j)^2}{d_i d_j}
@@ -275,4 +277,4 @@ As $s_y\to u_Y$ for finitely many $Y$, the error in each inner product is at mos
 
 In [*Uniform strict gaps for fixed-cardinality zero-sum subset sums*, DOI 10.5281/zenodo.24914319](https://api.datacite.org/dois/10.5281/zenodo.24914319), Zixuan He reports strictness for every noncentral $k$ in dimension $n\ge3$. The preserved abstract describes the limit superior over family lengths at fixed $n,k$ as a compact maximum over $n+1$ weighted points. It also describes a return to distinct indices for long families and arbitrary-accuracy bounds of width $3k\varepsilon$ by combining this estimate with finitely many shorter lengths. This account is limited to the abstract. We make no claim of priority for strictness or approximation.
 
-Equation (1) concerns exact values as $k$ varies with $n$ fixed. Equation (2) and the classification in §4 are further conclusions. The argument gives no uniform threshold in growing dimension and leaves some smaller noncentral cardinalities in dimensions $n\ge5$ unsettled. The classification in [dimension four](FOUR.md) holds for every $k\ge4$.
+Equation (1) concerns exact values as $k$ varies with $n$ fixed. Equation (2) and the classification in §4 are further conclusions. The [uniform proof](UNIFORM.md) removes the threshold for the values in (1). The classification argument here still needs $k$ sufficiently large in each fixed dimension. The classification in [dimension four](FOUR.md) holds for every $k\ge4$.

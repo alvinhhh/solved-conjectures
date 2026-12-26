@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **186** | 122 ✅ · 3 🟢 · 61 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1631 [modules](lean/README.md) · 11208 [declarations](lean/proofs.json) |
+| **186** | 122 ✅ · 4 🟢 · 60 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1631 [modules](lean/README.md) · 11208 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -192,7 +192,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Three two-leaf stars and a triangle](results/star-ramsey/) | At Ramsey order nine, 28 edges suffice instead of the conjectured 30. The written generalization also gives infinitely many examples with distinct star sizes. | [✅](lean/StarRamsey.lean) | [Proof](results/star-ramsey/PROOF.md) |
 | [Wojda’s digraph packing bound](results/digraph-packing/) | For every $n\ge 2m\ge4$, the least size of a digraph that can obstruct packing at first size $n-m$ is $2n-\lfloor n/m\rfloor$. | [🟡](lean/ArcRepair.lean) | [Proof](results/digraph-packing/PROOF.md) |
 | [Uniqueness for the projective 600-cell](results/pframe/) | For $8<p<10$ the uniform distribution on the 60 lines of the 600-cell uniquely minimizes projective frame energy up to isometry. | [🟡](lean/PFrameHermite.lean) | [Proof](results/pframe/PROOF.md) |
-| [Exact zero-sum subset selection](results/euclidean-subsets/) | Exact for all $k$ in dimensions three and four, for $k=4$ in every dimension $n\ge3$, and eventually for every fixed $n\ge3$. | [🟡](lean/EuclidLower.lean) | [Proof](results/euclidean-subsets/PROOF.md) |
+| [Exact zero-sum subset selection](results/euclidean-subsets/) | The sharp Euclidean bound is determined for every dimension $n\ge3$ and every subset size $k\ge1$. Maximizers are classified for large $k$ at fixed dimension. | [🟢](lean/EuclidLower.lean) | [Proof](results/euclidean-subsets/PROOF.md) |
 | [Gated Howard iteration with action-dependent discounts](results/aggregate-gating/) | The aggregate cycle gate gives a polynomial bound on policy updates even when the actions have different discounts. | [✅](lean/GatedPolicy.lean) | [Proof](results/aggregate-gating/PROOF.md) |
 | [Complete mappings of finite semigroups](results/rees-zero-criterion/) | A cycle criterion solves the Rees zero-matrix case. Existence is decidable in polynomial time from the full Cayley table. | [🟡](lean/ZeroCertificate.lean) | [Proof](results/rees-zero-criterion/PROOF.md) |
 | [Neutral rules for proportional committees](results/neutral-committees/) | No anonymous neutral rule can always select rank-PJR+ committees connected by single swaps, even allowing rank-JR throughout. | [✅](lean/NeutralRule.lean) | [Proof](results/neutral-committees/PROOF.md) |
