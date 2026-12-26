@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **173** | 117 ✅ · 3 🟢 · 53 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1585 [modules](lean/README.md) · 10301 [declarations](lean/proofs.json) |
+| **174** | 117 ✅ · 3 🟢 · 54 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1596 [modules](lean/README.md) · 10439 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -187,6 +187,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Minimum-sum representations of weighted games](results/minimum-sum-voting/) | Five types allow arbitrarily many optimal representations. Even a unique minimum-sum representation need not be componentwise least. | [🟡](lean/RepFive.lean) | [Proof](results/minimum-sum-voting/PROOF.md) |
 | [Resolutions of Rees matrix tables](results/rees-resolutions/) | A finite Rees matrix table over a group admits a partition into transversals exactly when it has a transversal. | [🟡](lean/ReesKernel.lean) | [Proof](results/rees-resolutions/PROOF.md) |
 | [Adversarial last-success games](results/turn-game/) | Both implications of the proposed passing rule fail on stationary three-trial Markov chains with strictly positive transitions. | [✅](lean/TurnGame.lean) | [Proof](results/turn-game/PROOF.md) |
+| [Width of configurations of chains](results/chain-width/) | The width is polynomially bounded. It lies between $\Omega(k\log k)$ and $O(k^2\log^2 k)$. | [🟡](lean/ChainSweep.lean) | [Proof](results/chain-width/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
