@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **167** | 114 ✅ · 3 🟢 · 50 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1567 [modules](lean/README.md) · 10082 [declarations](lean/proofs.json) |
+| **168** | 115 ✅ · 3 🟢 · 50 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1575 [modules](lean/README.md) · 10181 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -181,6 +181,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [The weakened Gallai–Ramsey number of a six-clique](results/gallai-six/) | For $t\ge2$ colours, the threshold is $5^{t/2}+1$ for even $t$ and $2\cdot5^{(t-1)/2}+t-1$ for odd $t$. This proves the formula attributed to Wang and Zhang. | [🟡](lean/SixGallaiSharp.lean) | [Proof](results/gallai-six/PROOF.md) |
 | [Priority orders for queues with abandonment](results/queue-priority/) | Four inequalities per pair suffice for every backlog. Even when every two-class restriction is optimal, the first failure can occur at any prescribed size from seven onwards. | [🟡](lean/QueueSolution.lean) | [Proof](results/queue-priority/PROOF.md) |
 | [Four pinned entries in a Latin square of order twenty](results/pinned-entries/) | Four cells lie in every transversal of an order-20 square with a transversal, exceeding the proposed benchmark of three. The written extensions give at least $\lfloor n/4\rfloor-2$ pins for every even $n\ge16$. | [✅](lean/PinnedTwenty.lean) | [Proof](results/pinned-entries/PROOF.md) |
+| [Comparisons in frustrated parking functions](results/frustrated-parking/) | An exact recurrence gives the joint distribution of ascents, descents and plateaus in the preference word at every length, answering Question 4.2 of Hallam, Molebash and Porter. | [✅](lean/FrustratedAnswer.lean) | [Proof](results/frustrated-parking/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
