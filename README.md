@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **183** | 121 ✅ · 3 🟢 · 59 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1620 [modules](lean/README.md) · 11127 [declarations](lean/proofs.json) |
+| **184** | 122 ✅ · 3 🟢 · 59 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1627 [modules](lean/README.md) · 11176 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -197,6 +197,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Complete mappings of finite semigroups](results/rees-zero-criterion/) | A cycle criterion solves the Rees zero-matrix case. Existence is decidable in polynomial time from the full Cayley table. | [🟡](lean/ZeroCertificate.lean) | [Proof](results/rees-zero-criterion/PROOF.md) |
 | [Neutral rules for proportional committees](results/neutral-committees/) | No anonymous neutral rule can always select rank-PJR+ committees connected by single swaps, even allowing rank-JR throughout. | [✅](lean/NeutralRule.lean) | [Proof](results/neutral-committees/PROOF.md) |
 | [Equilibria in project submission games](results/submission-games/) | Equilibrium existence is $\Sigma_2^p$-complete for three budgeting rules. Party-list Phragmén needs only two voters for hardness. Its one-voter problem is $\Delta_2^p$-complete. | [🟡](lean/KeySubmission.lean) | [Proof](results/submission-games/PROOF.md) |
+| [Correlation gap under nonnegative pairwise covariances](results/positive-gap/) | For every nonnegative increasing set function the sharp gap is $4/3$, even with nonnegative correlations required between all pairs of inclusion events. | [✅](lean/GapOptima.lean) | [Proof](results/positive-gap/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
