@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **171** | 116 ✅ · 3 🟢 · 52 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1581 [modules](lean/README.md) · 10235 [declarations](lean/proofs.json) |
+| **172** | 116 ✅ · 3 🟢 · 53 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1584 [modules](lean/README.md) · 10279 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -185,6 +185,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Log-concavity of graded hook Specht dimensions](results/graded-hooks/) | For every hook and every integer $e\ge3$, the graded dimension has log-concave coefficients with no internal zeros. | [🟡](lean/HookMean.lean) | [Proof](results/graded-hooks/PROOF.md) |
 | [Suzuki’s complex induction problem](results/suzuki-induction/) | No. For every $d>1$, a full-support critical pair of order three has zero second derivative in every admissible direction. | [✅](lean/SuzukiMatrix.lean) | [Proof](results/suzuki-induction/PROOF.md) |
 | [Minimum-sum representations of weighted games](results/minimum-sum-voting/) | Five types allow arbitrarily many optimal representations. Even a unique minimum-sum representation need not be componentwise least. | [🟡](lean/RepFive.lean) | [Proof](results/minimum-sum-voting/PROOF.md) |
+| [Resolutions of Rees matrix tables](results/rees-resolutions/) | A finite Rees matrix table over a group admits a partition into transversals exactly when it has a transversal. | [🟡](lean/ReesKernel.lean) | [Proof](results/rees-resolutions/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
