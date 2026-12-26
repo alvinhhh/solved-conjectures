@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **168** | 115 ✅ · 3 🟢 · 50 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1575 [modules](lean/README.md) · 10181 [declarations](lean/proofs.json) |
+| **169** | 115 ✅ · 3 🟢 · 51 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1577 [modules](lean/README.md) · 10193 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -182,6 +182,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Priority orders for queues with abandonment](results/queue-priority/) | Four inequalities per pair suffice for every backlog. Even when every two-class restriction is optimal, the first failure can occur at any prescribed size from seven onwards. | [🟡](lean/QueueSolution.lean) | [Proof](results/queue-priority/PROOF.md) |
 | [Four pinned entries in a Latin square of order twenty](results/pinned-entries/) | Four cells lie in every transversal of an order-20 square with a transversal, exceeding the proposed benchmark of three. The written extensions give at least $\lfloor n/4\rfloor-2$ pins for every even $n\ge16$. | [✅](lean/PinnedTwenty.lean) | [Proof](results/pinned-entries/PROOF.md) |
 | [Comparisons in frustrated parking functions](results/frustrated-parking/) | An exact recurrence gives the joint distribution of ascents, descents and plateaus in the preference word at every length, answering Question 4.2 of Hallam, Molebash and Porter. | [✅](lean/FrustratedAnswer.lean) | [Proof](results/frustrated-parking/PROOF.md) |
+| [Log-concavity of graded hook Specht dimensions](results/graded-hooks/) | For every hook and every integer $e\ge3$, the graded dimension has log-concave coefficients with no internal zeros. | [🟡](lean/HookMean.lean) | [Proof](results/graded-hooks/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
