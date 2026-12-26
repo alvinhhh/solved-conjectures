@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **166** | 113 ✅ · 3 🟢 · 50 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1565 [modules](lean/README.md) · 10074 [declarations](lean/proofs.json) |
+| **167** | 114 ✅ · 3 🟢 · 50 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1567 [modules](lean/README.md) · 10082 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -180,6 +180,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Co-chordal covers of Hamming distance graphs](results/cube-covers/) | Selvaraja’s lower bound is strict. At least $2^r+1$ pieces are needed for every integer $r\ge2$ and $n\ge r+3$. | [🟡](lean/CubeLayerCount.lean) | [Proof](results/cube-covers/PROOF.md) |
 | [The weakened Gallai–Ramsey number of a six-clique](results/gallai-six/) | For $t\ge2$ colours, the threshold is $5^{t/2}+1$ for even $t$ and $2\cdot5^{(t-1)/2}+t-1$ for odd $t$. This proves the formula attributed to Wang and Zhang. | [🟡](lean/SixGallaiSharp.lean) | [Proof](results/gallai-six/PROOF.md) |
 | [Priority orders for queues with abandonment](results/queue-priority/) | Four inequalities per pair suffice for every backlog. Even when every two-class restriction is optimal, the first failure can occur at any prescribed size from seven onwards. | [🟡](lean/QueueSolution.lean) | [Proof](results/queue-priority/PROOF.md) |
+| [Four pinned entries in a Latin square of order twenty](results/pinned-entries/) | Four cells lie in every transversal of an order-20 square with a transversal, exceeding the proposed benchmark of three. The written extensions give at least $\lfloor n/4\rfloor-2$ pins for every even $n\ge16$. | [✅](lean/PinnedTwenty.lean) | [Proof](results/pinned-entries/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

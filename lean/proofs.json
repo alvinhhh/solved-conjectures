@@ -1563,5 +1563,7 @@
   "QueueBellman": ["QueuePriority.minimum", "QueuePriority.extra_race", "QueuePriority.add_job", "QueuePriority.loss_race", "QueuePriority.loss_nonneg", "QueuePriority.Data", "QueuePriority.G", "QueuePriority.Bellman", "QueuePriority.extra", "QueuePriority.loss"],
   "QueueCompare": ["QueuePriority.gap_bound", "QueuePriority.bridge_race", "QueuePriority.compare_actions", "QueuePriority.priority", "QueuePriority.gap", "QueuePriority.bridge", "QueuePriority.ordered"],
   "QueueSolution": ["QueuePriority.best_at", "QueuePriority.best_ge", "QueuePriority.best_eq", "QueuePriority.action_step", "QueuePriority.action_race", "QueuePriority.solution", "QueuePriority.first_optimal", "QueuePriority.best", "QueuePriority.step", "QueuePriority.layer", "QueuePriority.action"],
-  "QueueTest": ["QueuePriority.vertex_bound", "QueuePriority.offset_race", "QueuePriority.offset_bounds", "QueuePriority.slack", "QueuePriority.passes", "QueuePriority.offset"]
+  "QueueTest": ["QueuePriority.vertex_bound", "QueuePriority.offset_race", "QueuePriority.offset_bounds", "QueuePriority.slack", "QueuePriority.passes", "QueuePriority.offset"],
+  "PinnedCore": ["LatinPin.latin_of_inverses", "LatinPin.transversal_of_inverses", "LatinPin.row_maximum"],
+  "PinnedTwenty": ["LatinPin.twenty_latin", "LatinPin.twenty_transversal", "LatinPin.twenty_zero", "LatinPin.twenty_pinned", "LatinPin.more_than_sixth"]
 }
