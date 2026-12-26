@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **170** | 116 ✅ · 3 🟢 · 51 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1578 [modules](lean/README.md) · 10223 [declarations](lean/proofs.json) |
+| **171** | 116 ✅ · 3 🟢 · 52 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1581 [modules](lean/README.md) · 10235 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -184,6 +184,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Comparisons in frustrated parking functions](results/frustrated-parking/) | An exact recurrence gives the joint distribution of ascents, descents and plateaus in the preference word at every length, answering Question 4.2 of Hallam, Molebash and Porter. | [✅](lean/FrustratedAnswer.lean) | [Proof](results/frustrated-parking/PROOF.md) |
 | [Log-concavity of graded hook Specht dimensions](results/graded-hooks/) | For every hook and every integer $e\ge3$, the graded dimension has log-concave coefficients with no internal zeros. | [🟡](lean/HookMean.lean) | [Proof](results/graded-hooks/PROOF.md) |
 | [Suzuki’s complex induction problem](results/suzuki-induction/) | No. For every $d>1$, a full-support critical pair of order three has zero second derivative in every admissible direction. | [✅](lean/SuzukiMatrix.lean) | [Proof](results/suzuki-induction/PROOF.md) |
+| [Minimum-sum representations of weighted games](results/minimum-sum-voting/) | Five types allow arbitrarily many optimal representations. Even a unique minimum-sum representation need not be componentwise least. | [🟡](lean/RepFive.lean) | [Proof](results/minimum-sum-voting/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
