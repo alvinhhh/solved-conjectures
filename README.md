@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **198** | 125 ✅ · 7 🟢 · 66 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1669 [modules](lean/README.md) · 11790 [declarations](lean/proofs.json) |
+| **199** | 125 ✅ · 7 🟢 · 67 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1674 [modules](lean/README.md) · 11810 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -212,6 +212,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Cartesian products in abelian Cayley graphs](results/cayley-products/) | The ratio of the actual host order to the product bound can tend to zero. For connected factors of maximum degree at most two, equality holds exactly when one factor is regular. | [🟢](lean/CartesianCayley.lean) | [Proof](results/cayley-products/PROOF.md) |
 | [Nonpositive optima in multipartite fashion games](results/fashion-game/) | Three actions suffice whenever a conformist is present. Exact tests distinguish positive utility, zero, −1 and −2. | [✅](lean/FashionAnswer.lean) | [Proof](results/fashion-game/PROOF.md) |
 | [Factor two fails for proportional committee paths](results/rank-factors/) | Exact rank-PJR+ endpoints need not connect through 2-rank-JR committees. The obstruction works at every factor below 59/29. The optimal factors remain open. | [🟡](lean/RankCuts.lean) | [Proof](results/rank-factors/PROOF.md) |
+| [Critical colorings of even-linked double stars](results/linked-star-rigidity/) | For p ≥ 2 and 2 ≤ m ≤ n < 2m+p, the only critical coloring consists of two monochromatic cliques with every crossing edge in the other color, up to symmetry. | [🟡](lean/LinkedStarEmbed.lean) | [Proof](results/linked-star-rigidity/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
