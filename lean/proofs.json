@@ -1672,5 +1672,8 @@
   "LinkedPath": ["LinkedStar.Path", "LinkedStar.Path.start", "LinkedStar.Path.finish", "LinkedStar.Path.join", "LinkedStar.Path.rev", "LinkedStar.Path.count_pred"],
   "LinkedRooted": ["LinkedStar.fresh_vertex", "LinkedStar.alternating", "LinkedStar.take_marked", "LinkedStar.rooted_path"],
   "LinkedRotate": ["LinkedStar.Step", "LinkedStar.rotation_bound"],
-  "LinkedStarEmbed": ["LinkedStar.Copy", "LinkedStar.attach_leaves", "LinkedStar.rooted_copy", "LinkedStar.intermediate_copy"]
+  "LinkedStarEmbed": ["LinkedStar.Copy", "LinkedStar.attach_leaves", "LinkedStar.rooted_copy", "LinkedStar.intermediate_copy"],
+  "TurnpikeBands": ["ServiceTurnpike.fresh", "ServiceTurnpike.band", "ServiceTurnpike.fresh_step", "ServiceTurnpike.fresh_anti", "ServiceTurnpike.band_anti", "ServiceTurnpike.reserve_size", "ServiceTurnpike.reserve_after", "ServiceTurnpike.surprise", "ServiceTurnpike.batch", "ServiceTurnpike.relax", "ServiceTurnpike.stop_bound", "ServiceTurnpike.reveal_bound", "ServiceTurnpike.forced", "ServiceTurnpike.lower_batch", "ServiceTurnpike.forced_batch"],
+  "TurnpikePacking": ["ServiceTurnpike.active", "ServiceTurnpike.debit", "ServiceTurnpike.packed", "ServiceTurnpike.active_iff", "ServiceTurnpike.debit_sum", "ServiceTurnpike.can_pack", "ServiceTurnpike.prescribed_first", "ServiceTurnpike.small_reserve"],
+  "TurnpikePlan": ["ServiceTurnpike.shortRun", "ServiceTurnpike.scheduled", "ServiceTurnpike.shortRun_add", "ServiceTurnpike.after_long", "ServiceTurnpike.first_long", "ServiceTurnpike.scheduled_eq", "ServiceTurnpike.chosen_stop", "ServiceTurnpike.realization"]
 }

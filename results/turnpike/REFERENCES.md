@@ -1,0 +1,17 @@
+# The two questions and earlier results
+
+Borst, Bruno, Coffman Jr. and Phillips, [*Scheduling Two-Point Stochastic Jobs to Minimize the Makespan on Two Parallel Machines*](https://doi.org/10.1017/S0269964800004708), *Probability in the Engineering and Informational Sciences* **11** (1997), 95–105.
+
+* [Sections 1–2](https://www.cs.columbia.edu/~coffman/webpapers/Two-Atom.pdf#page=2) give the information structure, mandatory use of available machines on distinct jobs, count states and objective. We keep the same integer-time assumptions and the common independent law. A turnpike specifies the optimal current decision when enough jobs have never started. It permits a different continuation in smaller states.
+* [Theorem 3.1](https://www.cs.columbia.edu/~coffman/webpapers/Two-Atom.pdf#page=7) gives a complete two-machine policy from fresh starts for lengths \(1,k+1\). [Lemma 3.4](https://www.cs.columbia.edu/~coffman/webpapers/Two-Atom.pdf#page=8) already gives the LAT action in every state with at least \(k+1\) fresh jobs in that case. Section 1 of the [proof](PROOF.md) extends their exchange to larger batches and to any class of jobs having a common test requirement. For two machines and \(k\ge 2\), [Lemma 3.7](https://www.cs.columbia.edu/~coffman/webpapers/Two-Atom.pdf#page=10) already implies uniform sharpness. With \(k\) fresh jobs and one known residual \(k\), its parameter is \(\Delta=\lfloor k/2\rfloor\), so every optimal first action includes the known job when the short probability satisfies \(p>\Delta/(\Delta+1)\).
+* [Section 4, author manuscript p. 11 (PDF p. 12)](https://www.cs.columbia.edu/~coffman/webpapers/Two-Atom.pdf#page=12) proposes the precise threshold \(k(m-1)+1\) for \(m>2\) and asks separately about lengths \(1<a<b\). It proposes no numerical threshold for the latter question. The first result answers the proposed bound, with a [sharpness example](SHARP.md). The stopping argument gives a sufficient bound for the second question on any number of machines.
+
+## Related results
+
+[Pinedo (1981)](https://doi.org/10.1287/mnsc.27.5.582) treats bimodal makespan on two processors with lengths 1 and 2 and potentially different job probabilities. The comparison here uses the [public abstract](https://ideas.repec.org/a/inm/ormnsc/v27y1981i5p582-586.html).
+
+[Weber (1982), Theorem 1](https://www.statslab.cam.ac.uk/~rrw1/publications/Weber%201982%20Scheduling%20jobs%20with%20stochastic%20processing%20requirements%20on%20parallel%20machines%20to%20minimize%20makespan%20or%20flowtime.pdf) gives makespan results under hazard-rate assumptions in continuous time with sharing at ties. For separated atoms, the discrete completion probability can be positive at the first atom, zero at the next slot, and one at the second atom. It need not be monotone.
+
+[Coffman, Hofri and Weiss (1989)](https://doi.org/10.1017/S0269964800000991) and [Huang and Weiss (1992)](https://doi.org/10.1017/S0269964800002436) give closely related two-point and multiserver two-stage scheduling results for expected total flow time. [Moseley, Pruhs, Uetz and Zhou (2026)](https://arxiv.org/abs/2601.17425) study nonpreemptive total completion time with job-specific distributions. The objective here is expected time to finish the last job.
+
+A targeted search through 27 December 2026 found no earlier resolution for \(m>2\) with \(a=1\) or for general \(1<a<b\). Citation coverage was sparse, some older papers and dissertations were accessible only through abstracts, and repository searches depend on indexing. Priority remains unconfirmed.
