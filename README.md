@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **197** | 125 ✅ · 7 🟢 · 65 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1668 [modules](lean/README.md) · 11769 [declarations](lean/proofs.json) |
+| **198** | 125 ✅ · 7 🟢 · 66 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1669 [modules](lean/README.md) · 11790 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -211,6 +211,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Ramsey numbers of even cycles with pendant edges](results/pendant-cycles/) | For a cycle of length 2ℓ and k leaves at one vertex, ℓ ≥ 4 and k ≥ 1, the answer is max(3ℓ+k−1, 2ℓ+2k−1). The new cases complete the range up to and including k = ℓ. | [🟡](lean/PendantAnswer.lean) | [Proof](results/pendant-cycles/PROOF.md) |
 | [Cartesian products in abelian Cayley graphs](results/cayley-products/) | The ratio of the actual host order to the product bound can tend to zero. For connected factors of maximum degree at most two, equality holds exactly when one factor is regular. | [🟢](lean/CartesianCayley.lean) | [Proof](results/cayley-products/PROOF.md) |
 | [Nonpositive optima in multipartite fashion games](results/fashion-game/) | Three actions suffice whenever a conformist is present. Exact tests distinguish positive utility, zero, −1 and −2. | [✅](lean/FashionAnswer.lean) | [Proof](results/fashion-game/PROOF.md) |
+| [Factor two fails for proportional committee paths](results/rank-factors/) | Exact rank-PJR+ endpoints need not connect through 2-rank-JR committees. The obstruction works at every factor below 59/29. The optimal factors remain open. | [🟡](lean/RankCuts.lean) | [Proof](results/rank-factors/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
