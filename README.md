@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **201** | 125 ✅ · 7 🟢 · 69 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1687 [modules](lean/README.md) · 11868 [declarations](lean/proofs.json) |
+| **202** | 125 ✅ · 8 🟢 · 69 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1719 [modules](lean/README.md) · 12222 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -215,6 +215,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Critical colorings of even-linked double stars](results/linked-star-rigidity/) | For p ≥ 2 and 2 ≤ m ≤ n < 2m+p, the only critical coloring consists of two monochromatic cliques with every crossing edge in the other color, up to symmetry. | [🟡](lean/LinkedStarEmbed.lean) | [Proof](results/linked-star-rigidity/PROOF.md) |
 | [Scheduling two-point jobs on parallel machines](results/turnpike/) | Serving fresh jobs first is optimal with at least k(m−1)+1 unstarted jobs for lengths 1 and k+1. An explicit threshold also works for every pair of positive integer lengths. | [🟡](lean/TurnpikePlan.lean) | [Proof](results/turnpike/PROOF.md) |
 | [Least integer weights for three voter types](results/three-type-voting/) | When equivalent voters receive equal weights, one integer representation minimizes every weight simultaneously. Every reduced denominator occurs at the real optimum. | [🟡](lean/TVOriginal.lean) | [Proof](results/three-type-voting/PROOF.md) |
+| [Optimal collection laws for seven coupons](results/seven-coupons/) | Both models have unique mean minimizers up to relabeling. We classify every optimizer at each deadline and disprove simultaneous comparison for three omissions. | [🟢](lean/SevenAnswer.lean) | [Proof](results/seven-coupons/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
