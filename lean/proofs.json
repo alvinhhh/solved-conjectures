@@ -1652,5 +1652,12 @@
   "HyperBase": ["HyperMean.fall", "HyperMean.raw"],
   "HyperCounts": ["HyperMean.fall_pos", "HyperMean.raw_div_fall", "HyperMean.raw_div_fall_swap"],
   "HyperMonotone": ["HyperMean.raw_zero", "HyperMean.raw_first", "HyperMean.raw_shift", "HyperMean.raw_antitone"],
-  "HyperNewton": ["HyperMean.lower_gap_poly", "HyperMean.upper_gap_poly", "HyperMean.lower_gap_pos", "HyperMean.upper_gap_pos"]
+  "HyperNewton": ["HyperMean.lower_gap_poly", "HyperMean.upper_gap_poly", "HyperMean.lower_gap_pos", "HyperMean.upper_gap_pos"],
+  "PendantAnswer": ["PendantAnswer.incidence", "PendantAnswer.from_cycle", "PendantAnswer.below_midpoint"],
+  "PendantBlue": ["PendantBlue.exists_half_eligible", "PendantBlue.step1_selection", "PendantBlue.step2_selection_or_dense"],
+  "PendantCliques": ["PendantCliques.block", "PendantCliques.color", "PendantCliques.symmetric", "PendantCliques.two_blocks", "PendantCliques.lower_small", "PendantCliques.lower_large"],
+  "PendantFlip": ["PendantFlip.StrictRows", "PendantFlip.neighbours", "PendantFlip.Cycle", "PendantFlip.HasPendant", "PendantFlip.Cycle.card", "PendantFlip.exterior_rows", "PendantFlip.flip", "PendantFlip.pendant_of_cycle", "PendantFlip.small_k_upper"],
+  "PendantLinks": ["PendantLinks.spare_leaves", "PendantLinks.Linked", "PendantLinks.common_neighbours", "PendantLinks.links_of_savings", "PendantLinks.removed", "PendantLinks.allowance", "PendantLinks.join_saving", "PendantLinks.last_saving", "PendantLinks.join_choices", "PendantLinks.last_choices", "PendantLinks.links_of_residual_bounds", "PendantLinks.segment_bound", "PendantLinks.trim_to_order", "PendantLinks.endpoint_count", "PendantLinks.earlier_path_count", "PendantLinks.earlier_contributions", "PendantLinks.links_of_path_exclusions", "PendantLinks.single_segment", "PendantLinks.choose_segments", "PendantLinks.deletion_data", "PendantLinks.select_and_link"],
+  "PendantReserve": ["PendantReserve.step", "PendantReserve.Hits", "PendantReserve.BlueCycle", "PendantReserve.reserve"],
+  "PendantSwitch": ["PendantSwitch.switch_bound", "PendantSwitch.common_switch", "PendantSwitch.split_link", "PendantSwitch.extension_bound", "PendantSwitch.strict_cycle"]
 }

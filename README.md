@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **194** | 124 ✅ · 6 🟢 · 64 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1654 [modules](lean/README.md) · 11546 [declarations](lean/proofs.json) |
+| **195** | 124 ✅ · 6 🟢 · 65 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1661 [modules](lean/README.md) · 11597 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -208,6 +208,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Rank-PJR+ exchanges on a single-peaked axis](results/peak-exchange/) | Every strict single-peaked profile admits rank-PJR+ committees. Any two are connected by at most 2k²(m−1)+k one-for-one exchanges. | [✅](lean/PeakExchange.lean) | [Proof](results/peak-exchange/PROOF.md) |
 | [Product formulas for restricted overpartitions](results/overpartition-dissection/) | The two predicted products modulo three hold. A separate argument also gives the formula modulo five. | [🟢](lean/DissectionSections.lean) | [Proof](results/overpartition-dissection/PROOF.md) |
 | [Sharp hypergeometric tails at the mean](results/hypergeometric-tail/) | Two explicit candidates suffice for every finite population and sample size. The optimizing counts and ties are determined. | [🟢](lean/HyperBands.lean) | [Proof](results/hypergeometric-tail/PROOF.md) |
+| [Ramsey numbers of even cycles with pendant edges](results/pendant-cycles/) | For a cycle of length 2ℓ and k leaves at one vertex, ℓ ≥ 4 and k ≥ 1, the answer is max(3ℓ+k−1, 2ℓ+2k−1). The new cases complete the range up to and including k = ℓ. | [🟡](lean/PendantAnswer.lean) | [Proof](results/pendant-cycles/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
