@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **196** | 124 ✅ · 7 🟢 · 65 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1663 [modules](lean/README.md) · 11610 [declarations](lean/proofs.json) |
+| **197** | 125 ✅ · 7 🟢 · 65 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1668 [modules](lean/README.md) · 11769 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -210,6 +210,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Sharp hypergeometric tails at the mean](results/hypergeometric-tail/) | Two explicit candidates suffice for every finite population and sample size. The optimizing counts and ties are determined. | [🟢](lean/HyperBands.lean) | [Proof](results/hypergeometric-tail/PROOF.md) |
 | [Ramsey numbers of even cycles with pendant edges](results/pendant-cycles/) | For a cycle of length 2ℓ and k leaves at one vertex, ℓ ≥ 4 and k ≥ 1, the answer is max(3ℓ+k−1, 2ℓ+2k−1). The new cases complete the range up to and including k = ℓ. | [🟡](lean/PendantAnswer.lean) | [Proof](results/pendant-cycles/PROOF.md) |
 | [Cartesian products in abelian Cayley graphs](results/cayley-products/) | The ratio of the actual host order to the product bound can tend to zero. For connected factors of maximum degree at most two, equality holds exactly when one factor is regular. | [🟢](lean/CartesianCayley.lean) | [Proof](results/cayley-products/PROOF.md) |
+| [Nonpositive optima in multipartite fashion games](results/fashion-game/) | Three actions suffice whenever a conformist is present. Exact tests distinguish positive utility, zero, −1 and −2. | [✅](lean/FashionAnswer.lean) | [Proof](results/fashion-game/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
