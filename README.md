@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **206** | 124 ✅ · 11 🟢 · 71 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1732 [modules](lean/README.md) · 12353 [declarations](lean/proofs.json) |
+| **207** | 124 ✅ · 11 🟢 · 72 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1739 [modules](lean/README.md) · 12423 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -220,6 +220,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Maximum matching suggestions with capacities two and three](results/suggested-matching/) | With integral arrival rates, a balanced maximum 3-matching gives at least 0.636. The sharp two-suggestion ratio is 2(1−exp(−3))/3. | [🟢](lean/SuggestedMatching.lean) | [Proof](results/suggested-matching/PROOF.md) |
 | [Deterministic rounding for weighted voting games](results/integer-rounding/) | A rational scale in the prescribed interval can be found in polynomial time. Nearest rounding gives a componentwise factor of n/4 + O(log n). | [🟡](lean/KMSearch.lean) | [Proof](results/integer-rounding/PROOF.md) |
 | [Borrego-Morell and Pijeira-Cabrera · differential orthogonality](results/differential-zeros/) | Neither real-zero conjecture holds. The sharp counts follow from the orthogonality lower bound and parity. | [🟡](lean/SharpZeros.lean) | [Proof](results/differential-zeros/PROOF.md) |
+| [Kashimura, Numata and Takemura · short trades and voting games](results/trade-spectrum/) | Three dimensions suffice for the two- and three-trade tests. Four voter types are necessary and sufficient for arbitrarily long first trades. | [🟡](lean/TradeDet.lean) | [Proof](results/trade-spectrum/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
