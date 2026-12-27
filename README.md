@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **193** | 124 ✅ · 5 🟢 · 64 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1649 [modules](lean/README.md) · 11530 [declarations](lean/proofs.json) |
+| **194** | 124 ✅ · 6 🟢 · 64 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1654 [modules](lean/README.md) · 11546 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -207,6 +207,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Discrete dispersive orders](results/dispersion/) | The proposed gap rule fails transitivity. A transitive extension respecting nested ranges forces classical dispersive order. | [🟡](lean/Dispersion.lean) | [Proof](results/dispersion/PROOF.md) |
 | [Rank-PJR+ exchanges on a single-peaked axis](results/peak-exchange/) | Every strict single-peaked profile admits rank-PJR+ committees. Any two are connected by at most 2k²(m−1)+k one-for-one exchanges. | [✅](lean/PeakExchange.lean) | [Proof](results/peak-exchange/PROOF.md) |
 | [Product formulas for restricted overpartitions](results/overpartition-dissection/) | The two predicted products modulo three hold. A separate argument also gives the formula modulo five. | [🟢](lean/DissectionSections.lean) | [Proof](results/overpartition-dissection/PROOF.md) |
+| [Sharp hypergeometric tails at the mean](results/hypergeometric-tail/) | Two explicit candidates suffice for every finite population and sample size. The optimizing counts and ties are determined. | [🟢](lean/HyperBands.lean) | [Proof](results/hypergeometric-tail/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
