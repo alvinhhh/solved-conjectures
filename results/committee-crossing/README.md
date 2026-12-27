@@ -1,8 +1,8 @@
 # Exchange paths on single-crossing profiles
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean theorems](../../lean/SingleCrossing.lean) · [Exact checks](verify.py)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Reservations](../../lean/SingleCrossing.lean) · [Connectivity theorem](../../lean/SingleCompletion.lean) · [Exact checks](verify.py)
 
-**🟡 Partial Lean · Unrefereed · 25 December 2026 UTC**
+**✅ Fully Lean verified · Unrefereed · 27 December 2026 UTC**
 
 [Dong and Peters, §7, p. 21](https://arxiv.org/pdf/2612.13647v1#page=21) ask whether local stability can be preserved when exchanging committee members on a single-crossing profile. Voters are ordered so that their preference between each pair of candidates changes at most once. Each ranking is strict. A committee of size $k$ is locally stable if no group of at least $n/k$ voters unanimously prefers the same outsider to every committee member.
 
@@ -14,9 +14,9 @@ The theorem allows any positive integer threshold $q$ with $\lfloor n/q\rfloor\l
 
 ## Verification
 
-In the [Lean module](../../lean/SingleCrossing.lean), `SingleCrossing.reserve_pivot` proves stability and protection in the replacement step. `SingleCrossing.reserve_committee` iterates this step for consecutive windows and supplies ordered reservations and a stable route with at most one exchange per reservation. The formal proof prunes to a smallest stable residual set before selecting its active member.
+[SingleCrossing.lean](../../lean/SingleCrossing.lean) proves that the reservation procedure preserves stability. [SingleCompletion.lean](../../lean/SingleCompletion.lean) proves the installation of favourites, the passage to full committees and the exchange bound.
 
-The equivalence of window stability to the voter-count test, the installation of unrestricted favourites, the lift to fixed size and the diameter estimate are written proofs in [§§1, 4 and 5](PROOF.md).
+The main theorem, `SingleCrossing.local_stability_connected`, assumes strict rankings with the single-crossing interval property on the ordered voters. It derives a candidate order from the first ranking. The predicate `Local` counts all voters who prefer an outsider to every member, then multiplies the count by $k$ and requires it to be strictly less than $n$. The inductive relation `Walk` records the exact number of exchanges and checks both the size and stability of each committee. The theorem `SingleCrossing.stable_committees_connected` covers the general integer threshold.
 
 Run the [Python checker](verify.py) with Python 3.10 or later from this directory. It constructs paths and tests each committee against the voter-count definition. Its finite checks include all single-crossing profiles on three candidates with at most three voters up to relabelling the first ranking, as well as examples with repeated rankings and inactive members.
 
@@ -25,4 +25,4 @@ python3 -IB verify.py
 python3 -IBO verify.py
 ```
 
-From the repository root run `(cd lean && lake env python3 -B check.py SingleCrossing)` to check the formal part.
+From the repository root run `(cd lean && lake env python3 -B check.py SingleCrossing SingleCompletion)` to check the formal part.
