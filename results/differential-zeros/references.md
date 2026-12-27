@@ -1,0 +1,9 @@
+# Sources and scope
+
+J. Borrego-Morell and H. Pijeira-Cabrera, [Differential orthogonality: Laguerre and Hermite cases with applications](https://doi.org/10.1016/j.jat.2015.03.005), *Journal of Approximation Theory* **196** (2015), 111–130. The [preprint](https://arxiv.org/pdf/1504.03297v1#page=2) gives the operators, normalization and free additive constant in (1)–(11). See [p. 6](https://arxiv.org/pdf/1504.03297v1#page=6) for Proposition 3, Proposition 4, equation (25), and the unnumbered conjecture just before Proposition 5.
+
+The support sign-change bounds follow from quasi-orthogonality, as in Proposition 3. The additional question here is which counts can be attained simultaneously by a distinguished polynomial and its derivative when the coefficients must come from one positive modified weight. The examples with denominator degree two in the Hermite case address Proposition 4 itself. The conjectured extensions begin at degree two for Laguerre and degree four for Hermite.
+
+For comparison, A. J. Durán studies linear combinations of [Hermite](https://arxiv.org/abs/2505.15330) and [Laguerre](https://arxiv.org/abs/2507.22425) polynomials and [general orthogonal families](https://doi.org/10.1007/s00009-026-03145-9). Choosing coefficients or a normalization for a combination leaves the inverse question of whether equation (9) produces it from an admissible measure. The [Hermite–Sobolev problem with conjugate imaginary mass points](https://doi.org/10.3390/axioms15090700) treats a different inner product and gives an eventual nonreal-zero count under its mass hypotheses.
+
+The construction in [the proof](PROOF.md) fixes the degree first. The denominator may depend on the degree. No conclusion on eventual failure for a single fixed measure, or assertion of priority, is intended.

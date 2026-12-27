@@ -1728,5 +1728,6 @@
   "KMRule": ["IntegerRounding.round_by_error", "IntegerRounding.floor_rule", "IntegerRounding.nearest_rule"],
   "KMArc": ["IntegerRounding.rad_spec", "IntegerRounding.arc_bound", "IntegerRounding.mean_bound", "IntegerRounding.initial"],
   "KMBisect": ["IntegerRounding.search_spec", "IntegerRounding.clear_identity", "IntegerRounding.left_positive"],
-  "KMSearch": ["IntegerRounding.jump_separation", "IntegerRounding.split_jump", "IntegerRounding.witness_endpoint", "IntegerRounding.move_right", "IntegerRounding.rational_in_search", "IntegerRounding.exact_floor_scale"]
+  "KMSearch": ["IntegerRounding.jump_separation", "IntegerRounding.split_jump", "IntegerRounding.witness_endpoint", "IntegerRounding.move_right", "IntegerRounding.rational_in_search", "IntegerRounding.exact_floor_scale"],
+  "SharpZeros": ["SharpZeros.LaguerreData", "SharpZeros.HermiteData", "SharpZeros.cubic", "SharpZeros.quintic", "SharpZeros.laguerreP", "SharpZeros.hermiteP", "SharpZeros.cubic_equation", "SharpZeros.quintic_equation", "SharpZeros.sharp_examples"]
 }
