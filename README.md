@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **190** | 123 ✅ · 4 🟢 · 63 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1643 [modules](lean/README.md) · 11364 [declarations](lean/proofs.json) |
+| **191** | 123 ✅ · 4 🟢 · 64 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1644 [modules](lean/README.md) · 11414 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -204,6 +204,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Extremal orders for excedance variance](results/excedance-variance/) | Cycle circulations characterize all minimizing and maximizing orders. The minimum yields a sharp three-color test. | [🟡](lean/ScalarVariance.lean) | [Proof](results/excedance-variance/PROOF.md) |
 | [Uniform weak limits of wrapped ranks](results/wrapped/) | A continuous representative on the circle is necessary and sufficient. A linear density already gives a counterexample. | [🟡](lean/WrapMoment.lean) | [Proof](results/wrapped/PROOF.md) |
 | [A polynomial gap for cyclic Cayley hosts](results/cyclic-gap/) | The ratio of cyclic to abelian host orders can grow at least as fast as the fourth root of the number of vertices, even for connected graphs. | [🟡](lean/CayleyPrediction.lean) | [Proof](results/cyclic-gap/PROOF.md) |
+| [Discrete dispersive orders](results/dispersion/) | The proposed gap rule fails transitivity. A transitive extension respecting nested ranges forces classical dispersive order. | [🟡](lean/Dispersion.lean) | [Proof](results/dispersion/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
