@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **187** | 122 ✅ · 4 🟢 · 61 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1635 [modules](lean/README.md) · 11254 [declarations](lean/proofs.json) |
+| **188** | 122 ✅ · 4 🟢 · 62 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1637 [modules](lean/README.md) · 11319 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -201,6 +201,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Constructing complete mappings of matrix monoids](results/matrix-complete-mappings/) | Explicit output-polynomial constructions cover all proper principal factors and all full linear monoids that have a complete mapping. | [🟡](lean/MatrixMatched.lean) | [Proof](results/matrix-complete-mappings/PROOF.md) |
 | [Vertex-transitive completions of oriented graphs](results/transitive-completion/) | The worst minimum host order for a connected oriented graph on $k$ vertices is $(1+o(1))k^2$, both for ordinary and induced containment. | [🟡](lean/VtOrbitalCount.lean) | [Proof](results/transitive-completion/PROOF.md) |
 | [When cycle profiles distinguish order polynomials](results/order-collisions/) | A bounded test on matching counts characterizes all graphs with no collisions. A split obstruction determines when adding leaves can remove every collision. | [🟡](lean/CollisionHistogram.lean) | [Proof](results/order-collisions/PROOF.md) |
+| [Extremal orders for excedance variance](results/excedance-variance/) | Cycle circulations characterize all minimizing and maximizing orders. The minimum yields a sharp three-color test. | [🟡](lean/ScalarVariance.lean) | [Proof](results/excedance-variance/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
