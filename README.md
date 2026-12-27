@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **207** | 124 ✅ · 11 🟢 · 72 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1739 [modules](lean/README.md) · 12423 [declarations](lean/proofs.json) |
+| **208** | 124 ✅ · 11 🟢 · 73 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1742 [modules](lean/README.md) · 12451 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -221,6 +221,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Deterministic rounding for weighted voting games](results/integer-rounding/) | A rational scale in the prescribed interval can be found in polynomial time. Nearest rounding gives a componentwise factor of n/4 + O(log n). | [🟡](lean/KMSearch.lean) | [Proof](results/integer-rounding/PROOF.md) |
 | [Borrego-Morell and Pijeira-Cabrera · differential orthogonality](results/differential-zeros/) | Neither real-zero conjecture holds. The sharp counts follow from the orthogonality lower bound and parity. | [🟡](lean/SharpZeros.lean) | [Proof](results/differential-zeros/PROOF.md) |
 | [Kashimura, Numata and Takemura · short trades and voting games](results/trade-spectrum/) | Three dimensions suffice for the two- and three-trade tests. Four voter types are necessary and sufficient for arbitrarily long first trades. | [🟡](lean/TradeDet.lean) | [Proof](results/trade-spectrum/PROOF.md) |
+| [Hung, Chen and Balakrishnan · correlations of order statistics](results/rank-correlations/) | All three shape conjectures fail. Adjacent correlations can have arbitrarily many peaks even for smooth symmetric bell-shaped densities. | [🟡](lean/HungBridge.lean) | [Proof](results/rank-correlations/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
