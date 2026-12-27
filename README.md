@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **211** | 124 ✅ · 12 🟢 · 75 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1747 [modules](lean/README.md) · 12496 [declarations](lean/proofs.json) |
+| **212** | 124 ✅ · 12 🟢 · 76 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1751 [modules](lean/README.md) · 12531 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -225,6 +225,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Jacobovic, Levering and Boxma · queue externalities](results/queue-externalities/) | Joint extremes under FCFS and LCFS-PR have an explicit tail measure. The dominant stationary FCFS contribution changes at tail index two. | [🟡](lean/ExternalityKernel.lean) | [Proof](results/queue-externalities/PROOF.md) |
 | [Freixas, Freixas and Kurz · two shift-minimal winning profiles](results/two-rows/) | Two rows force a trade of length at most three in a nonweighted game. Every row count from three onward permits arbitrarily long first trades. | [🟡](lean/RowBalance.lean) | [Proof](results/two-rows/PROOF.md) |
 | [Bardenet and Maillard · standard deviation under sampling without replacement](results/sampling-deficit/) | The proposed finite-population correction fails with just one omission. Binary populations determine the sharp multiplier for every sample size. | [🟢](lean/SamplingDeficit.lean) | [Proof](results/sampling-deficit/PROOF.md) |
+| [Huang, Dou, Kuriki and Lin · paired ranks](results/paired-ranks/) | All ranks preserve total positivity of the joint CDF. Only matching extremes preserve it for densities. Pearson correlation order can reverse at every sample size from two onward. | [🟡](lean/PairedLaw.lean) | [Proof](results/paired-ranks/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
