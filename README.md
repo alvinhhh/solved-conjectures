@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **195** | 124 ✅ · 6 🟢 · 65 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1661 [modules](lean/README.md) · 11597 [declarations](lean/proofs.json) |
+| **196** | 124 ✅ · 7 🟢 · 65 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1663 [modules](lean/README.md) · 11610 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -209,6 +209,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Product formulas for restricted overpartitions](results/overpartition-dissection/) | The two predicted products modulo three hold. A separate argument also gives the formula modulo five. | [🟢](lean/DissectionSections.lean) | [Proof](results/overpartition-dissection/PROOF.md) |
 | [Sharp hypergeometric tails at the mean](results/hypergeometric-tail/) | Two explicit candidates suffice for every finite population and sample size. The optimizing counts and ties are determined. | [🟢](lean/HyperBands.lean) | [Proof](results/hypergeometric-tail/PROOF.md) |
 | [Ramsey numbers of even cycles with pendant edges](results/pendant-cycles/) | For a cycle of length 2ℓ and k leaves at one vertex, ℓ ≥ 4 and k ≥ 1, the answer is max(3ℓ+k−1, 2ℓ+2k−1). The new cases complete the range up to and including k = ℓ. | [🟡](lean/PendantAnswer.lean) | [Proof](results/pendant-cycles/PROOF.md) |
+| [Cartesian products in abelian Cayley graphs](results/cayley-products/) | The ratio of the actual host order to the product bound can tend to zero. For connected factors of maximum degree at most two, equality holds exactly when one factor is regular. | [🟢](lean/CartesianCayley.lean) | [Proof](results/cayley-products/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

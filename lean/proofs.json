@@ -1659,5 +1659,7 @@
   "PendantFlip": ["PendantFlip.StrictRows", "PendantFlip.neighbours", "PendantFlip.Cycle", "PendantFlip.HasPendant", "PendantFlip.Cycle.card", "PendantFlip.exterior_rows", "PendantFlip.flip", "PendantFlip.pendant_of_cycle", "PendantFlip.small_k_upper"],
   "PendantLinks": ["PendantLinks.spare_leaves", "PendantLinks.Linked", "PendantLinks.common_neighbours", "PendantLinks.links_of_savings", "PendantLinks.removed", "PendantLinks.allowance", "PendantLinks.join_saving", "PendantLinks.last_saving", "PendantLinks.join_choices", "PendantLinks.last_choices", "PendantLinks.links_of_residual_bounds", "PendantLinks.segment_bound", "PendantLinks.trim_to_order", "PendantLinks.endpoint_count", "PendantLinks.earlier_path_count", "PendantLinks.earlier_contributions", "PendantLinks.links_of_path_exclusions", "PendantLinks.single_segment", "PendantLinks.choose_segments", "PendantLinks.deletion_data", "PendantLinks.select_and_link"],
   "PendantReserve": ["PendantReserve.step", "PendantReserve.Hits", "PendantReserve.BlueCycle", "PendantReserve.reserve"],
-  "PendantSwitch": ["PendantSwitch.switch_bound", "PendantSwitch.common_switch", "PendantSwitch.split_link", "PendantSwitch.extension_bound", "PendantSwitch.strict_cycle"]
+  "PendantSwitch": ["PendantSwitch.switch_bound", "PendantSwitch.common_switch", "PendantSwitch.split_link", "PendantSwitch.extension_bound", "PendantSwitch.strict_cycle"],
+  "CartesianCayley": ["CartesianCayley.decode", "CartesianCayley.label", "CartesianCayley.injective", "CartesianCayley.adj", "CartesianCayley.transfer", "CartesianCayley.induced"],
+  "CayleyLayers": ["CayleyLayers.adjacent", "CayleyLayers.saturated", "CayleyLayers.Layers", "CayleyLayers.axial", "CayleyLayers.transport", "CayleyLayers.holes", "CayleyLayers.host_bound"]
 }
