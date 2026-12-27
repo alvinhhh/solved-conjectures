@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **206** | 125 ✅ · 10 🟢 · 71 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1731 [modules](lean/README.md) · 12307 [declarations](lean/proofs.json) |
+| **206** | 124 ✅ · 11 🟢 · 71 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1732 [modules](lean/README.md) · 12353 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -108,7 +108,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Becker et al. · repeated labels in order graphs](results/repeated-labels/) | Repetition saves edges already at dimension 14. The [written asymptotic](results/repeated-labels/PROOF.md#5-the-bidirectional-minimum) is $(1+o(1))\binom d{\lfloor d/2\rfloor}$ when either endpoint is allowed. | [✅](lean/OrderSaving.lean) | [Proof](results/repeated-labels/PROOF.md) |
 | [Bacher · full acute directed animals](results/acute-animals/) · *Research direction* | The count factors over adjacent rows. At span $w$, moving the source from row $k$ to $k+1$ toward the middle first increases the count at $2w+k$ sites. | [✅](lean/AnimalCount.lean) | [Proof](results/acute-animals/PROOF.md) |
 | [Mostafa · metric dimensions on a theta core](results/theta-core-gap/) | No. A graph on 12 vertices with core $\Theta(1,2,4)$ has metric dimension 3 and edge metric dimension 5. | [✅](lean/ThetaAnswer.lean) | [Proof](results/theta-core-gap/PROOF.md) |
-| [Born, Disser, Stahlberg and Thelen · cumulative incremental selection](results/cumulative-selection/) | A single greedy order achieves $10/3$ for every horizon with decreasing rewards, improving the upper bound of $7$. The optimal constant remains open. | [✅](lean/TriplingAnswer.lean) | [Proof](results/cumulative-selection/PROOF.md) |
+| [Born, Disser, Stahlberg and Thelen · cumulative incremental selection](results/cumulative-selection/) | A single order achieves $41/19$ at every horizon. A finite instance requires exactly $1.664069019$. The earlier $10/3$ proof is fully formalized. | [🟢](lean/SelectionAnswer.lean) | [Proof](results/cumulative-selection/PROOF.md) |
 | [Mahoney and Rose IV · slow coloring of rook graphs](results/slow-coloring/) | All three conjectures hold. Equality with the chromatic sum on every induced subgraph characterizes claw-free graphs. On $H\square K_n$ with $m\le n$ vertices in $H$, both values are $m\binom{n+1}{2}$. | [✅](lean/SlowAnswer.lean) | [Proof](results/slow-coloring/PROOF.md) |
 | [Luo · edge-irregulators of complete graphs](results/complete-irregulator/) | Closed formula throughout the missing range $D>2t$. Two deficit sizes suffice, and balancing three cliques attains the lower bound. | [✅](lean/IrrAnswer.lean) | [Proof](results/complete-irregulator/PROOF.md) |
 | [Attacking robbers on triangle-free graphs](results/attacking-robber/) | For every $k\ge1$ a connected triangle-free graph has ordinary cop number $k$ and attacking cop number $2k$. This answers Question 7.1. | [✅](lean/BackupAnswer.lean) | [Proof](results/attacking-robber/PROOF.md) |

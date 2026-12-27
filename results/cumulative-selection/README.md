@@ -1,29 +1,48 @@
-# A 10/3-competitive order for decreasing rewards
+# Cumulative incremental selection with decreasing rows
 
-**✅ Fully Lean verified · Unrefereed · 24 December 2026 UTC**
+**🟢 Partial Lean with computer-assisted proof · Unrefereed · 27 December 2026 UTC**
 
-**Question.** With all reward sequences known and the stopping time unknown, how closely can a single order compete with the best order for each stopping time? Born, Disser, Stahlberg and Thelen ask to narrow the gap $(8/5,7]$ for decreasing rewards in [*Cumulative Incremental Maximization of Decreasing Sequences*, §1.1](https://arxiv.org/pdf/2612.24552v1#page=2).
+**A single ordering achieves a factor of \(41/19\) at every horizon. Some inputs require a factor of at least \(1.664069019\).** The exact deterministic ratio remains open.
 
-**Answer.** The upper bound falls from $7$ to $10/3$. At step $i$, take a remaining item with the largest total reward during steps $i$ through $3i-1$, stopping the sum at the end of the table. Every choice among ties works.
+Born, Disser, Stahlberg and Thelen ask in [§1.1](https://arxiv.org/pdf/2612.24552v1#page=2) to narrow the interval \((8/5,7]\) for the decreasing case. We obtain \([1.664069019,41/19]\) for the deterministic ratio in [Definition 2.1](https://arxiv.org/pdf/2612.24552v1#page=4). For a nonnegative \(n\times n\) matrix \(S\) with weakly decreasing rows, the score of a permutation \(\pi\) at horizon \(k\) is
+\[
+ F_k(\pi)=\sum_{a=1}^k\sum_{j=a}^k S_{\pi(a)}(j).
+\]
+The benchmark can change the permutation with \(k\). The algorithm must use one permutation for all \(k\).
 
-The [proof](PROOF.md) bounds the reward missed before each item enters the chosen order. The main difficulty is a stopping time that cuts through many of the windows used to make the choices. A comparison of weighted prefix sums controls this loss for every stopping time together.
+[Proof of both bounds](PROOF.md) · [Formal scope](FORMAL.md) · [SelectionAnswer.lean](../../lean/SelectionAnswer.lean)
 
-## Scope and prior work
+## Upper bound
 
-The paper's Theorem 1.1 gives factor $7$ by concatenating optimal solutions on successively larger blocks. Its Proposition 1.2 proves a lower bound exceeding $4.954$ for that algorithm. The new rule makes one choice at a time. Theorem 1.3 of the paper excludes $8/5$ for all algorithms. The optimal constant remains open.
+At step \(t\), the [36-window rule](equalization/PROOF.md) takes the unused row with largest weighted sum of entries in 36 intervals beginning at column \(t\). The lengths scale with \(t\). Prefix sums give \(O(n^2)\) arithmetic operations over the entire ordering. The proof allocates comparison weights to all benchmark positions at a given horizon, equalizing the remaining deficits at the last cutoff. It gives \(19F_k(\sigma)\le41F_k(\pi)\) even when the score vanishes.
 
-Searches through 24 December 2026 included arXiv listings, citation records, repositories and preprint metadata. We found no earlier improvement for the same cumulative, decreasing model. Citation coverage for this recent preprint is limited. Priority is unconfirmed.
+The [exact verifier](equalization/verify.py) checks the finite comparisons and the constants for the uniform argument, including 158,202 prefix budgets. The [independent calculation](equalization/audit.py) reads the displayed score table, uses a second logarithm expansion and checks the allocations directly at selected horizons.
 
-## Verification
+## Lower bound
 
-[TriplingAnswer](../../lean/TriplingAnswer.lean) proves `Tripling.decreasing_selection` for an arbitrary finite nonempty item type with nonnegative real rewards weakly decreasing on the supplied interval. The theorem produces one order before quantifying over every comparison permutation and every positive horizon through the number of items. `Tripling.greedy_bound` covers all orders satisfying the rule. The comparison is by multiplication, so it also covers zero payoffs. The empty instance has no positive horizon.
+The [60-type instance](prefix/PROOF.md) has \(11{,}024{,}314{,}975\) rows including repetitions. A recurrence for overlapping deadlines certifies the lower bound. An explicit ordering attains that same ratio on this instance. The [integer table](prefix/instance.tsv) and [checker](prefix/check.py) use the repeated types, so neither the full matrix nor a list of all row copies is needed.
 
-The Lean proof includes existence, the reward comparisons and all prefix inequalities. The quadratic arithmetic operation count is explained in the written proof. To replay from the repository root, run
+The [comparison obstruction](prefix/LIMIT.md) rules out proving \(5/3\) by the specified comparisons for two families totaling \(411{,}782{,}264{,}189{,}298\) choices of the first sixteen deadlines and targets. It permits arbitrary row shapes subject to active dominance. Different comparisons may use different orders. Whether a single ordering can attain a factor of \(5/3\) on every decreasing instance remains open.
 
-```sh
-cd lean
-lake exe cache get
-lake env python3 -B check.py TriplingAnswer
-```
+## Reproduction
 
-The optional [exact checker](verify.py) covers all 3,304 multisets of up to four decreasing rows on the corresponding horizon with rewards in $\{0,1,2\}$. It checks all tie choices against all permutations, all 19,900 capacity prefixes through $K=200$ and the polynomial identities in the induction. Run `python3 -IB results/cumulative-selection/verify.py` from the repository root.
+Run these commands from this directory with Python 3.11 or later. All tests use the standard library.
+
+~~~sh
+python3 -IB verify.py
+python3 -IBO verify.py
+python3 -BO equalization/audit.py
+python3 -IBO prefix/barrier.py
+~~~
+
+## Other constructions and limits of the methods
+
+* [One window](upper/SINGLE.md) gives \(12/5\). A [lower bound for prescribed single windows](upper/BARRIER.md) explains why changing only the window length has limited effect.
+* Rules with [two](upper/PROOF.md), [four](mixture/FOUR.md) and [twelve](mixture/PROOF.md) windows give \(23/10\), \(9/4\) and \(11/5\). A [continuous allocation](windows/OPTIMUM.md) underlies the [\(87/40\) comparison](windows/PROOF.md).
+* [Shared levels](lower/PROOF.md) give small finite lower examples. [Overlapping deadlines](overlap/PROOF.md) give \(133/80\) with just 1,791 rows. The [longer chain](long-chain/PROOF.md) and its [fixed-prefix limitation](long-chain/LIMIT.md) provide the starting point for the new deadline choices.
+
+## Earlier bound
+
+The [earlier argument](tripling/README.md) gives a factor of $10/3$ with a simpler greedy order. Its [complete Lean proof](../../lean/TriplingAnswer.lean) remains available. The green badge above describes the stronger bounds in this article.
+
+The results improve the bounds in the original paper. A search through 27 December 2026 of the paper's revisions, citing work and public proof collections found no other proof of these two bounds. This recent preprint may have unindexed follow-ups.
