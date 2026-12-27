@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **210** | 124 ✅ · 11 🟢 · 75 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1746 [modules](lean/README.md) · 12483 [declarations](lean/proofs.json) |
+| **211** | 124 ✅ · 12 🟢 · 75 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1747 [modules](lean/README.md) · 12496 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -224,6 +224,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Hung, Chen and Balakrishnan · correlations of order statistics](results/rank-correlations/) | All three shape conjectures fail. Adjacent correlations can have arbitrarily many peaks even for smooth symmetric bell-shaped densities. | [🟡](lean/HungBridge.lean) | [Proof](results/rank-correlations/PROOF.md) |
 | [Jacobovic, Levering and Boxma · queue externalities](results/queue-externalities/) | Joint extremes under FCFS and LCFS-PR have an explicit tail measure. The dominant stationary FCFS contribution changes at tail index two. | [🟡](lean/ExternalityKernel.lean) | [Proof](results/queue-externalities/PROOF.md) |
 | [Freixas, Freixas and Kurz · two shift-minimal winning profiles](results/two-rows/) | Two rows force a trade of length at most three in a nonweighted game. Every row count from three onward permits arbitrarily long first trades. | [🟡](lean/RowBalance.lean) | [Proof](results/two-rows/PROOF.md) |
+| [Bardenet and Maillard · standard deviation under sampling without replacement](results/sampling-deficit/) | The proposed finite-population correction fails with just one omission. Binary populations determine the sharp multiplier for every sample size. | [🟢](lean/SamplingDeficit.lean) | [Proof](results/sampling-deficit/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
