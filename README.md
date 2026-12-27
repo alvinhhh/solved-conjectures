@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **208** | 124 ✅ · 11 🟢 · 73 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1742 [modules](lean/README.md) · 12451 [declarations](lean/proofs.json) |
+| **209** | 124 ✅ · 11 🟢 · 74 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1744 [modules](lean/README.md) · 12472 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -222,6 +222,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Borrego-Morell and Pijeira-Cabrera · differential orthogonality](results/differential-zeros/) | Neither real-zero conjecture holds. The sharp counts follow from the orthogonality lower bound and parity. | [🟡](lean/SharpZeros.lean) | [Proof](results/differential-zeros/PROOF.md) |
 | [Kashimura, Numata and Takemura · short trades and voting games](results/trade-spectrum/) | Three dimensions suffice for the two- and three-trade tests. Four voter types are necessary and sufficient for arbitrarily long first trades. | [🟡](lean/TradeDet.lean) | [Proof](results/trade-spectrum/PROOF.md) |
 | [Hung, Chen and Balakrishnan · correlations of order statistics](results/rank-correlations/) | All three shape conjectures fail. Adjacent correlations can have arbitrarily many peaks even for smooth symmetric bell-shaped densities. | [🟡](lean/HungBridge.lean) | [Proof](results/rank-correlations/PROOF.md) |
+| [Jacobovic, Levering and Boxma · queue externalities](results/queue-externalities/) | Joint extremes under FCFS and LCFS-PR have an explicit tail measure. The dominant stationary FCFS contribution changes at tail index two. | [🟡](lean/ExternalityKernel.lean) | [Proof](results/queue-externalities/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
