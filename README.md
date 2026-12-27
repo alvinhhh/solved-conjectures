@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **204** | 125 ✅ · 10 🟢 · 69 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1726 [modules](lean/README.md) · 12282 [declarations](lean/proofs.json) |
+| **205** | 125 ✅ · 10 🟢 · 70 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1730 [modules](lean/README.md) · 12298 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -218,6 +218,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Optimal collection laws for seven coupons](results/seven-coupons/) | Both models have unique mean minimizers up to relabeling. We classify every optimizer at each deadline and disprove simultaneous comparison for three omissions. | [🟢](lean/SevenAnswer.lean) | [Proof](results/seven-coupons/PROOF.md) |
 | [Peak efficiency of random committees](results/committee-peaks/) | At twelve points the integer peaks reverse. The even middle layer is uniquely optimal. | [🟢](lean/BurnsAnswer.lean) | [Proof](results/committee-peaks/PROOF.md) |
 | [Maximum matching suggestions with capacities two and three](results/suggested-matching/) | With integral arrival rates, a balanced maximum 3-matching gives at least 0.636. The sharp two-suggestion ratio is 2(1−exp(−3))/3. | [🟢](lean/SuggestedMatching.lean) | [Proof](results/suggested-matching/PROOF.md) |
+| [Deterministic rounding for weighted voting games](results/integer-rounding/) | A rational scale in the prescribed interval can be found in polynomial time. Nearest rounding gives a componentwise factor of n/4 + O(log n). | [🟡](lean/KMSearch.lean) | [Proof](results/integer-rounding/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
