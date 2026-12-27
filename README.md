@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **192** | 124 ✅ · 4 🟢 · 64 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1645 [modules](lean/README.md) · 11442 [declarations](lean/proofs.json) |
+| **193** | 124 ✅ · 5 🟢 · 64 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1649 [modules](lean/README.md) · 11530 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -206,6 +206,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [A polynomial gap for cyclic Cayley hosts](results/cyclic-gap/) | The ratio of cyclic to abelian host orders can grow at least as fast as the fourth root of the number of vertices, even for connected graphs. | [🟡](lean/CayleyPrediction.lean) | [Proof](results/cyclic-gap/PROOF.md) |
 | [Discrete dispersive orders](results/dispersion/) | The proposed gap rule fails transitivity. A transitive extension respecting nested ranges forces classical dispersive order. | [🟡](lean/Dispersion.lean) | [Proof](results/dispersion/PROOF.md) |
 | [Rank-PJR+ exchanges on a single-peaked axis](results/peak-exchange/) | Every strict single-peaked profile admits rank-PJR+ committees. Any two are connected by at most 2k²(m−1)+k one-for-one exchanges. | [✅](lean/PeakExchange.lean) | [Proof](results/peak-exchange/PROOF.md) |
+| [Product formulas for restricted overpartitions](results/overpartition-dissection/) | The two predicted products modulo three hold. A separate argument also gives the formula modulo five. | [🟢](lean/DissectionSections.lean) | [Proof](results/overpartition-dissection/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
