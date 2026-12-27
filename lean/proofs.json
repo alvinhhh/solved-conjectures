@@ -1675,5 +1675,15 @@
   "LinkedStarEmbed": ["LinkedStar.Copy", "LinkedStar.attach_leaves", "LinkedStar.rooted_copy", "LinkedStar.intermediate_copy"],
   "TurnpikeBands": ["ServiceTurnpike.fresh", "ServiceTurnpike.band", "ServiceTurnpike.fresh_step", "ServiceTurnpike.fresh_anti", "ServiceTurnpike.band_anti", "ServiceTurnpike.reserve_size", "ServiceTurnpike.reserve_after", "ServiceTurnpike.surprise", "ServiceTurnpike.batch", "ServiceTurnpike.relax", "ServiceTurnpike.stop_bound", "ServiceTurnpike.reveal_bound", "ServiceTurnpike.forced", "ServiceTurnpike.lower_batch", "ServiceTurnpike.forced_batch"],
   "TurnpikePacking": ["ServiceTurnpike.active", "ServiceTurnpike.debit", "ServiceTurnpike.packed", "ServiceTurnpike.active_iff", "ServiceTurnpike.debit_sum", "ServiceTurnpike.can_pack", "ServiceTurnpike.prescribed_first", "ServiceTurnpike.small_reserve"],
-  "TurnpikePlan": ["ServiceTurnpike.shortRun", "ServiceTurnpike.scheduled", "ServiceTurnpike.shortRun_add", "ServiceTurnpike.after_long", "ServiceTurnpike.first_long", "ServiceTurnpike.scheduled_eq", "ServiceTurnpike.chosen_stop", "ServiceTurnpike.realization"]
+  "TurnpikePlan": ["ServiceTurnpike.shortRun", "ServiceTurnpike.scheduled", "ServiceTurnpike.shortRun_add", "ServiceTurnpike.after_long", "ServiceTurnpike.first_long", "ServiceTurnpike.scheduled_eq", "ServiceTurnpike.chosen_stop", "ServiceTurnpike.realization"],
+  "TVFamily": ["ThreeVote.Family.parameters", "ThreeVote.Family.integer_identity", "ThreeVote.Family.score_gap", "ThreeVote.Family.score_tight", "ThreeVote.Family.tight_box"],
+  "TVSlack": ["ThreeVote.Family.column_bounds", "ThreeVote.Family.slack_expansion", "ThreeVote.Family.tests"],
+  "TVReal": ["ThreeVote.Family.fits_real", "ThreeVote.Family.least_real", "ThreeVote.Family.reduced", "ThreeVote.Family.original_quota"],
+  "TVInteger": ["ThreeVote.Family.fits_integer", "ThreeVote.Family.least_integer"],
+  "TVOriginal": ["ThreeVote.Family.translate", "ThreeVote.Family.real_minimum", "ThreeVote.Family.integer_minimum", "ThreeVote.Family.distinct_types"],
+  "TVComparison": ["ThreeVote.Farey.dominates"],
+  "TVWalls": ["ThreeVote.Farey.choose_correction", "ThreeVote.Farey.corrected_witness", "ThreeVote.Farey.axis_bounds"],
+  "TVOrder": ["ThreeVote.Farey.loser", "ThreeVote.Farey.simultaneous"],
+  "TVSign": ["ThreeVote.Farey.one_sign", "ThreeVote.Farey.ordered_of_slice"],
+  "TVForbidden": ["ThreeVote.Farey.positive_wins"]
 }
