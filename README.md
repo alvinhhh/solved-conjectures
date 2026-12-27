@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **191** | 123 ✅ · 4 🟢 · 64 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1644 [modules](lean/README.md) · 11414 [declarations](lean/proofs.json) |
+| **192** | 124 ✅ · 4 🟢 · 64 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1645 [modules](lean/README.md) · 11442 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -205,6 +205,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Uniform weak limits of wrapped ranks](results/wrapped/) | A continuous representative on the circle is necessary and sufficient. A linear density already gives a counterexample. | [🟡](lean/WrapMoment.lean) | [Proof](results/wrapped/PROOF.md) |
 | [A polynomial gap for cyclic Cayley hosts](results/cyclic-gap/) | The ratio of cyclic to abelian host orders can grow at least as fast as the fourth root of the number of vertices, even for connected graphs. | [🟡](lean/CayleyPrediction.lean) | [Proof](results/cyclic-gap/PROOF.md) |
 | [Discrete dispersive orders](results/dispersion/) | The proposed gap rule fails transitivity. A transitive extension respecting nested ranges forces classical dispersive order. | [🟡](lean/Dispersion.lean) | [Proof](results/dispersion/PROOF.md) |
+| [Rank-PJR+ exchanges on a single-peaked axis](results/peak-exchange/) | Every strict single-peaked profile admits rank-PJR+ committees. Any two are connected by at most 2k²(m−1)+k one-for-one exchanges. | [✅](lean/PeakExchange.lean) | [Proof](results/peak-exchange/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
