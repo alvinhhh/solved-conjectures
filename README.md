@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **203** | 125 ✅ · 9 🟢 · 69 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1725 [modules](lean/README.md) · 12258 [declarations](lean/proofs.json) |
+| **204** | 125 ✅ · 10 🟢 · 69 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1726 [modules](lean/README.md) · 12282 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -217,6 +217,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Least integer weights for three voter types](results/three-type-voting/) | When equivalent voters receive equal weights, one integer representation minimizes every weight simultaneously. Every reduced denominator occurs at the real optimum. | [🟡](lean/TVOriginal.lean) | [Proof](results/three-type-voting/PROOF.md) |
 | [Optimal collection laws for seven coupons](results/seven-coupons/) | Both models have unique mean minimizers up to relabeling. We classify every optimizer at each deadline and disprove simultaneous comparison for three omissions. | [🟢](lean/SevenAnswer.lean) | [Proof](results/seven-coupons/PROOF.md) |
 | [Peak efficiency of random committees](results/committee-peaks/) | At twelve points the integer peaks reverse. The even middle layer is uniquely optimal. | [🟢](lean/BurnsAnswer.lean) | [Proof](results/committee-peaks/PROOF.md) |
+| [Maximum matching suggestions with capacities two and three](results/suggested-matching/) | With integral arrival rates, a balanced maximum 3-matching gives at least 0.636. The sharp two-suggestion ratio is 2(1−exp(−3))/3. | [🟢](lean/SuggestedMatching.lean) | [Proof](results/suggested-matching/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
