@@ -1,0 +1,7 @@
+# Problem and scope
+
+* [Jonathan Burns, *On Occupancy Moments and Bloom Filter Efficiency*, arXiv:1908.04810v1](https://arxiv.org/abs/1908.04810v1). The classic model samples an independent uniform subset per item and tests an independent query. See [§3.2.2, equations (59)–(60)](https://arxiv.org/pdf/1908.04810v1#page=27). [Corollary 27](https://arxiv.org/pdf/1908.04810v1#page=36) uses a real optimizer for the one-bit case. [Conjecture 28 and (75)](https://arxiv.org/pdf/1908.04810v1#page=37) discuss comparisons of peaks and the global maximum for the classic filter. The interpolation here replaces $n$ by $r$ in (60). This is a mathematical extension of a count of inserted items.
+* [NIST Digital Library of Mathematical Functions, §18.5(ii)](https://dlmf.nist.gov/18.5#ii). The normalization in [the positive interpolation proof](POSITIVE.md) uses the shifted Jacobi polynomials $P_n^{(0,d)}(2z-1)$. Their identities used here follow by differentiation and integration by parts.
+* The [Pith entry for Burns](https://pith.science/paper/1908.04810) is relevant to the domain of the peak. The analysis of real versus integer loads here concerns one source conjecture.
+
+Searches through 27 December 2026 by identifier, title, author, peak efficiency, committee sampling and interpolation terms located no earlier proof of the lower-half theorem or the unrestricted sign change. These searches have limited coverage and establish no priority.

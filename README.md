@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **202** | 125 ✅ · 8 🟢 · 69 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1719 [modules](lean/README.md) · 12222 [declarations](lean/proofs.json) |
+| **203** | 125 ✅ · 9 🟢 · 69 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1725 [modules](lean/README.md) · 12258 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -216,6 +216,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Scheduling two-point jobs on parallel machines](results/turnpike/) | Serving fresh jobs first is optimal with at least k(m−1)+1 unstarted jobs for lengths 1 and k+1. An explicit threshold also works for every pair of positive integer lengths. | [🟡](lean/TurnpikePlan.lean) | [Proof](results/turnpike/PROOF.md) |
 | [Least integer weights for three voter types](results/three-type-voting/) | When equivalent voters receive equal weights, one integer representation minimizes every weight simultaneously. Every reduced denominator occurs at the real optimum. | [🟡](lean/TVOriginal.lean) | [Proof](results/three-type-voting/PROOF.md) |
 | [Optimal collection laws for seven coupons](results/seven-coupons/) | Both models have unique mean minimizers up to relabeling. We classify every optimizer at each deadline and disprove simultaneous comparison for three omissions. | [🟢](lean/SevenAnswer.lean) | [Proof](results/seven-coupons/PROOF.md) |
+| [Peak efficiency of random committees](results/committee-peaks/) | At twelve points the integer peaks reverse. The even middle layer is uniquely optimal. | [🟢](lean/BurnsAnswer.lean) | [Proof](results/committee-peaks/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 

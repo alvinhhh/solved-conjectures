@@ -1717,5 +1717,11 @@
   "SevenConvex": ["SevenCoupons.pairDenom", "SevenCoupons.pairDenom_pos", "SevenCoupons.reciprocal_chord", "SevenCoupons.mean_curvature", "SevenCoupons.mean_midpoint"],
   "SevenMean": ["SevenCoupons.OptimalMass", "SevenCoupons.best_clock_le", "SevenCoupons.block_of_best", "SevenCoupons.mass_unique", "SevenCoupons.one_mass", "SevenCoupons.minimum_bound", "SevenCoupons.minimum_iff", "SevenCoupons.optimal_mean"],
   "SevenSeries": ["SevenCoupons.partialMean", "SevenCoupons.partial_next", "SevenCoupons.partial_error", "SevenCoupons.clock_hasSum", "SevenCoupons.missed_lower", "SevenCoupons.summable_regular"],
-  "SevenExpectation": ["SevenCoupons.expectation", "SevenCoupons.clock_expectation", "SevenCoupons.infinite_expectation", "SevenCoupons.block_expectation", "SevenCoupons.unrestricted_mean", "SevenCoupons.minimum_expectation"]
+  "SevenExpectation": ["SevenCoupons.expectation", "SevenCoupons.clock_expectation", "SevenCoupons.infinite_expectation", "SevenCoupons.block_expectation", "SevenCoupons.unrestricted_mean", "SevenCoupons.minimum_expectation"],
+  "BurnsLoad": ["CommitteePeak.one", "CommitteePeak.two", "CommitteePeak.tangent", "CommitteePeak.geometric", "CommitteePeak.one_min", "CommitteePeak.two_min", "CommitteePeak.reversal", "CommitteePeak.all_loads"],
+  "BurnsDraws": ["CommitteePeak.draws", "CommitteePeak.good", "CommitteePeak.hit", "CommitteePeak.count_draws", "CommitteePeak.count_one", "CommitteePeak.count_two", "CommitteePeak.hit_one", "CommitteePeak.hit_two"],
+  "BurnsPeak": ["CommitteePeak.bits", "CommitteePeak.UniquePeak", "CommitteePeak.bits_lt", "CommitteePeak.peak_one", "CommitteePeak.peak_two", "CommitteePeak.twelve"],
+  "BurnsAnswer": ["CommitteePeak.randomHit", "CommitteePeak.randomHit_eq", "CommitteePeak.model_one", "CommitteePeak.model_two", "CommitteePeak.integer_reversal"],
+  "CommitteeReal": ["CommitteeReal.value", "CommitteeReal.at_one", "CommitteeReal.negative", "CommitteeReal.continuous_value", "CommitteeReal.small_values", "CommitteeReal.unbounded_efficiency"],
+  "CommitteeInterpolation": ["CommitteeReal.interpolation", "CommitteeReal.sixty_four", "CommitteeReal.unrestricted_failure"]
 }

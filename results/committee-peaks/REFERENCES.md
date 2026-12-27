@@ -1,0 +1,13 @@
+# Problem and prior work
+
+[Jonathan Burns, *On Occupancy Moments and Bloom Filter Efficiency*](https://arxiv.org/abs/1908.04810), arXiv:1908.04810v1, 13 August 2019.
+
+* In [§3.2.2, equations (59) and (60) on page 27](https://arxiv.org/pdf/1908.04810v1#page=27), the classic filter uses a uniform subset of $k$ distinct positions per stored item. Conditional on the occupied set, a new independent query is covered with probability $\binom Xk/\binom mk$. We use Burns's exact probability. The model with replacement within a draw is different.
+* [Pages 33–34](https://arxiv.org/pdf/1908.04810v1#page=34) give the efficiency in bits and optimize over $n\ge1$. [Conjecture 28 and equation (75) on page 37](https://arxiv.org/pdf/1908.04810v1#page=37) concern the increase of the peaks up to the middle layer, and the location and value of the global maximum. For the integer experiment, the first assertion fails. The second holds, including its specified false positive probability.
+* The peak definition omits an explicit integer qualifier. In the nearby [Corollary 27 and its proof on pages 35–36](https://arxiv.org/pdf/1908.04810v1#page=36), the standard filter is analyzed using a real optimizer, which in general is not an attainable item count. The one-point curves of the standard and classic filters agree. Our [real-load comparison](PROOF.md#real-loads) shows the distinction matters at twelve boxes. The integer claims concern positive integer loads. The [supplement](real/README.md) studies real exponents in equation (60) separately.
+
+## Ingredients and search scope
+
+The comparison for all fixed committee sizes uses the [Hermite–Lindemann theorem](https://archive.lib.msu.edu/crcmath/math/math/l/l284.htm) and [equidistribution under irrational rotation](https://people.math.osu.edu/costin.9/6212-2019/C.pdf#page=14). For $m=12$ the proof uses rational comparisons and elementary inequalities only.
+
+A [Pith assessment](https://pith.science/paper/1908.04810) discusses the load convention. The issue of rounding is distinct from the exact reversal, the global maximum, and the distribution of reversed peaks. Targeted searches through 27 December 2026 by the title, author, identifier, conjecture number, committee model and peak terminology, including [DataCite](https://api.datacite.org/dois?query=titles.title%3A%28%22Bloom+filter+efficiency%22+OR+%22Burns+conjecture%22+OR+%22classic+Bloom+filter%22%29+OR+relatedIdentifiers.relatedIdentifier%3A%2210.48550%2FarXiv.1908.04810%22), found no earlier resolution of the integer questions. The checks depend on indexing and accessible text. Priority remains unconfirmed.

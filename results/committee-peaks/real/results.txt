@@ -1,0 +1,4 @@
+PASS even m=4..158, 1 <= k < m/2, 0 <= x <= 4/5
+pairs=3081 accepted_intervals=78053 max_depth=14
+minimum rounded lower bound on log gap=147608296551426/18446744073709551616
+attained by certificate at m=70 k=31 i=7 depth=7
