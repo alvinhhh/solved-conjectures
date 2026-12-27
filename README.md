@@ -7,7 +7,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **186** | 122 ✅ · 4 🟢 · 60 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1631 [modules](lean/README.md) · 11208 [declarations](lean/proofs.json) |
+| **187** | 122 ✅ · 4 🟢 · 61 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1635 [modules](lean/README.md) · 11254 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Catalogue
@@ -200,6 +200,7 @@ Each entry links to the source, the complete argument, the closest prior work lo
 | [Correlation gap under nonnegative pairwise covariances](results/positive-gap/) | For every nonnegative increasing set function the sharp gap is $4/3$, even with nonnegative correlations required between all pairs of inclusion events. | [✅](lean/GapOptima.lean) | [Proof](results/positive-gap/PROOF.md) |
 | [Constructing complete mappings of matrix monoids](results/matrix-complete-mappings/) | Explicit output-polynomial constructions cover all proper principal factors and all full linear monoids that have a complete mapping. | [🟡](lean/MatrixMatched.lean) | [Proof](results/matrix-complete-mappings/PROOF.md) |
 | [Vertex-transitive completions of oriented graphs](results/transitive-completion/) | The worst minimum host order for a connected oriented graph on $k$ vertices is $(1+o(1))k^2$, both for ordinary and induced containment. | [🟡](lean/VtOrbitalCount.lean) | [Proof](results/transitive-completion/PROOF.md) |
+| [When cycle profiles distinguish order polynomials](results/order-collisions/) | A bounded test on matching counts characterizes all graphs with no collisions. A split obstruction determines when adding leaves can remove every collision. | [🟡](lean/CollisionHistogram.lean) | [Proof](results/order-collisions/PROOF.md) |
 
 **Previously resolved · excluded from the original results above**
 
