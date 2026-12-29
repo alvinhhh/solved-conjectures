@@ -2,7 +2,7 @@
 
 ## 1. The question and the answer
 
-In the colouring game Alice and Bob alternately colour one uncoloured vertex properly from a fixed palette. Alice starts. She wins if they finish the graph. A part of a complete multipartite graph is **open** once it contains a coloured vertex. The **fixing move** opens the last part.
+In the colouring game Alice and Bob alternately colour one uncoloured vertex properly from a fixed palette. Alice starts. She wins if they finish the graph. Bob wins as soon as any uncoloured vertex has no legal colour, even if a different vertex can still be played. A part of a complete multipartite graph is **open** once it contains a coloured vertex. The **fixing move** opens the last part.
 
 **Theorem.** On every complete multipartite graph, Bob's strategy $(B1')$ of Obszarski, Turowski and Zięba is optimal. Until the fixing move, Bob can use the following rule.
 
@@ -10,9 +10,9 @@ In the colouring game Alice and Bob alternately colour one uncoloured vertex pro
 2. Otherwise, among open parts with uncoloured vertices choose one with the fewest left, if any.
 3. With no such part, open a largest part if its size is at least three. If all remaining sizes are one or two, open a smallest part.
 
-Bob uses a fresh colour whenever possible. All ties in these instructions are immaterial. Optimality means that if Bob can win with the given palette, these choices win for him.
+Bob uses a fresh colour whenever possible. Otherwise he reuses any colour already present in the chosen part. All ties in these instructions are immaterial. Optimality means that if Bob can win with the given palette, these choices win for him.
 
-This answers [Open problem 1 on page 10 of the 2023 version](https://arxiv.org/pdf/2304.12073v2#page=10), also a conjecture in [version 1](https://arxiv.org/pdf/2304.12073v1). The authors proposed the strategy and reported a search through twenty vertices. In [version 3](https://arxiv.org/pdf/2304.12073v3), Turowski, Obszarski and Zięba give a polynomial algorithm. Their Theorem 23 allows Bob to choose between the largest remaining sizes of the two parities. We show how to make this choice directly. [Jayasinghe, Section 5](https://arxiv.org/pdf/2610.12508v1#page=7) discusses the general question after establishing a special case. Open problem 2 in version 2 asks separately for a general formula for the game chromatic number.
+This answers [Open problem 1 on page 10 of the 2023 version](https://arxiv.org/pdf/2304.12073v2#page=10), also a conjecture in [version 1](https://arxiv.org/pdf/2304.12073v1). The authors proposed the strategy and reported a search through twenty vertices. In [version 3](https://arxiv.org/pdf/2304.12073v3), Turowski, Obszarski and Zięba give a polynomial algorithm. Their Theorem 23 allows Bob to choose between the largest remaining sizes of the two parities. We show how to make this choice directly. The rule here is $(B1')$ of version 2, with its special provision for sizes one and two. The earlier $(B1)$ in Definition 4 of version 3 always opens a largest part when none is partially filled. [Jayasinghe, Section 5](https://arxiv.org/pdf/2610.12508v1#page=7) discusses the general question after establishing a special case. Open problem 2 in version 2 asks separately for a general formula for the game chromatic number.
 
 ## 2. The numerical game
 

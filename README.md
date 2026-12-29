@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **220** | 137 ✅ · 13 🟢 · 70 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1906 [modules](lean/README.md) · 13887 [declarations](lean/proofs.json) |
+| **220** | 138 ✅ · 13 🟢 · 69 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1927 [modules](lean/README.md) · 13975 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -199,7 +199,7 @@ The count includes named conjectures, open questions and research directions. An
 | [169. Wang’s balanced spider threshold](results/wang-spider-threshold/) | For every $p\ge5$, the last tie occurs at $p\lfloor(p-2)^2/4\rfloor+2$. | [✅](lean/SpiderWang.lean) | [Proof](results/wang-spider-threshold/PROOF.md) |
 | [170. Dailly’s fixed-size connected subtraction game on trees](results/fixed-size-trees/) | For fixed $d\ge1$, each move deletes a connected set of $d$ vertices, leaving a connected or empty graph. On every finite tree, all maximal plays have the same length $L$ and the Grundy value is $L\bmod 2$. | [✅](lean/FixedTree.lean) | [Proof](results/fixed-size-trees/PROOF.md) |
 | [171. Araújo et al. on partial inner automorphism monoids](results/inner-monoid-classes/) | For any semigroup, natural conjugacy and local units determine when its partial inner automorphism monoid is Clifford, a semilattice or a chain, with or without zero. | [✅](lean/InnerClasses.lean) | [Proof](results/inner-monoid-classes/PROOF.md) |
-| [172. An optimal opening rule for Bob on every complete multipartite graph](results/largest-opening/) | Obszarski, Turowski and Zięba, Open problem 1 in version 2. Strategy (B1′) is optimal. At an empty pool Bob opens a largest part if its size is at least three and a smallest part otherwise. | [🟡](lean/BobExchange.lean) | [Proof](results/largest-opening/PROOF.md) |
+| [172. An optimal opening rule for Bob on every complete multipartite graph](results/largest-opening/) | Obszarski, Turowski and Zięba, Open problem 1 in version 2. Strategy (B1′) is optimal for every palette and every tie-break. When Bob must open a part, he takes a largest one if its size is at least three and a smallest one otherwise. | [✅](lean/BobAnswer.lean) | [Proof](results/largest-opening/PROOF.md) |
 | [173. Strict switching in bottom-up tree automata](results/strict-tree-blocks/) | Two components with a single shared state refute Conjecture 1 for every exact block length, including one. | [✅](lean/BoardAnswer.lean) | [Proof](results/strict-tree-blocks/PROOF.md) |
 | [174. Borrego-Morell and Pijeira-Cabrera · differential orthogonality](results/differential-zeros/) | Neither real-zero conjecture holds. The sharp counts follow from the orthogonality lower bound and parity. | [🟡](lean/SharpZeros.lean) | [Proof](results/differential-zeros/PROOF.md) |
 | [175. When a minority can veto without deciding](results/minority-veto/) | Yoshimura, §3.2. The RAT-degree attains its upper bound exactly when every minority ballot list leaves all alternatives possible or fixes the winner. | [✅](lean/TopsListAnswer.lean) | [Proof](results/minority-veto/PROOF.md) |
