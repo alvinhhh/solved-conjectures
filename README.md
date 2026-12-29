@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **216** | 128 ✅ · 13 🟢 · 75 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1783 [modules](lean/README.md) · 12807 [declarations](lean/proofs.json) |
+| **216** | 129 ✅ · 13 🟢 · 74 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1793 [modules](lean/README.md) · 12862 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -208,7 +208,7 @@ The count includes named conjectures, open questions and research directions. An
 | [178. Cazenave on Laplacian energy, N2b](results/laplacian-energy/) | A connected graph on 40 vertices has energy at most 64, below the proposed lower bound of 66. | [✅](lean/EnergyAnswer.lean) | [Proof](results/laplacian-energy/PROOF.md) |
 | [179. Becker et al. · unidirectional order graphs](results/order-graphs/) | The edge lower bound of Theorem 7 is asymptotically exact. Reserving logarithmically many attributes lets each history serve many prefix chains. | [🟡](lean/SharedCover.lean) | [Proof](results/order-graphs/PROOF.md) |
 | [180. Prunescu and Shunia on reversing division and remainder](results/recurrence-mod-div/) | Two quotient digits give an arithmetic proof of the remainder-first formula for recurrence terms. A common factor removes the correction for every $n\ge1$. | [✅](lean/ModDivOffset.lean) | [Proof](results/recurrence-mod-div/PROOF.md) |
-| [181. Counting folded partitions](results/folded-partitions/) | Finite binomial sums for both fold counts and rational generating functions at fixed Durfee size. | [🟡](lean/FoldSuffix.lean) | [Proof](results/folded-partitions/PROOF.md) |
+| [181. Counting folded partitions](results/folded-partitions/) | Finite binomial sums count partitions whose folds have decreasing heights and those whose strips decrease individually. A single period across a boundary can offset several rises. | [✅](lean/FoldAnswer.lean) | [Proof](results/folded-partitions/PROOF.md) |
 | [182. Böhm et al. · One approval and Simpson diversity](results/housing-vacancy/) | A polynomial-time algorithm finds an agent-stable assignment or decides that none exists when each applicant approves at most one unit. | [🟡](lean/HousingVacancy.lean) | [Proof](results/housing-vacancy/PROOF.md) |
 | [183. The exponential remainder in Filmus, Oren and Soundararajan’s Conjecture 5.3 (November 2016)](results/median-voter/) | False for the lower median of normalized uniform draws. Every interior quota interval contains a fixed quota where the error fails to be $o(n^{-2})$ along even sizes. | [✅](lean/FosMedian.lean) | [Proof](results/median-voter/PROOF.md) |
 | [184. Product formulas for restricted overpartitions](results/overpartition-dissection/) | The two predicted products modulo three hold. A separate argument also gives the formula modulo five. | [🟢](lean/DissectionSections.lean) | [Proof](results/overpartition-dissection/PROOF.md) |
