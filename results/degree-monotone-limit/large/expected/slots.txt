@@ -1,0 +1,6 @@
+even intercepts (2, 0, 2) slopes (3, 2, 3)
+odd intercepts (1, 1) slopes (1, 1)
+D 6 leaves 12 internal 10 metrics OK
+D 9 leaves 32 internal 30 metrics OK
+D 6 two trees 4 hubs 72 supports OK
+D 9 two trees 12 hubs 192 supports OK

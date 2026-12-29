@@ -1,0 +1,12 @@
+8 19 ab ac ad ae af ag ah bc bd be bf cd ce cg de dg ef fh gh
+9 19 ab ac ad ae af bc bd be bg cd cf cg df dg eh ei fh gi hi
+10 16 ab ac ad ae bc bd bf cd ch di ef ej fg gh hi ij
+11 21 ab ac ad af ag bc be bf bh cd ce de di ek fg fh gh gi hk ij jk
+12 22 ab ac ad ae af bc bd be bf cd ci cj dg dh eg eh fi fj gk hl il jk
+13 21 ab ak al bc bk cd cm dl dm ef ej ek fg fk gh gl hi hl ij im jm
+14 22 ab ad ae aj bf bk bl cg ch ci cm de dh ef fg gh ij in jk kl lm mn
+15 24 ab af am bc bm cd cm de dn ef en fo gh gl gm hi hn ij in jk jo kl ko lo
+16 25 ab ae am ao be bj bn cd cf ch cp dg dk dp ef fg gh hi ij jk kl lm mn no op
+17 26 ab af ao bc bo cd co de dp ef ep fq gh gn hi hp ij jk jo kl kp lm lq mn mq nq
+18 27 ab aq bc bo cd cq de dr ef er fg fp go hi ho ij io jk jq kl kp lm lr mn mp np qr
+19 29 ab ap ar bc cd cp de dr ef es fg fs gh gq hi ij ip jk jr kl kq lm ls mn mq no op oq rs

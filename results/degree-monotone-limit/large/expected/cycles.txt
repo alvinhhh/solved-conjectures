@@ -1,0 +1,4 @@
+h 0 margin at t=6 4838 slope 1435
+h 1 margin at t=6 9758/3 slope 3403/3
+h None margin at t=6 2091 slope 2337
+All arithmetic checks passed.

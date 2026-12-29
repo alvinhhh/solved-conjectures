@@ -1,0 +1,16 @@
+7 12 ab ac ad ae bc bd bf cd cf de eg fg
+8 15 ab ac ad ae af bf bg bh cd ce cg de dh ef gh
+9 15 ab ac ad ae bc bf bg ch ci df dh eg ei fh gi
+10 17 af ag ah ai bc bd be bf cd ce cg de dh ei fj gj hi
+11 18 ab ad ae ah bf bg bi cd cg cj ck de ef fg hi hk ij jk
+12 18 ad ae af al bg bi bj bk cd cl de ef fg gh hi ij jk kl
+13 20 ad af ag ak bc be bh bi ch cj ck de dl em fg fl gh ij im jk
+14 21 ad ag ah ak bc be bi bl cf cj cm de dl ef fg gm hi hn ij jk kn
+15 22 ad ae af ah bg bi bj bk cl cm cn co de dl ef fg gm hi hn ij jk ko
+16 24 ab ae af ai bg bn bo cj ck cm cp de dp ef fg gh hi ij jk kl lm mn no op
+17 25 ad ae af aj be bg bh bm ci ck cl cn do dp eq fg fo gh hi in jk jp kl lm mq
+18 27 ae ag ak ap bh bl bm br cf cj co cq de dr ef fg gh hi ij jk kl lm mn no op pq qr
+19 27 af al ar as bg bm bp bs ch ck cq cs de dr ef fg gh hi ij jk kl lm mn no op pq qr
+20 30 ag al ao ap bi bn bo bp cd ch cq cr dm ds dt ef en fg gh hi ij jk kl lm mn op qr qt rs st
+21 30 af al ar as bg bm bp bt ch ck cq cu de dr ef fg gh hi ij jk kl lm mn no op pq qr st su tu
+22 32 ag al ao aq bi bn bo bt cd ch cr cv dm ds dv ef en fg gh hi ij jk kl lm mn op pq qr rs st tu uv

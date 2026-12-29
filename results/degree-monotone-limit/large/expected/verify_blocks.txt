@@ -1,0 +1,4 @@
+tree 9 n 316 e 455 density 455/316 raises 316 insertions 49315
+cycle 9 n 164 e 240 density 60/41 raises 164 insertions 13126
+tree 10 n 480 e 695 density 139/96 raises 480 insertions 114265
+cycle 10 n 205 e 300 density 60/41 raises 205 insertions 20610

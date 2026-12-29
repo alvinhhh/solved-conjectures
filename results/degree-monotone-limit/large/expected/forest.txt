@@ -1,0 +1,8 @@
+diameter shapes placements feasible equality
+1 1 6 0 0
+2 2 14 0 0
+3 3 25 0 0
+4 10 89 0 0
+5 28 243 21 1
+6 196 1454 27 1
+7 1596 8114 41 1

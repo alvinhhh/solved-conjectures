@@ -1,0 +1,4 @@
+k 10 trees 2 n 192 e 278 density 139/96 raises 192 insertions 18058
+k 10 trees 3 n 288 e 417 density 139/96 raises 288 insertions 40911
+k 13 trees 2 n 520 e 758 density 379/260 raises 520 insertions 134182
+k 13 trees 3 n 780 e 1137 density 379/260 raises 780 insertions 302673

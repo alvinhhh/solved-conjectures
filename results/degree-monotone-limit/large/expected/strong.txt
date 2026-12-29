@@ -1,0 +1,1 @@
+2167 inequalities passed. Three-branch slack in thousandths: 32 and 8000.
