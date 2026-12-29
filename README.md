@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **223** | 140 ✅ · 13 🟢 · 70 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2000 [modules](lean/README.md) · 14431 [declarations](lean/proofs.json) |
+| **223** | 140 ✅ · 13 🟢 · 70 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2006 [modules](lean/README.md) · 14504 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -180,7 +180,7 @@ The count includes named conjectures, open questions and research directions. An
 | [150. The sharp bound for palindromic conjugates](results/theta-conjugates/) | Currie, Maity and Rampersad, §7, and AFTD OP-4089. A nonfixed word has at most three distinct fixed conjugates under an antimorphic involution. Three occur. | [✅](lean/ThetaConjugates.lean) | [Proof](results/theta-conjugates/PROOF.md) |
 | [151. Araújo et al. · Problem 7.7](results/action-tables/) | Canonical tables describe partial inner automorphisms of equivariant endomorphisms for any group acting on a finite set, including nonabelian groups. | [✅](lean/ActionInner.lean) | [Proof](results/action-tables/PROOF.md) |
 | [152. Attacking robbers on triangle-free graphs](results/attacking-robber/) | For every $k\ge1$ a connected triangle-free graph has ordinary cop number $k$ and attacking cop number $2k$. This answers Question 7.1. | [✅](lean/BackupAnswer.lean) | [Proof](results/attacking-robber/PROOF.md) |
-| [153. Partial inner automorphisms on finite chains](results/chain-transformations/) | Araújo et al., three cases of Problem 7.8. Explicit normal forms, multiplication and counts for partial transformations and for partial or total nondecreasing maps. Lean verifies the rank-one representation. | [🟡](lean/ChainAnswer.lean) | [Proof](results/chain-transformations/PROOF.md) |
+| [153. Partial inner automorphisms on finite chains](results/chain-transformations/) | Araújo et al., Problem 7.8. All nine ordered families in §14.1 of reference 26 have explicit descriptions. For three of the six regressive families the product is intersection. The others use pairs of labelled partitions. | [🟡](lean/RegCatalogue.lean) | [Proof](results/chain-transformations/PROOF.md) |
 | [154. Comparisons in frustrated parking functions](results/frustrated-parking/) | An exact recurrence gives the joint distribution of ascents, descents and plateaus in the preference word at every length, answering Question 4.2 of Hallam, Molebash and Porter. | [✅](lean/FrustratedAnswer.lean) | [Proof](results/frustrated-parking/PROOF.md) |
 | [155. Chen and Yeung · joint perfect codes](results/joint-perfect-codes/) | With positive detection width $s$, equality holds exactly for binary complementary pairs of length $2c+s+1$. Crossing any correction-ball boundary forces the replacement symbol. | [✅](lean/JointAnswer.lean) | [Proof](results/joint-perfect-codes/PROOF.md) |
 | [156. When cycle profiles distinguish order polynomials](results/order-collisions/) | A bounded test on matching counts characterizes all graphs with no collisions. A split obstruction determines when adding leaves can remove every collision. | [🟡](lean/CollisionHistogram.lean) | [Proof](results/order-collisions/PROOF.md) |

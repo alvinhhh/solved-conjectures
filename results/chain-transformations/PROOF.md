@@ -1,6 +1,6 @@
 # Partial inner automorphisms of three finite transformation monoids
 
-[Question and scope](README.md) · [Finite checks](verify.py)
+[Question and scope](README.md) · [Six regressive families](PRODUCTS.md) · [Finite checks](verify.py)
 
 Let $X=\{1,\ldots,n\}$ with $n\ge1$. Write $PT_n$ for all partial maps on $X$, $PO_n$ for those nondecreasing on their domain, and $O_n$ for the total members of $PO_n$. Domains can have gaps. We use right actions as in [Section 5](https://arxiv.org/pdf/2605.00041v1), so $x(ab)=(xa)b$, including propagation of undefined values. For a monoid $S$, put
 

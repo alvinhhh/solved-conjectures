@@ -1,10 +1,20 @@
 # Partial inner automorphisms of finite transformation monoids
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean theorem](../../lean/ChainAnswer.lean) · [Finite checks](verify.py)
+[Catalogue](../../README.md) · [Ordered and partial maps](PROOF.md) · [Regressive maps](REGRESSIVE.md) · [Lean theorem](../../lean/ChainAnswer.lean) · [Finite checks](verify.py)
 
-**🟡 Partial Lean · Unrefereed · 25 December 2026 UTC**
+**🟡 Partial Lean · Unrefereed · 29 December 2026 UTC**
 
-[Araújo et al., Problem 7.8](https://arxiv.org/pdf/2605.00041v1#page=24) ask how their description for all transformations extends to other transformation semigroups. We give explicit normal forms, the exact realizability conditions, multiplication and counts of elements and idempotents for three finite families. The question includes further semigroups.
+[Araújo et al., Problem 7.8](https://arxiv.org/pdf/2605.00041v1#page=24) ask how their description for all transformations extends to other transformation semigroups. The answer depends on which maps belong to the monoid. In three of the regressive families every partial inner automorphism is a partial identity. In three others it can change the domain, and two labelled partitions record exactly what moves.
+
+Together the two proofs cover **all nine order-related families** in [Ganyushkin and Mazorchuk, §14.1](https://doi.org/10.1007/978-1-84800-281-4_14) and the ambient partial transformation monoid. Problem 7.8 also refers to other semigroups. That broader question remains open here.
+
+## Maps that only move points down
+
+The [six regressive families](REGRESSIVE.md) split into two groups. For $C$, $IF$ and $IC$, multiplication is intersection of subsets. For $F$, $PF$ and $PC$, the [partition rule](PRODUCTS.md) joins the middle partitions and discards labels that cannot survive both steps. The smallest example of a genuine change of domain needs three points in $F$ and just two in $PF$ or $PC$.
+
+## Partial and nondecreasing maps
+
+[The first proof](PROOF.md) gives normal forms, multiplication and counts of elements and idempotents for three families.
 
 * For all partial maps $PT_n$, use labels and disjoint blocks. A label may lie outside every block. Every block without a label costs one extra unit of rank.
 * For nondecreasing partial maps $PO_n$, blocks are ordered and may have gaps. The position of each label relative to each block must be respected.
@@ -35,17 +45,20 @@ A targeted search found no previous list of realizable maps and counts for these
 
 [Theorem 3](PROOF.md#3-a-faithful-representation-on-rank-one-maps) gives an isomorphism for monoids of partial transformations closed under restriction to each nonempty whole fibre. [ChainSlices](../../lean/ChainSlices.lean) defines the hypothesis and proves the domain test. [ChainMove](../../lean/ChainMove.lean) proves transport of whole fibres through arbitrary products. [ChainSlices.rank_one](../../lean/ChainAnswer.lean) proves the monoid isomorphism, including recovery of the full graph. The formal statement allows infinite sets.
 
-The explicit classifications for all three families, their counts, the specialization of the fibre hypothesis and the comparison with increasing partial injections are written arguments. The total-map proof uses points and cuts independently of the fibre theorem.
+The explicit classifications for $PT_n$, $PO_n$ and $O_n$, their counts, the specialization of the fibre hypothesis and the comparison with increasing partial injections are written arguments. The total-map proof uses points and cuts independently of the fibre theorem.
+
+For the six regressive families, [RegCatalogue](../../lean/RegCatalogue.lean) gives the list of maps without repetition in the partition cases. [RegJoin](../../lean/RegJoin.lean) verifies their multiplication. [RegMeet](../../lean/RegMeet.lean) identifies the three Boolean cases. The [counts and generating functions](PRODUCTS.md) are written arguments.
 
 ## Verification
 
 Use the [pinned environment](../../lean/README.md) from the repository root.
 
 ```sh
-(cd lean && lake env python3 -B check.py ChainAnswer)
+(cd lean && lake env python3 -B check.py ChainAnswer RegJ RegChain RegTrace RegCatalogue RegJoin RegMeet)
 python3 -IB results/chain-transformations/verify.py
+python3 -IB results/chain-transformations/verify_regressive.py
 ```
 
-A clean replay checked four modules and 30 named declarations. The only axioms used were `propext`, `Classical.choice` and `Quot.sound`.
+The rank-one proof covers four modules and 30 named declarations. The regressive cases add six modules and 73 declarations. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
-The Python checker compares the entire sets of partial bijections obtained by two routes, direct generation and enumeration of the stated models. It also checks the counts. The default covers $O_n$ and increasing partial injections through $n=4$, and $PO_n$ and $PT_n$ through $n=3$. Add `--full` to include $PO_4$. These finite checks do not establish the general classifications.
+The [regressive checker](verify_regressive.py) compares all six lists through order four and tests 3,778 products. The [first checker](verify.py) compares the entire sets of partial bijections obtained by two routes, direct generation and enumeration of the stated models. It also checks the counts. The default covers $O_n$ and increasing partial injections through $n=4$, and $PO_n$ and $PT_n$ through $n=3$. Add `--full` to include $PO_4$. These finite checks do not establish the general classifications.
