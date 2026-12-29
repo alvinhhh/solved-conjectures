@@ -33,13 +33,16 @@ def by_boundary(n, works):
             if a & (1 << e):
                 continue
             above = works[a | (1 << e)]
-            assert above >= state
+            if not (above >= state):
+                raise ArithmeticError("system decreases when a component is added")
             if above > state:
                 seen |= 1 << e
                 counts[n - a.bit_count() - 1] += 1
-    assert seen == (1 << n) - 1
+    if not (seen == (1 << n) - 1):
+        raise ArithmeticError("irrelevant component")
     p = [Q(c, n * comb(n - 1, i)) for i, c in enumerate(counts)]
-    assert sum(p) == 1
+    if not (sum(p) == 1):
+        raise ArithmeticError("signature does not sum to one")
     return p
 
 
@@ -83,9 +86,12 @@ def compare(p, q, u):
     # Direct evaluation of the dual at reflected time u.
     dy, dfy = values(q, 1-u, Q(1))
     dx, dfx = values(q, 1-w, f)
-    assert Q(1)/u > f/w
-    assert dfy/(1-dy) < dfx/(1-dx)
-    assert (1-dy, dfy, 1-dx, dfx) == (y, fy, x, fx)
+    if not (Q(1)/u > f/w):
+        raise ArithmeticError("component hazard comparison failed")
+    if not (dfy/(1-dy) < dfx/(1-dx)):
+        raise ArithmeticError("reversed hazard comparison failed")
+    if not ((1-dy, dfy, 1-dx, dfx) == (y, fy, x, fx)):
+        raise ArithmeticError("reflected quantities disagree")
     return (fx/x)/(fy/y), fx/fy
 
 
@@ -94,35 +100,44 @@ def check(n, j, k):
     dual = [not value for value in reversed(works)]
     p = by_boundary(n, works)
     q = by_boundary(n, dual)
-    assert q == p[::-1]
-    assert [i for i, z in enumerate(p, 1) if z] == list(range(j, k+1))
+    if not (q == p[::-1]):
+        raise ArithmeticError("dual signature mismatch")
+    if not ([i for i, z in enumerate(p, 1) if z] == list(range(j, k+1))):
+        raise ArithmeticError("unexpected support")
     H = [(n-i) * p[i] / sum(p[i:]) for i in range(k)]
     D = [(i+1) * q[i] / sum(q[:i+1]) for i in range(n-k, n)]
-    assert H == D[::-1] and H[-2] > H[-1]
+    if not (H == D[::-1] and H[-2] > H[-1]):
+        raise ArithmeticError("scaled ratio test failed")
     r = n-k+1
     R = reliability(n, works)
-    assert R[:r] == [0]*r and R[r] == 1 and R[r+1] > 0
-    assert phi_by_signature(p) == [i*c for i, c in enumerate(R)]
+    if not (R[:r] == [0]*r and R[r] == 1 and R[r+1] > 0):
+        raise ArithmeticError("unexpected leading reliability coefficients")
+    if not (phi_by_signature(p) == [i*c for i, c in enumerate(R)]):
+        raise ArithmeticError("density multiplier coefficients differ")
     if n <= 6:
-        assert by_permutation(n, works) == p
-        assert by_permutation(n, dual) == q
+        if not (by_permutation(n, works) == p):
+            raise ArithmeticError("failure orders disagree with pivotal counts")
+        if not (by_permutation(n, dual) == q):
+            raise ArithmeticError("dual failure orders disagree with pivotal counts")
     if (n,j,k) in [(4,1,3), (6,1,3), (6,3,4), (7,4,5)]:
         print(f'n={n} support=[{j},{k}]')
         print('p =', *p, '    H =', *H, '    R =', R)
         ratios = [compare(p, q, Q(1, a)) for a in (32, 64)]
         print('HR, LR at t=31/32:', *ratios[0])
         print('HR, LR at t=63/64:', *ratios[1])
-        assert all(hr > 1 for hr, _ in ratios)
-        assert ratios[0][1] > ratios[1][1]
+        if not (all(hr > 1 for hr, _ in ratios)):
+            raise ArithmeticError("expected a hazard reversal")
+        if not (ratios[0][1] > ratios[1][1]):
+            raise ArithmeticError("density ratio order mismatch")
         if (n, j, k) == (6, 1, 3):
-            assert ratios[0][0] == Q(743534853991531, 740828158068905)
+            if not (ratios[0][0] == Q(743534853991531, 740828158068905)):
+                raise ArithmeticError("incorrect exact hazard ratio")
         if (n, j, k) == (6, 3, 4):
-            assert ratios[0][1] > Q(209, 100) > Q(205, 100) > ratios[1][1]
+            if not (ratios[0][1] > Q(209, 100) > Q(205, 100) > ratios[1][1]):
+                raise ArithmeticError("incorrect exact density bounds")
 
 
 if __name__ == '__main__':
-    if not __debug__:
-        raise RuntimeError("Run without -O so assertions remain enabled.")
     total = 0
     for n in range(4, 11):
         for k in range(3, n):

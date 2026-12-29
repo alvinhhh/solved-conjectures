@@ -97,6 +97,8 @@ $\frac{(r+1)L}{rM}(H_{k-1}-H_k)$. A drop at the final two scaled hazards therefo
 
 For $n=6$ the construction gives the following examples, each with all components relevant.
 
+The examples are also in [Jorge Navarro’s catalogue](https://webs.um.es/jorgenav/miwiki/doku.php?id=coherent_systems). The entries are [four paths, row 237](https://webs.um.es/jorgenav/miwiki/lib/exe/fetch.php?media=sys6.pdf#page=36), [ten paths, row 1](https://webs.um.es/jorgenav/miwiki/lib/exe/fetch.php?media=sys6.pdf#page=2066) and [thirteen paths, row 350](https://webs.um.es/jorgenav/miwiki/lib/exe/fetch.php?media=sys6.pdf#page=3300). The calculations below apply the later conjectures to these signatures.
+
 * With $B=\{1,2,3,4\}$ and $J=\{1\}$ the signature is $(1/6,23/30,1/15,0,0,0)$. The first three $H_i$ are $1,23/5,4$. The dual has the reversed signature and the last three $D_i$ are $4,23/5,1$.
 * With $B=\{1,2,3\}$ and $J=\{1,4,5\}$ the signature is $(0,0,19/20,1/20,0,0)$. All sets of size at least four succeed, as does the single triple $B$. Hence $R(u)=u^3+12u^4-21u^5+9u^6$ and $u\Phi'/\Phi=3+16u+O(u^2)$. The bound $j>2$ on p. 170 admits this example. For three leading zeros, (1) with $n=7,j=4,k=5$ gives $(0,0,0,34/35,1/35,0,0)$.
 

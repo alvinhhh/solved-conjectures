@@ -1791,5 +1791,13 @@
   "FoldStars": ["FoldGap.weak_finite", "FoldGap.weak_card"],
   "FoldCounts": ["FoldGap.scaled_finite", "FoldGap.blocks", "FoldGap.weightedCount", "FoldGap.weighted_finite", "FoldGap.weighted_card", "FoldGap.indexed_card", "FoldGap.indexed_finite"],
   "FoldPeriod": ["FoldGap.Residue", "FoldGap.Admissible", "FoldGap.Slot", "FoldGap.residueFintype", "FoldGap.admissibleFintype", "FoldGap.commonPeriod", "FoldGap.price", "FoldGap.period_pos", "FoldGap.price_dvd", "FoldGap.weight_sum", "FoldGap.free_price", "FoldGap.baseP", "FoldGap.baseC", "FoldGap.periodEquivP", "FoldGap.periodEquivC"],
-  "FoldAnswer": ["FoldGap.stripCondition", "FoldGap.separateStrips", "FoldGap.separateStrips_iff", "FoldGap.countP", "FoldGap.countC", "FoldGap.termP", "FoldGap.termC", "FoldGap.fixedP", "FoldGap.fixedC", "FoldGap.table_counts"]
+  "FoldAnswer": ["FoldGap.stripCondition", "FoldGap.separateStrips", "FoldGap.separateStrips_iff", "FoldGap.countP", "FoldGap.countC", "FoldGap.termP", "FoldGap.termC", "FoldGap.fixedP", "FoldGap.fixedC", "FoldGap.table_counts"],
+  "SignatureModel": ["LifeSignature.Idx", "LifeSignature.Life", "LifeSignature.Mask", "LifeSignature.pack", "LifeSignature.size", "LifeSignature.rankOf", "LifeSignature.remaining", "LifeSignature.event", "LifeSignature.live", "LifeSignature.fails"],
+  "SignatureRanks": ["LifeSignature.remaining_size", "LifeSignature.remaining_comp", "LifeSignature.mask_perm"],
+  "SignatureMasks": ["LifeSignature.mask_count", "LifeSignature.alive_count", "LifeSignature.live_nested"],
+  "SignatureIID": ["LifeSignature.iid_injective", "LifeSignature.iid_permute", "LifeSignature.event_measurable"],
+  "SignatureLaw": ["LifeSignature.joint", "LifeSignature.joint_probability", "LifeSignature.event_eq", "LifeSignature.event_probability", "LifeSignature.live_measurable", "LifeSignature.live_probability", "LifeSignature.signature", "LifeSignature.signature_eq"],
+  "SignatureRatios": ["LifeSignature.HasSupport", "LifeSignature.tail", "LifeSignature.initial", "LifeSignature.forwardRatio", "LifeSignature.reverseRatio", "LifeSignature.prefix_violation", "LifeSignature.suffix_violation", "LifeSignature.middle_support"],
+  "SignatureFormula": ["LifeSignature.multiplier", "LifeSignature.multiplier_eq", "LifeSignature.hazardScore", "LifeSignature.fails_middle"],
+  "SignatureAnswer": ["LifeSignature.signature_counterexamples"]
 }

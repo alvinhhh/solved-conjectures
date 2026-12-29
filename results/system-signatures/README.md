@@ -1,13 +1,32 @@
-# Coherent systems and the support of their signatures
+# Counterexamples to two conjectures on coherent-system signatures
 
-[Catalogue](../../README.md) · [Written proof](PROOF.md) · [Finite checks](verify.py) · [Counting in Lean](../../lean/SignatureCounts.lean) · [Score in Lean](../../lean/SignatureScore.lean)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean theorem](../../lean/SignatureAnswer.lean) · [Exact checks](verify.py)
 
-**🟡 Partial Lean · Unrefereed · 25 December 2026 UTC**
+**✅ Fully Lean verified · Unrefereed · 29 December 2026 UTC**
 
-Both conjectures on [page 170 of Amini-Seresht, Khaledi and Kochar](https://web.pdx.edu/~kochar/Papers/d_papers/2020/JAP%202020.pdf#page=15) fail. Three six-component systems suffice. The examples leave the conditional conclusions of Theorem 2.1 intact.
+A system’s signature records the probability that the system stops working at the first component failure, the second, and so on. Does knowing which of those probabilities are positive guarantee the shape conditions in [Theorem 2.1 of Amini-Seresht, Khaledi and Kochar](https://web.pdx.edu/~kochar/Papers/d_papers/2020/JAP%202020.pdf#page=9)?
 
-The Lean files prove the three six-component counterexamples using the finite signature formula. They enumerate the 64 Boolean states without duplication and check monotonicity and relevance coordinate by coordinate. After k component failures, each surviving set represents k! (6−k)! permutations. Successive differences in surviving counts yield signature masses out of 720. The first two tests cross multiply only at positive denominators. The last test differentiates the six-term signature polynomial and rules out every positive interval starting at zero on which the required score is nonincreasing.
+**No.** Three systems with six components refute all three assertions in the [two conjectures on p. 170](https://web.pdx.edu/~kochar/Papers/d_papers/2020/JAP%202020.pdf#page=15). The conditional comparison theorem remains valid.
 
-The standard passage from independent identically distributed continuous lifetimes to equiprobable failure rankings, the full family for all larger sizes and the stochastic comparisons are in the written proof. The [independent finite check](verify.py) uses only Python 3.10 or later. From the repository root run `python3 -IB results/system-signatures/verify.py` with assertions enabled and `(cd lean && lake env python3 -B check.py SignatureScore)`.
+| Possible failure ranks | What goes wrong |
+| --- | --- |
+| 1 through 3 | The ratio in (9) drops from $23/5$ to $4$ between ranks 2 and 3. |
+| 4 through 6 | The ratio in (10) rises from $4$ to $23/5$ between ranks 4 and 5. |
+| 3 and 4 | The score in part (c)(i) rises arbitrarily close to zero, so no split point works. |
 
-The [original article](https://doi.org/10.1017/jpr.2019.89) already lists smaller examples as well as a failure for a different support. Earlier work on system distortions includes [Navarro et al.](https://doi.org/10.1002/asmb.1917). No claim of historical priority is made.
+All three systems appear in [Navarro’s catalogue](https://webs.um.es/jorgenav/miwiki/doku.php?id=coherent_systems). The [explicit calculations](PROOF.md#explicit-six-component-witnesses) identify the rows. We make no claim of priority for the examples. For earlier work on distortion functions see [Navarro et al.](https://doi.org/10.1002/asmb.1917).
+
+## What Lean proves
+
+[`LifeSignature.signature_counterexamples`](../../lean/SignatureAnswer.lean) holds for any atomless probability law on the real line, with six independent draws from that law. The [probability calculation](../../lean/SignatureLaw.lean) rules out ties almost surely and uses label symmetry to show that every given set of survivors after $k$ failures has probability $k!(6-k)!/720$. The [finite counts](../../lean/SignatureCounts.lean) check coherence, including relevance of every component. The proofs then check [both ratio inequalities](../../lean/SignatureRatios.lean) at positive denominators and exclude every proposed interval for [the score](../../lean/SignatureFormula.lean).
+
+The [written construction](PROOF.md#a-single-construction-for-every-relevant-support) gives counterexamples for every admissible interior block and shows that three possible failure ranks are necessary and sufficient for a counterexample on a prefix or suffix. The [lifetime comparisons](PROOF.md#failure-of-the-actual-lifetime-comparisons) are also written results.
+
+From the repository root run
+
+```sh
+(cd lean && lake env python3 -B check.py SignatureAnswer)
+python3 -IB results/system-signatures/verify.py
+```
+
+The Python check uses exact rational arithmetic for systems of sizes four through ten and their duals. It requires Python 3.10 or later. Its checks also run with `-IBO`.

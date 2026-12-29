@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **216** | 129 ✅ · 13 🟢 · 74 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1793 [modules](lean/README.md) · 12862 [declarations](lean/proofs.json) |
+| **216** | 130 ✅ · 13 🟢 · 73 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1801 [modules](lean/README.md) · 12902 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -231,7 +231,7 @@ The count includes named conjectures, open questions and research directions. An
 | [201. Binary-utility equal shares with one voter](results/binary-shares/) | A pure equilibrium can fail for party lists under either submission rule, even with one voter and four projects. | [✅](lean/BinaryShares.lean) | [Proof](results/binary-shares/PROOF.md) |
 | [202. Two shorter tests for an abelian normal subloop](results/loop-associators/) | Stanovský and Vojtěchovský, after Theorem 4.2. Either outer associator identity can be removed from (A3). Removing both fails in a loop of order eight. | [✅](lean/SVAnswer.lean) | [Proof](results/loop-associators/PROOF.md) |
 | [203. Unique stable placements in three-column neighborhood grids](results/neighborhood-grid-uniqueness/) | The proposed three-column grid has a unique stable placement at every height. | [✅](lean/GridUnique.lean) | [Proof](results/neighborhood-grid-uniqueness/PROOF.md) |
-| [204. Support of coherent-system signatures](results/system-signatures/) | Three six-component coherent systems with independent, identically distributed continuous lifetimes refute all three assertions in the two conjectures. The authors’ conditional comparison theorem remains valid. | [🟡](lean/SignatureScore.lean) | [Proof](results/system-signatures/PROOF.md) |
+| [204. Support of coherent-system signatures](results/system-signatures/) | Three six-component systems refute all three support assertions. The known signatures give a ratio drop, its dual rise and a score that increases near zero. | [✅](lean/SignatureAnswer.lean) | [Proof](results/system-signatures/PROOF.md) |
 | [205. Cyrusian et al. on minimal presentations of Mallard monoids](results/mallard-presentation/) | With the indices of Example 2.5.3, the proposed presentation is minimal exactly for $n\ge3$. The theorem allows arbitrary pairwise coprime odd factors at least three. | [✅](lean/MallardAnswer.lean) | [Proof](results/mallard-presentation/PROOF.md) |
 | [206. A comb-word model for A347855](results/ternary-combs/) | Oshima, Otsuki and Murakami, §5. Ternary rotations partition an alternative model for A347855 into orbits of size 3ⁿ when 3 does not divide n. | [✅](lean/CombAnswer.lean) | [Proof](results/ternary-combs/PROOF.md) |
 | [207. Four-token domination on $K_{2,9}$](results/four-token-domination/) | The four-token graph of $K_{2,9}$ has domination number 45. The proposed two-unit saving would give at most 44 at $m=9$, so it cannot hold for every $m\ge7$. | [🟢](lean/NineTokenAnswer.lean) | [Proof](results/four-token-domination/PROOF.md) |
