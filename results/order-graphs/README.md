@@ -1,8 +1,8 @@
 # Asymptotically optimal unidirectional order graphs
 
-**🟡 Partial Lean · Unrefereed · 15 December 2026 UTC**
+**✅ Fully Lean verified · Unrefereed · 29 December 2026 UTC**
 
-[Construction and proof](PROOF.md) · [Problem 3](https://arxiv.org/pdf/2610.39311v2#page=14) · [Lean coverage and edge count](../../lean/SharedCover.lean) · [Verifier](verify.py)
+[Construction and proof](PROOF.md) · [Problem 3](https://arxiv.org/pdf/2610.39311v2#page=14) · [Lean theorem](../../lean/SharedAnswer.lean) · [Verifier](verify.py)
 
 Ruben Becker, Adrián Gómez-Brandón, Gonzalo Navarro and Nicola Prezza, *Tight Asymptotic Bounds on the Size of Order Graphs* (2026), ask in Open problem 3 whether the lower bound of Theorem 7 is exact, or at least asymptotically exact.
 
@@ -16,7 +16,9 @@ The authors already use symmetric chains, prefix histories and final outgoing mo
 
 ## Verification
 
-[SharedTrace](../../lean/SharedTrace.lean) builds sets of move-to-front edges. [SharedCover](../../lean/SharedCover.lean) proves `OrderCover.shared_cover`. Given a cover of the smaller cube by prefix sets and valid bottom sets, the construction supplies every required label trace and the summed edge bound. The formal edge count includes any redundant loops before deletion. The choice of permutation seeds, the proof of simple witnesses after deleting loops, the symmetric chain construction, the lower bound and the asymptotic estimate are written arguments.
+[OrderCover.order_graphs](../../lean/SharedAnswer.lean) proves that for each $d\ge5$ the minimum is attained and lies between $L_d$ and $(1+30/\sqrt d)L_d$. It also proves the ratio limit and a sharper additive upper bound. Here $L_d$ is the lower bound in the display above.
+
+Each [edge](../../lean/SharedModel.lean) is a source permutation and a label. The destination is determined by the move. Every permutation can be included as a vertex at no extra edge cost. The [lower bound](../../lean/SharedLower.lean) recovers a middle-sized demand from its last edge. For the upper bound Lean [splits the chains](../../lean/SharedSplit.lean), [counts them](../../lean/SharedCount.lean) and [constructs the legal paths](../../lean/SharedWitness.lean) after deleting loops. The argument works whether a path may revisit a vertex or must have all vertices distinct.
 
 The checker builds the graphs for dimensions 5 through 13 and tests each prescribed simple path. It independently reconstructs distinct-label histories from the edge sets and rejects the result of deleting all edges with one chosen label.
 
@@ -26,5 +28,5 @@ From the repository root with the [pinned setup](../../lean/README.md), run
 python3 -IB results/order-graphs/verify.py
 cd lean
 lake exe cache get
-lake env python3 -B check.py SharedCover
+lake env python3 -B check.py SharedAnswer
 ```

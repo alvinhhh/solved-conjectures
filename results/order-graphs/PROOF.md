@@ -1,6 +1,6 @@
 # Shared histories for complete unidirectional order graphs
 
-[Problem 3, p. 14](https://arxiv.org/pdf/2610.39311v2#page=14) · [Implementation](verify.py) · [Formal coverage lemma](../../lean/SharedCover.lean)
+[Problem 3, p. 14](https://arxiv.org/pdf/2610.39311v2#page=14) · [Implementation](verify.py) · [Lean theorem](../../lean/SharedAnswer.lean)
 
 Let $u_d$ be the least number of edges of a complete unidirectional order graph of dimension $d$. We prove
 $$
@@ -57,8 +57,23 @@ $$
 $$
 There is no assumption that edges in different paths are distinct.
 
-Write $M_j=\binom j{\lfloor j/2\rfloor}$. The ratio $2M_{j-1}/M_j$ is $1$ for even $j$ and $1+1/j$ for odd $j$. Thus $2^rM_D/M_d=1+O(r/d)$ by multiplying $r$ factors. Since $2^r>d/2$, the history term is $O(M_d)$ and (1) is at most
+For explicit error bounds, write $M_j=\binom j{\lfloor j/2\rfloor}$. The ratio $2M_{j-1}/M_j$ is $1$ for even $j$ and $1+1/j$ for odd $j$. Multiplication from $D+1$ to $d$ gives
 $$
- (d/2)M_d+2^{d-1}+O(M_d\log d).
+ (D+1)2^r M_D\le(d+1)M_d.
 $$
-Now $L_d=dM_{d-1}\ge (d/2)M_d$ and $M_d=\Theta(2^d/\sqrt d)$, giving the result. The ratio tends to one even though exact equality with $L_d$ has not been shown.
+Since $d+1\le2^{r+1}$, the history costs at most $2M_d$. Also $D\le d\le2D$, so
+$$
+ (D-1+2r)(d+1)\le(d+4r)(D+1).
+$$
+Use these inequalities in (1) and $dM_d\le2L_d$ to get
+$$
+ L_d\le u_d\le L_d+2^{d-1}+(2r+2)M_d. \tag{2}
+$$
+
+For clarity, the elementary estimates used in [the formal calculation](../../lean/SharedCentral.lean) are
+$$
+ 4^d\le 2(d+1)M_d^2,\qquad (d+1)M_d^2\le2\cdot 4^d.
+$$
+Indeed, $(2k+1)M_{2k}^2\le16^k$ for $k\ge0$, and $16^k\le4k M_{2k}^2$ for $k\ge1$. Induct using $M_{2k+2}/M_{2k}=2(2k+1)/(k+1)$ and $4k(k+1)\le(2k+1)^2\le4(k+1)^2$, with $(2k+3)(2k+1)\le4(k+1)^2$ for the first bound. For odd indices use $M_{2k+1}=M_{2k+2}/2$.
+
+These bounds give the stated additive error. For the ratio, $2^{d-1}\le\sqrt{(d+1)/2}\,M_d$ and $r^2\le2\cdot2^r\le2d$ by induction. Substituting in (2) gives $0\le u_d/L_d-1\le30/\sqrt d$ for $d\ge5$. This proves asymptotic optimality. It leaves open exact equality in each dimension.

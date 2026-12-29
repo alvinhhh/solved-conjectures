@@ -1877,5 +1877,19 @@
   "PowersSimon": ["PowerLaw.MSUStar", "PowerLaw.simon_powers", "PowerLaw.simon_rational"],
   "PowersSubstitution": ["PowerLaw.simon_iff"],
   "PowersTiltTurn": ["PowerLaw.turn_of_density"],
-  "PowersZero": ["PowerLaw.zero_power"]
+  "PowersZero": ["PowerLaw.zero_power"],
+  "SharedAnswer": ["OrderCover.Admissible", "OrderCover.Sizes", "OrderCover.minimumEdges", "OrderCover.graph_with_budget", "OrderCover.minimum_bounds", "OrderCover.order_graphs"],
+  "SharedBudget": ["OrderCover.budget_log"],
+  "SharedBuild": ["OrderCover.build"],
+  "SharedCentral": ["OrderCover.central_pos", "OrderCover.central_mono", "OrderCover.central_scale", "OrderCover.central_lower", "OrderCover.central_upper"],
+  "SharedChains": ["OrderCover.ChainRow", "OrderCover.fullRow", "OrderCover.goodRow", "OrderCover.levelSet", "OrderCover.rowWeight", "OrderCover.Decomposes"],
+  "SharedClean": ["OrderCover.order_move", "OrderCover.order_finish", "OrderCover.clean_path", "OrderCover.complete_of_nonempty"],
+  "SharedCount": ["OrderCover.chains"],
+  "SharedLower": ["OrderCover.lower_prefix", "OrderCover.lower_label", "OrderCover.lower_count", "OrderCover.lower"],
+  "SharedModel": ["OrderCover.A", "OrderCover.M", "OrderCover.L", "OrderCover.OrderOK", "OrderCover.Valid", "OrderCover.Complete", "OrderCover.SimpleServes", "OrderCover.seedOrder", "OrderCover.cleanEdges", "OrderCover.cost2"],
+  "SharedPath": ["OrderCover.path_front", "OrderCover.path_nodup", "OrderCover.path_return", "OrderCover.simple_pair", "OrderCover.path_simple_last"],
+  "SharedRate": ["OrderCover.ratio_rate"],
+  "SharedSplit": ["OrderCover.splitRow", "OrderCover.goodRow_insert_perm", "OrderCover.splitRow_good", "OrderCover.rowWeight_snoc", "OrderCover.splitRow_weight", "OrderCover.splitRows_weight", "OrderCover.decompose"],
+  "SharedStart": ["OrderCover.simple_start"],
+  "SharedWitness": ["OrderCover.witness"]
 }

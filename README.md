@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **219** | 135 ✅ · 13 🟢 · 71 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1879 [modules](lean/README.md) · 13408 [declarations](lean/proofs.json) |
+| **219** | 136 ✅ · 13 🟢 · 70 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1893 [modules](lean/README.md) · 13461 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -209,7 +209,7 @@ The count includes named conjectures, open questions and research directions. An
 | [179. Cyrusian et al. on recurring gaps in factorization lengths](results/recurring-infinity-gaps/) | For a compound sequence, the gaps between successive maximum multiplicities that occur at infinitely many elements are exactly $1,\ldots,b_1$. | [✅](lean/NormAnswer.lean) | [Proof](results/recurring-infinity-gaps/PROOF.md) |
 | [180. A diassociative van Rees loop that fails the Moufang identity](results/diassociative-van-rees/) | Kinyon and Wanless, Problem 3. A commutative loop of order 243 has exponent three in every loop isotope and every pair generates a group, yet the Moufang identity fails. | [✅](lean/ReesAnswer.lean) | [Proof](results/diassociative-van-rees/PROOF.md) |
 | [181. Cazenave on Laplacian energy, N2b](results/laplacian-energy/) | A connected graph on 40 vertices has energy at most 64, below the proposed lower bound of 66. | [✅](lean/EnergyAnswer.lean) | [Proof](results/laplacian-energy/PROOF.md) |
-| [182. Becker et al. · unidirectional order graphs](results/order-graphs/) | The edge lower bound of Theorem 7 is asymptotically exact. Reserving logarithmically many attributes lets each history serve many prefix chains. | [🟡](lean/SharedCover.lean) | [Proof](results/order-graphs/PROOF.md) |
+| [182. Asymptotically optimal unidirectional order graphs](results/order-graphs/) | Becker et al., Open problem 3. The minimum edge count is within a factor $1+O(d^{-1/2})$ of the lower bound, even with simple paths. Each core history serves every subset of a small reserve of labels. | [✅](lean/SharedAnswer.lean) | [Proof](results/order-graphs/PROOF.md) |
 | [183. Prunescu and Shunia on reversing division and remainder](results/recurrence-mod-div/) | Two quotient digits give an arithmetic proof of the remainder-first formula for recurrence terms. A common factor removes the correction for every $n\ge1$. | [✅](lean/ModDivOffset.lean) | [Proof](results/recurrence-mod-div/PROOF.md) |
 | [184. Counting folded partitions](results/folded-partitions/) | Finite binomial sums count partitions whose folds have decreasing heights and those whose strips decrease individually. A single period across a boundary can offset several rises. | [✅](lean/FoldAnswer.lean) | [Proof](results/folded-partitions/PROOF.md) |
 | [185. Böhm et al. · One approval and Simpson diversity](results/housing-vacancy/) | A polynomial-time algorithm finds an agent-stable assignment or decides that none exists when each applicant approves at most one unit. | [🟡](lean/HousingVacancy.lean) | [Proof](results/housing-vacancy/PROOF.md) |
