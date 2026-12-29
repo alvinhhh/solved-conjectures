@@ -1,5 +1,7 @@
 # A strict degree gap for online bipartite matching
 
+The argument below proves strict separation. For the bound $F(d)-I(d)\ge 1/(119d)$, see [the regrouping proof](REGROUP.md). The [guide to the results](README.md) covers finite sizes, degree caps and vertex weights.
+
 For every integer $d\ge2$, the best randomized integral competitive ratio on unweighted bipartite graphs of online degree at most $d$ is strictly below the best fractional ratio. In the notation of [Bhangale, Chakraborty and Harsha, §6](https://arxiv.org/pdf/2511.16025#page=16), put $a=(d-1)/d$. Then
 
 $$
