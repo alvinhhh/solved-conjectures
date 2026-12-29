@@ -7,7 +7,7 @@ The [proof](PROOF.md) addresses three statements by Ying-Chao Hung, Robert W. Ch
 * [Robert W. Chen, Conjecture I, p. 15 (2015)](https://arxiv.org/pdf/1503.01075v1#page=15) is an earlier formulation of the monotone-density problem. The preprint's Conjecture II asks about an upper bound from uniform samples. That is a different problem.
 * Exact moments of order statistics from power-function laws have a long history, including [Malik (1967)](https://doi.org/10.1080/03461238.1967.10406211). The calculations here follow from the beta law and conditional scaling. The shape questions concern the population **Pearson** correlation at fixed lag as the lower rank varies. A comparison of Kendall coefficients, or a comparison in which the lag varies, has different quantifiers.
 
-A search by the title, identifier, authors, power quantiles, symmetric density examples, adjacent Pearson correlations and mode location found no prior answer to these three questions in the material inspected. Citation indexing and access to some full texts were incomplete. This does not establish priority.
+A search updated on 29 December 2026 by the title, identifier, authors, power quantiles, symmetric density examples, adjacent Pearson correlations and mode location found no prior answer to these three questions in the material inspected. Citation indexing and access to some full texts were incomplete. This does not establish priority.
 
 ## Reproduction
 

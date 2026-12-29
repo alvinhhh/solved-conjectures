@@ -1,5 +1,7 @@
 # Adjacent order-statistic correlations can have arbitrarily many peaks
 
+[Counterexamples in Lean](FORMAL.md) · [Source statements](SOURCES.md)
+
 For a single i.i.d. sample of size $n$ write
 $$
  \rho_{i,t}=\operatorname{Corr}(X_{(i)},X_{(i+t)}),\qquad 1\le i\le n-t,
@@ -13,7 +15,7 @@ Smoothness here is on the support interior. Both constructions use polynomial qu
 
 ## The questions and small counterexamples
 
-See the [source notes](SOURCES.md) for the precise versions. Conjecture 1 carries the exponential ordering over to strictly decreasing densities, with a reflected maximum and endpoint comparison for increasing densities. In the decreasing case it predicts a strict rise to $i=\lceil(n-t)/2\rceil$ followed by a strict fall when $1\le t\le n-3$, and $\rho_{1,t}>\rho_{2,t}$ for $1\le t=n-2$. Conjecture 2 asks for a central peak for symmetric densities, allowing a tied central pair when the number of entries is even. Conjecture 3 asks for concavity for every continuous law. The last two concern $1\le t\le n-3$.
+See the [source notes](SOURCES.md) for the precise versions. Conjecture 1 carries the exponential ordering over to strictly decreasing densities, with a reflected maximum and endpoint comparison for increasing densities. In the decreasing case it predicts a strict rise to $i=\lceil(n-t)/2\rceil$ followed by a strict fall when $1\le t\le n-3$, and $\rho_{1,t}>\rho_{2,t}$ for $1\le t=n-2$. Conjecture 2 asks for a central peak for symmetric densities, requiring equal central maxima and strict slopes on either side when the number of entries is even. Conjecture 3 asks for concavity for every continuous law. The last two concern $1\le t\le n-3$.
 
 Write $V_j=U_{(j)}$ for uniform order statistics, $X_{(j)}=Q(V_j)$, $v=2u-1$. At lag one the following entries are **squared** correlations.
 
