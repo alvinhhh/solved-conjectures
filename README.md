@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **213** | 124 ✅ · 13 🟢 · 76 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1753 [modules](lean/README.md) · 12615 [declarations](lean/proofs.json) |
+| **213** | 125 ✅ · 13 🟢 · 75 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1764 [modules](lean/README.md) · 12660 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -221,7 +221,7 @@ The count includes named conjectures, open questions and research directions. An
 | [191. Britten–Kinyon–Kunen–Phillips on universal flexibility in loops](results/universal-flexibility/) | A commutative universally flexible loop of order 1,024 satisfies the antiautomorphic inverse property and fails the middle Bol identity. | [✅](lean/AllIsotopes.lean) | [Proof](results/universal-flexibility/PROOF.md) |
 | [192. Minimum order for a clique isolation sequence](results/clique-isolation/) | AFTD OP-2629. The sum of the prescribed entries is the minimum, with or without a zero tail. The minimizing graph is unique up to isomorphism (written). | [✅](lean/IsoCliqueAnswer.lean) | [Proof](results/clique-isolation/PROOF.md) |
 | [193. Wu, Hou and Dong · Two pairwise maximin share bounds](results/pmms-lift/) | Cloning preserves the optimal factors $(\sqrt{79}-5)/4$ at surplus 19 and $87151/88293$ at surplus 6 for every larger number of agents. | [🟡](lean/PmmsLift.lean) | [Proof](results/pmms-lift/PROOF.md) |
-| [194. Crossing sharp power-mean bounds](results/yang-contact/) | Yang’s proposed decrease fails at (64, 1). Any two admissible orders give upper bounds crossing exactly once. | [🟡](lean/YangContact.lean) | [Proof](results/yang-contact/PROOF.md) |
+| [194. Crossing sharp power-mean bounds](results/yang-contact/) | Raising the order can increase the sharp bound for the Neuman–Sándor mean. Any two orders in Yang’s interval give bounds that cross exactly once. | [✅](lean/YangAnswer.lean) | [Proof](results/yang-contact/PROOF.md) |
 | [195. Tie breaking in the reactive clustering rules of Micha, Panda and Varsamis (§3)](results/dynamic-fair-clustering/) | Adaptive insertions defeat any switching and tie choices among the three rules. Three centers suffice under the fresh exact trigger and five under the target trigger. | [✅](lean/CaptureGames.lean) | [Proof](results/dynamic-fair-clustering/PROOF.md) |
 | [196. Voet–Sande on spline quadrature, Conjecture 4.1](results/spline-quadrature/) | The upper bound fails on one cubic element with constant density. A regular cubic map also gives a negative weight at a mapped Demko node. | [✅](lean/SplineMapped.lean) | [Proof](results/spline-quadrature/PROOF.md) |
 | [197. Britten–Kinyon–Kunen–Phillips on middle inner mappings in loop isotopes](results/middle-automorphisms/) | A loop of order 256 fails the antiautomorphic inverse property even though every middle inner mapping in every loop isotope is an automorphism. | [✅](lean/Universal.lean) | [Proof](results/middle-automorphisms/PROOF.md) |

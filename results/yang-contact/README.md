@@ -1,16 +1,24 @@
 # Crossing sharp power-mean bounds
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean](../../lean/YangContact.lean) · [Exact checks](verify.py)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean theorem](../../lean/YangAnswer.lean) · [Numerical example](verify.py)
 
-**🟡 Partial Lean · Unrefereed · 25 December 2026 UTC**
+**✅ Fully Lean verified · Disproof of Conjecture 1 · Unrefereed · 29 December 2026 UTC**
 
-[Yang, Conjecture 1, p. 724](https://files.ele-math.com/articles/jmi-07-65.pdf#page=14) asks whether the sharp power-mean upper bound for the Neuman–Sándor mean decreases with the order throughout his interval.
+[Yang’s Conjecture 1, p. 724](https://files.ele-math.com/articles/jmi-07-65.pdf#page=14) asks whether increasing the order always lowers the sharp power-mean upper bound for the Neuman–Sándor mean, with the two arguments held fixed.
 
-**No.** At the pair $(64,1)$ increasing the order from $7/6$ to $6/5$ raises the bound from below $36.7198$ to above $36.8566$. In fact the sharp upper curves at any two distinct admissible orders cross exactly once. Yang already established the sharp constants and interior maximizers. At an interior contact, two different upper curves cannot both touch because their logarithmic derivatives differ. This gives a short disproof independent of the numerical example. No claim of historical priority is made.
+**No.** Choose any two orders $p<q$ in Yang’s interval. The bound of order $p$ touches the mean at a pair $(1,x_p)$. At that same pair the bound of order $q$ is strictly higher. At $(1,x_q)$ the inequality reverses. As the smaller argument moves from zero to one, the two bounds cross exactly once.
 
-## Verification
+Yang identified the points of contact. The reason the two orders cannot share one is that their logarithmic derivatives there would have to agree. At a fixed $0<x<1$, the derivative $x^{p-1}/(1+x^p)$ strictly decreases with $p$.
 
-[YangContact](../../lean/YangContact.lean) proves the contact and comparison argument for positive scaled power means under the stated differentiability, upper-bound and contact hypotheses. The identification with Yang’s sharp bounds, the real-variable analysis, the exact fixed-pair example and the conclusions for the extended family are written arguments. The standard-library Python checker brackets both roots and the sharp bounds with rational arithmetic.
+## What Lean proves
 
+[YangAnswer](../../lean/YangAnswer.lean) defines the multiplier from the unique root of [equation (2.8)](https://files.ele-math.com/articles/jmi-07-65.pdf#page=7). The proof derives existence and uniqueness of that root, shows that the resulting constant is the least possible over **all** unequal positive pairs, and includes the upper endpoint of the order interval. It then proves the crossing theorem and gives a fixed pair for which even weak decrease fails. The earlier [contact argument](../../lean/YangContact.lean) is one step of this proof.
 
-From the repository root run `python3 -IB results/yang-contact/verify.py` with assertions enabled and `(cd lean && lake env python3 -B check.py YangContact)` for the formal part.
+The [written proof](PROOF.md) also gives a concrete example. At $(64,1)$ the bound rises from below $36.7198$ at order $7/6$ to above $36.8566$ at order $6/5$. The numerical brackets, extensions to other means and optimization results are supplementary. The Lean disproof uses no numerical estimates from the checker. We make no claim of historical priority.
+
+From the repository root, run the first command for the formal proof and the second for the rational bounds on the example.
+
+```sh
+(cd lean && lake env python3 -B check.py YangAnswer)
+python3 -IB results/yang-contact/verify.py
+```
