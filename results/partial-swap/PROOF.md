@@ -76,3 +76,20 @@ $$
  334296\cdot10^{-18}<F(u)-F(0)<334297\cdot10^{-18}\quad\text{nats}.
 $$
 The sign proof above is independent of this numerical certificate.
+
+## Comparing the two settings in Lean
+
+The two outputs in [equations (3.5) and (3.6)](https://arxiv.org/pdf/1708.02487v2#page=7) exchange the roles of the inputs at the **same** $t$. Thus their commutators have opposite signs. [Qutrit](../../lean/Qutrit.lean) defines the gain as the sum of their entropies minus the two input entropies, exactly the function in the conjecture. [QutritMix](../../lean/QutritMix.lean) expands the two matrix products. With $q=2^{21}$ the parameters in the display above make every real and imaginary entry rational.
+
+For each input and each of the four output matrices, [evaluate the characteristic polynomial](../../lean/QutritDet.lean) at the endpoints of three disjoint intervals in the positive half-line. The signs change across each interval. By continuity each contains a root, and the three roots exhaust the spectrum because the degree is three. [The spectral calculation](../../lean/QutritRoots.lean) proves positive definiteness and identifies the entropy with the sum of $-x\log x$ over these eigenvalues. Hermiticity and trace one are checked separately.
+
+For each output eigenvalue $x$ choose $d$ from $6,3,2$ so that $|dx-1|\le1/200$. Use $-\log x=\log d-\log(dx)$. With $z=(y-1)/(y+1)$, [the local bound](../../lean/QutritLocal.lean) gives
+$$
+ \left|\log y-2\left(z+\frac{z^3}3+\frac{z^5}5+\frac{z^7}7\right)\right|
+ \le 10^{-20}\qquad (|y-1|\le 1/200).
+$$
+[Bounds for the constants](../../lean/QutritLogs.lean) and [monotonicity of the logarithm](../../lean/QutritBounds.lean) give upper and lower estimates for each entropy term. For $0<a\le x\le b\le1$, use $a(-\log b)\le -x\log x\le b(-\log a)$. The [midpoint upper bounds](../../lean/QutritMidpoint.lean) and [shifted lower bounds](../../lean/QutritPerturbed.lean) leave a gap of $334254\cdot10^{-18}$ nats. [The final theorem](../../lean/QutritAnswer.lean) uses the slightly weaker strict inequality $g_3(t)-g_3(1/2)>334\cdot10^{-15}$.
+
+## Related bounds
+
+[Audenaert, Datta and Ozols](https://arxiv.org/abs/1503.04213) give an entropy lower bound that implies nonnegative gain. [Mukhopadhyay, Pati and Sazim](https://arxiv.org/pdf/1803.06982#page=3) compare one marginal with an ordinary mixture. Neither inequality compares the two settings for these fixed inputs. A search updated on 29 December 2026 found no earlier counterexample to this specific conjecture in the material checked. This is an extension of the earlier written disproof in this repository. We make no claim of historical priority.

@@ -1,18 +1,30 @@
-# Partial swaps of two qutrits
+# A partial swap is not always best at half mixing
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean](../../lean/SwapSign.lean) · [Exact checks](verify.py)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean theorem](../../lean/QutritAnswer.lean) · [Exact calculation](verify.py)
 
-**🟡 Partial Lean · Unrefereed · 25 December 2026 UTC**
+**✅ Fully Lean verified · Unrefereed · 29 December 2026 UTC**
 
-[Zhang, Wang and Chen](https://arxiv.org/pdf/1708.02487v2#page=8) ask whether the output mutual information of a partial swap of two fixed input states is always largest at half mixing. Their Proposition 3.5 treats qubits. The question for general dimension also appears [on page 19](https://arxiv.org/pdf/1708.02487v2#page=19).
+Fix two quantum states and mix them with a partial swap. Which setting gives the two outputs the most mutual information? For two qubits, half mixing is optimal. [Zhang, Wang and Chen](https://arxiv.org/pdf/1708.02487v2#page=8) conjectured the same for every dimension.
 
-**No.** For two explicit positive definite states of dimension three the entropy sum has strictly positive derivative at the midpoint. The calculation uses two real resolvents. Their determinants differ by a positive constant and their relevant cofactors coincide, giving a derivative of definite sign. The proof also shows that the midpoint fails for almost every pair of positive definite inputs in each dimension at least three. The input states are held fixed throughout the optimization. No historical priority is claimed.
+**Three levels suffice to disprove the conjecture.** For the [two full-rank states](PROOF.md#an-exact-witness) below, change the mixing parameter from $1/2$ to
+$$
+t=\frac{4398050705409}{8796093022210}.
+$$
+The mutual information increases by more than $334\cdot10^{-15}$ nats. The inputs are identical across the two experiments. The comparison answers the question about fixed inputs, leaving optimization over the states themselves aside.
 
-## Verification
+## Two proofs
 
-The [Lean proof](../../lean/SwapSign.lean) verifies the two real determinants, diagonal cofactor calculation and strict resolvent sign for every nonnegative shift. Given integrability of the kernel and the stated derivative formula, it deduces failure of local maximality in `SwapSign.no_midpoint_max`.
+* **Compare the outputs.** The [Lean proof](../../lean/QutritAnswer.lean) checks the inputs, both output matrices at both settings and a strict entropy gain. It isolates the three eigenvalues of each matrix and bounds logarithms by rational numbers. An [independent calculation](verify.py) starts with the joint state and uses traces of matrix powers. It bounds the gain between $334296$ and $334297$ units of $10^{-18}$ nats.
+* **Differentiate at the midpoint.** The [analytic proof](PROOF.md) shows why the gain has a sign. Two determinants differ by a positive constant while the relevant cofactors agree. The midpoint derivative is strictly positive. The [resolvent calculation](../../lean/SwapSign.lean) is formalized. The differentiation argument and the extension to almost every pair of positive definite inputs in each dimension at least three are written proofs.
 
-The state and channel calculations, entropy derivative and matrix logarithm argument, integrability and higher-dimensional claims are proved in writing. A separate standard-library Python checker uses rational arithmetic and a series tail bound to certify a strict gain at one specified mixing parameter. The sign proof works without that computation.
+## Reproduction
 
+After setting up the [pinned Lean project](../../lean/README.md), run these commands from the repository root.
 
-From the repository root run `python3 -IB results/partial-swap/verify.py` with assertions enabled and `(cd lean && lake env python3 -B check.py SwapSign)` for the formal part.
+```sh
+(cd lean && lake env python3 -B check.py QutritAnswer SwapSign)
+python3 -IB results/partial-swap/verify.py
+python3 -IBO results/partial-swap/verify.py
+```
+
+Both Python commands use only the standard library and check the same strict bounds.

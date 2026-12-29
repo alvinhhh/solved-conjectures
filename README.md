@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **223** | 141 ✅ · 13 🟢 · 69 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2027 [modules](lean/README.md) · 14616 [declarations](lean/proofs.json) |
+| **223** | 142 ✅ · 13 🟢 · 68 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2039 [modules](lean/README.md) · 14652 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -76,7 +76,7 @@ The count includes named conjectures, open questions and research directions. An
 | [46. Wojda’s digraph packing bound](results/digraph-packing/) | For every $n\ge 2m\ge4$, the least size of a digraph that can obstruct packing at first size $n-m$ is $2n-\lfloor n/m\rfloor$. | [🟡](lean/ArcRepair.lean) | [Proof](results/digraph-packing/PROOF.md) |
 | [47. Aguech et al. on Gaussian limits for step-reinforced walks](results/reinforced-walk/) | At α = 1, for each a = 2p−1 sufficiently close to 1 from below, a symmetric innovation law of finite positive variance makes the almost sure limit of Tₙ/nᵃ standard normal. The case 0 < α < 1 remains open. | [✅](lean/ElephantFinal.lean) | [Proof](results/reinforced-walk/PROOF.md) |
 | [48. Kroer–Peters on nonlinear preferences under funding caps](results/capped-ces/) · *Research direction* | One convex minimization gives a Lindahl equilibrium for mixed CES preferences, including linear, Cobb–Douglas and fixed-proportions participants in the same market. | [✅](lean/CappedCES.lean) | [Proof](results/capped-ces/PROOF.md) |
-| [49. Does half mixing maximize mutual information?](results/partial-swap/) | For two explicit full-rank qutrit states, output mutual information is still increasing at half mixing. The midpoint fails to maximize it for almost every pair of full-rank inputs in each dimension $d\ge3$. | [🟡](lean/SwapSign.lean) | [Proof](results/partial-swap/PROOF.md) |
+| [49. Does half mixing maximize mutual information?](results/partial-swap/) | No. Two full-rank qutrit states give strictly more mutual information just to the right of half mixing. A rational parameter and six positive spectra certify the gap. | [✅](lean/QutritAnswer.lean) | [Proof](results/partial-swap/PROOF.md) |
 | [50. Kurz on approximating Shapley–Shubik power](results/shapley-rounding/) | If $k$ voters hold all but $\delta$ of the power, a game on those voters approximates the full vector with total error at most $2(1+k(2+2^{k+1}))\delta$. | [✅](lean/AEApprox.lean) | [Proof](results/shapley-rounding/PROOF.md) |
 | [51. Hamano, Sainose and Hibi on boundary counts at minimum lattice volume](results/castelnuovo-bound/) | For $d\ge3$ and $c\ge2$ interior lattice points, equality in the volume bound permits exactly $d+1\le b\le dc+2d+2$ boundary lattice points. | [🟡](lean/PrismCount.lean) | [Proof](results/castelnuovo-bound/PROOF.md) |
 | [52. Compound negative binomial risk](results/compound-pareto/) | Zeng, Zou, Su and Hu, §5. Even geometric counts with Pareto jumps reverse the proposed stochastic order. The written proof extends this to every negative binomial shape and probability in the interior. | [✅](lean/ZengCounterexample.lean) | [Proof](results/compound-pareto/PROOF.md) |

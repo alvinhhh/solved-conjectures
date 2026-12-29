@@ -2025,5 +2025,17 @@
   "HungSample": ["HungSample.unitLaw", "HungSample.unitProb", "HungSample.sample", "HungSample.rankVal", "HungSample.rho", "HungSample.choiceSet", "HungSample.box", "HungSample.oneCell", "HungSample.pairCell"],
   "HungShapes": ["HungSample.powerD", "HungSample.cubicD", "HungSample.power_hasDerivAt", "HungSample.cubic_hasDerivAt", "HungSample.powerD_continuous", "HungSample.cubicD_continuous", "HungSample.powerD_pos", "HungSample.cubicD_pos", "HungSample.power_quant_continuous", "HungSample.cubic_quant_continuous", "HungSample.power_quant_zero", "HungSample.power_quant_one", "HungSample.cubic_quant_zero", "HungSample.cubic_quant_half", "HungSample.cubic_quant_one", "HungSample.power_density_shape", "HungSample.cubicD_symmetric", "HungSample.cubic_density_shape"],
   "HungSplit": ["HungSample.split_unit_fiber_ae", "HungSample.split_unit_restrict", "HungSample.split_unit"],
-  "HungStatements": ["HungSample.rho_eq_corr", "HungSample.DecreasingLaw", "HungSample.IncreasingLaw", "HungSample.SymmetricLaw", "HungSample.down", "HungSample.up", "HungSample.symmetric", "HungSample.power_laws", "HungSample.symmetric_law", "HungSample.down_corr", "HungSample.up_corr", "HungSample.two_positions", "HungSample.three_positions", "HungSample.central_minimum", "HungSample.counterexamples"]
+  "HungStatements": ["HungSample.rho_eq_corr", "HungSample.DecreasingLaw", "HungSample.IncreasingLaw", "HungSample.SymmetricLaw", "HungSample.down", "HungSample.up", "HungSample.symmetric", "HungSample.power_laws", "HungSample.symmetric_law", "HungSample.down_corr", "HungSample.up_corr", "HungSample.two_positions", "HungSample.three_positions", "HungSample.central_minimum", "HungSample.counterexamples"],
+  "Qutrit": ["Qutrit.State", "Qutrit.entropy", "Qutrit.mix", "Qutrit.gain", "Qutrit.mat", "Qutrit.poly", "Qutrit.left", "Qutrit.right"],
+  "QutritAnswer": ["Qutrit.FullState", "Qutrit.tStar", "Qutrit.outputs_half", "Qutrit.outputs_shift", "Qutrit.gain_improves", "Qutrit.counterexample"],
+  "QutritBounds": ["Qutrit.log_six_box", "Qutrit.entropy_lower", "Qutrit.entropy_upper"],
+  "QutritDet": ["Qutrit.eval_mat", "Qutrit.poly_continuous"],
+  "QutritInputs": ["Qutrit.left_positive", "Qutrit.right_positive"],
+  "QutritIntervals": ["Qutrit.isolate"],
+  "QutritLocal": ["Qutrit.correction", "Qutrit.log_correction"],
+  "QutritLogs": ["Qutrit.log_two_box", "Qutrit.log_three_box"],
+  "QutritMidpoint": ["Qutrit.midpoint_left", "Qutrit.midpoint_right"],
+  "QutritMix": ["Qutrit.mix_left", "Qutrit.mix_right", "Qutrit.mat_hermitian", "Qutrit.mat_trace"],
+  "QutritPerturbed": ["Qutrit.perturbed_left", "Qutrit.perturbed_right"],
+  "QutritRoots": ["Qutrit.entropy_eq_sum_eigenvalues", "Qutrit.three_roots"]
 }
