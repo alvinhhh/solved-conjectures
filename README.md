@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **221** | 138 ✅ · 13 🟢 · 70 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1934 [modules](lean/README.md) · 14080 [declarations](lean/proofs.json) |
+| **221** | 139 ✅ · 13 🟢 · 69 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1951 [modules](lean/README.md) · 14115 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -164,7 +164,7 @@ The count includes named conjectures, open questions and research directions. An
 | [134. Liggett on positive cubic factors](results/liggett-p3/) | A positive sextic satisfies every $\sqrt{2}$ inequality strictly but has no such factorization. | [✅](lean/LiggettSix.lean) | [Proof](results/liggett-p3/PROOF.md) |
 | [135. Constructing complete mappings of matrix monoids](results/matrix-complete-mappings/) | Explicit output-polynomial constructions cover all proper principal factors and all full linear monoids that have a complete mapping. | [🟡](lean/MatrixMatched.lean) | [Proof](results/matrix-complete-mappings/PROOF.md) |
 | [136. Hung, Chen and Balakrishnan · correlations of order statistics](results/rank-correlations/) | All three shape conjectures fail. Adjacent correlations can have arbitrarily many peaks even for smooth symmetric bell-shaped densities. | [🟡](lean/HungBridge.lean) | [Proof](results/rank-correlations/PROOF.md) |
-| [137. Co-chordal covers of Hamming distance graphs](results/cube-covers/) | Selvaraja’s lower bound is strict. At least $2^r+1$ pieces are needed for every integer $r\ge2$ and $n\ge r+3$. | [🟡](lean/CubeLayerCount.lean) | [Proof](results/cube-covers/PROOF.md) |
+| [137. Co-chordal covers of Hamming distance graphs](results/cube-covers/) | Selvaraja, §5.5. Every cover of the binary distance graph by co-chordal graphs needs at least $2^r+1$ pieces for $r\ge2$ and $n\ge r+3$. The edges join strings at distance greater than $r$. | [✅](lean/CubeAnswer.lean) | [Proof](results/cube-covers/PROOF.md) |
 | [138. Log-concavity of graded hook Specht dimensions](results/graded-hooks/) | For every hook and every integer $e\ge3$, the graded dimension has log-concave coefficients with no internal zeros. | [🟡](lean/HookMean.lean) | [Proof](results/graded-hooks/PROOF.md) |
 | [139. Neutral rules for proportional committees](results/neutral-committees/) | No anonymous neutral rule can always select rank-PJR+ committees connected by single swaps, even allowing rank-JR throughout. | [✅](lean/NeutralRule.lean) | [Proof](results/neutral-committees/PROOF.md) |
 | [140. Shortest committee paths on a single-peaked axis](results/committee-line/) | Dong and Peters, §7. Local stability is preserved along a shortest path on a single-peaked axis. The interval exchange of Dong et al. also preserves PSC, rank-JR and ordinary rank-PJR when shared by the endpoints. | [✅](lean/CommitteeLine.lean) | [Proof](results/committee-line/PROOF.md) |

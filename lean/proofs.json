@@ -1932,5 +1932,22 @@
   "DiagramForms": ["DiagramTest.fixes_comp", "DiagramTest.meets_pull", "DiagramTest.Form.accepts_next", "DiagramTest.Form.graph_next", "DiagramTest.guard_cut", "DiagramTest.of_list", "DiagramTest.to_list", "DiagramTest.Form.graph_mem", "DiagramTest.normal", "DiagramTest.fits_of_mem", "DiagramTest.pack", "DiagramTest.first_order"],
   "DiagramNames": ["DiagramInner.sources_of_connectors", "DiagramInner.Panel.kernel_on", "DiagramInner.Cover.built_form", "DiagramInner.Cover.decode_test", "DiagramInner.Cover.decode_tests", "DiagramInner.Cover.decode_form", "DiagramInner.Cover.read_name", "DiagramInner.Cover.all_names", "DiagramInner.Cover.name_eq", "DiagramInner.Cover.name_mul", "DiagramInner.Count.twistMonoid", "DiagramInner.Count.cover", "DiagramInner.Count.twist_model", "DiagramInner.Count.finite_twist_inner", "DiagramTest.Example.band", "DiagramTest.Example.idempotent", "DiagramTest.Example.gate_domain", "DiagramTest.Example.sharp"],
   "DiagramZero": ["DiagramInner.Count.erase_surjective", "DiagramInner.Count.groundMonoid", "DiagramInner.Count.erase_mul", "DiagramInner.Count.finite_ground", "DiagramInner.Count.attach_one", "DiagramInner.Count.attach_mul", "DiagramInner.Count.attach_injective", "DiagramInner.Count.slice_lift", "DiagramInner.Count.slice_atom", "DiagramInner.Count.attach_atom", "DiagramInner.Count.across", "DiagramInner.Count.onto", "DiagramInner.Count.transfer", "DiagramInner.Count.compression", "DiagramInner.Count.finite_test"],
-  "DiagramRigid": ["DiagramInner.Silent.central", "DiagramInner.Panel.silent_of_equal", "DiagramInner.Panel.rigid_kernel", "DiagramInner.probe_rigid", "DiagramInner.partition_rigid", "DiagramInner.partition_kernel", "DiagramInner.Cover.partition_names"]
+  "DiagramRigid": ["DiagramInner.Silent.central", "DiagramInner.Panel.silent_of_equal", "DiagramInner.Panel.rigid_kernel", "DiagramInner.probe_rigid", "DiagramInner.partition_rigid", "DiagramInner.partition_kernel", "DiagramInner.Cover.partition_names"],
+  "CubeAnswer": ["CubeLayer.layer_data", "CubeLayer.strict_cover"],
+  "CubeBalance": ["CubeLayer.balance_pairs", "CubeLayer.no_double_single"],
+  "CubeChanges": ["CubeLayer.single_change"],
+  "CubeCoordinate": ["CubeLayer.coordinate_on_layer"],
+  "CubeCover": ["CubeLayer.CoChordal", "CubeLayer.Cover", "CubeLayer.Center", "CubeLayer.Owns", "CubeLayer.Near", "CubeLayer.OnLayer", "CubeLayer.OnFace", "CubeLayer.Exclusive", "CubeLayer.Chosen", "CubeLayer.Double", "CubeLayer.EmptyPair", "CubeLayer.SingleLayer", "CubeLayer.OneChange"],
+  "CubeDirac": ["CubeLayer.layer_centers"],
+  "CubeDoubles": ["CubeLayer.double_parity"],
+  "CubeFaceSize": ["CubeLayer.layer_size", "CubeLayer.face_size"],
+  "CubeFaces": ["CubeLayer.face_facts"],
+  "CubeFoldClique": ["CubeLayer.folded_cap"],
+  "CubeLong": ["CubeLayer.long_edge", "CubeLayer.cross_edge"],
+  "CubeOwners": ["CubeLayer.diagonal_facts"],
+  "CubePartners": ["CubeLayer.shape_pairs"],
+  "CubePropagate": ["CubeLayer.propagate", "CubeLayer.parity_on_layer"],
+  "CubeRestrict": ["CubeLayer.restrict_cover"],
+  "CubeSaturation": ["CubeLayer.saturate", "CubeLayer.disjoint_size"],
+  "CubeSelect": ["CubeLayer.choose_marks"]
 }
