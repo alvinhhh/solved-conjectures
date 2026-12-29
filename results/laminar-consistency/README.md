@@ -1,8 +1,8 @@
 # Consistency fails even when every laminar part has a seat
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean statements](../../lean/LaminarConsistency.lean) · [Exact check](verify.py)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean statements](../../lean/LaminarAnswer.lean) · [Exact check](verify.py)
 
-**🟡 Partial Lean · Unrefereed · 25 December 2026 UTC**
+**✅ Fully Lean verified · Unrefereed · 29 December 2026 UTC**
 
 Can an approval-based committee rule be consistent and satisfy laminar proportionality when every recursive subproblem must have at least one seat? Papasotiropoulos and Schierreich leave this open [after Theorem 8](https://arxiv.org/pdf/2612.37812v1#page=16).
 
@@ -12,7 +12,7 @@ Can an approval-based committee rule be consistent and satisfy laminar proportio
 
 When two elections have any winning committee in common, consistency requires their combined election to return exactly the common winners. The difficulty is that on a laminar election the rule may choose just one of several acceptable committees.
 
-Start with five pairs of elections. In each pair the rule can omit one of two candidates on each side. There are only four pairs of omissions, so two pairs of elections agree. Add elections with a uniquely determined winner on each side. The [construction](PROOF.md#balance-of-the-two-sums) balances every ballot count, and the [voter labels](PROOF.md#fixing-voter-labels-before-choosing-the-pair) fit both partitions without changing any of the four elections already chosen.
+Start with five pairs of elections. In each pair the rule can omit one of two candidates on each side. Select one winning committee in each election. The two selected omissions have only four possible combinations, so the same combination occurs at two indices. Add elections with a uniquely determined winner on each side. The [construction](PROOF.md#balance-of-the-two-sums) balances every ballot count, and the [voter labels](PROOF.md#fixing-voter-labels-before-choosing-the-pair) fit both partitions without changing any of the four elections already chosen.
 
 ## Scope and sources
 
@@ -25,12 +25,14 @@ Searches by title, identifier and axiom names, including public problem and solu
 From the repository root, using the [pinned Lean project](../../lean/README.md), run
 
 ```sh
-(cd lean && lake env python3 -B check.py LaminarConsistency)
+(cd lean && lake env python3 -B check.py LaminarAnswer)
 python3 -IB results/laminar-consistency/verify.py
 ```
 
 The written argument is independent of the program. The standard-library checker uses integer voter counts. It reconstructs the laminar committees, checks 935 auxiliary elections and their images for each of 40 choices of indices and omissions, and checks both the ballot totals and the available labels.
 
-Lean proves the pigeonhole argument, the consistency argument for labelled electorates, the assignment of the ten initial electorates, and the exact ballot balance. Each voter is a ballot paired with a slot. The two Boolean sides encode $U,V$. Each candidate in $X,Y$ is indexed by a Boolean, and a linked ballot adds the member opposite the omitted one.
+[`LaminarConsistency.impossible`](../../lean/LaminarAnswer.lean) proves the contradiction for any rule on the labelled subelectorates. It assumes consistency on disjoint electorates. It requires nonempty outcomes and proportionality only for laminar elections with 65 seats. Some intermediate unions need not be laminar.
 
-The theorem `LaminarConsistency.no_consistent_rule` takes as hypotheses the admissible winning omissions on the ten initial elections and the existence of a schedule with the indicated column counts and forced winners on each row. The [proof](PROOF.md#auxiliary-elections) supplies these hypotheses outside Lean. Among the 935 rotations, a given member of $F$ occurs in $L$ on 340 rows. A member of $S$ occurs in $K,J$ on 0 and 748 rows respectively, and a member of $G$ on 660 and 22 rows. The recursive laminar axiom and the construction of the rotations are outside the formal theorem.
+Each voter has a ballot type and a distinct slot. Any rule on indexed voters restricts to these profiles by fixing one voter identity for each type and slot. A rule on ballot multisets is a special case. Only the [proportionality condition](../../lean/LaminarModel.lean) depends just on counts. A split of a count into two numbers is realized by partitioning the voters of that type between the children. In the other direction, counting voters at each node of a labelled tree gives the same recursion. This explains how the formal model applies even to rules that distinguish voters with identical ballots.
+
+The formal proof constructs the [initial trees](../../lean/LaminarStart.lean), bounds their possible winners by a [weighted ballot inequality](../../lean/LaminarPayment.lean), and builds the [935 rotations](../../lean/LaminarRotations.lean). It verifies the proportionality conditions for every auxiliary election and proves that its winner is forced. These facts discharge the hypotheses of the [labelled consistency argument](../../lean/LaminarConsistency.lean).

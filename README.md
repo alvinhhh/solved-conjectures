@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **218** | 132 ✅ · 13 🟢 · 73 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1817 [modules](lean/README.md) · 13237 [declarations](lean/proofs.json) |
+| **218** | 133 ✅ · 13 🟢 · 72 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 1832 [modules](lean/README.md) · 13292 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -187,7 +187,7 @@ The count includes named conjectures, open questions and research directions. An
 | [157. Alimi et al. · Full participation in Bakers and Millers](results/bakers-millers/) | Deciding whether a pure equilibrium keeps everyone away from home is strongly NP-complete in general and polynomial in the five uniform cost classes. | [🟡](lean/BakersMillers.lean) | [Proof](results/bakers-millers/PROOF.md) |
 | [158. Kroer–Peters on public goods with funding caps](results/capped-utilities/) | Every optimum of Program (16) gives the same individual utilities for fixed normalized values. | [✅](lean/CappedUtilities.lean) | [Proof](results/capped-utilities/PROOF.md) |
 | [159. Cyrusian, Domat, Ren and Ward on gaps in maximum multiplicity](results/compound-infinity-interval/) | For any compound sequence, all gaps between successive maximum multiplicities form an initial interval $1,\ldots,D$, including gaps seen only finitely often. Other [three-generator examples](results/compound-infinity-interval/components/) can have any positive number of components. | [✅](lean/IntervalAll.lean) | [Proof](results/compound-infinity-interval/PROOF.md) |
-| [160. Consistency and positive-seat laminar proportionality](results/laminar-consistency/) | Papasotiropoulos and Schierreich, after Theorem 8. With 66 candidates and 65 seats, consistency is impossible even with positive seat counts throughout the laminar recursion. | [🟡](lean/LaminarConsistency.lean) | [Proof](results/laminar-consistency/PROOF.md) |
+| [160. Consistency and positive-seat laminar proportionality](results/laminar-consistency/) | Papasotiropoulos and Schierreich, after Theorem 8. With 66 candidates and 65 seats, two partitions of the same voters force different winners even when every laminar subproblem has a seat. | [✅](lean/LaminarAnswer.lean) | [Proof](results/laminar-consistency/PROOF.md) |
 | [161. Dailly on global reduction of subdivided stars](results/star-reduction/) | For connected subtraction with moves of sizes $1$ through $N$, reducing every arm modulo $N+1$ preserves the Grundy number for all stars exactly when $1\le N\le5$. | [✅](lean/StarReduction.lean) | [Proof](results/star-reduction/PROOF.md) |
 | [162. An exact representation group at fixed genus](results/bitrade-representations/) | Bonetta-Martin and McCourt, Question 4. For every k ≥ 3 one constituent of a toroidal Latin bitrade embeds in an abelian group precisely when it contains a subgroup isomorphic to (ℤ/2)ᵏ. | [✅](lean/TwinAnswer.lean) | [Proof](results/bitrade-representations/PROOF.md) |
 | [163. Brower et al. on the frequency of tasty and bland gluings](results/gluing-frequencies/) | The limiting proportions for ordered presentations follow from the maximum gaps, blandness and extreme generators of the two factors. | [✅](lean/GlueGeneral.lean) | [Proof](results/gluing-frequencies/PROOF.md) |

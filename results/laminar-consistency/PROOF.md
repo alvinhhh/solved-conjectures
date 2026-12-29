@@ -4,7 +4,7 @@
 
 ## Theorem
 
-No consistent approval-based committee rule satisfies laminar proportionality in the positive-seat sense of [Peters and Skowron, Definitions 2 and 3](https://arxiv.org/pdf/1911.11747v3#page=10). Already 66 candidates and 65 seats suffice. The rule may depend on candidate and voter identities and may return ties.
+No consistent approval-based committee rule satisfies laminar proportionality in the positive-seat sense of [Peters and Skowron, Definitions 2 and 3](https://dominik-peters.de/publications/laminar.pdf#page=10). Already 66 candidates and 65 seats suffice. The rule may depend on candidate and voter identities and may return ties.
 
 This answers the [question after Theorem 8](https://arxiv.org/pdf/2612.37812v1#page=16) of Papasotiropoulos and Schierreich. Their impossibility proof uses the version allowing zero-seat subproblems. Here every recursive part has a positive number of seats.
 
@@ -18,7 +18,7 @@ For the laminar axiom we use these recursive operations.
 
 * A unanimous group approving a set of size at least its seat count may choose that many members of the set.
 * Parts with disjoint approved candidate sets and equal voter-to-seat ratios may be joined. Their committees are united.
-* Above a nonunanimous part we may put a candidate on every ballot and add one seat. This candidate must be elected. A set of candidates placed above a part repeats this operation.
+* Above a nonunanimous part we may put a fresh candidate on every ballot and add one seat. This candidate must be elected. A set of candidates placed above a part repeats this operation.
 
 Every winning committee on such a profile must be laminar proportional. In particular it contains only approved candidates. Each leaf below has at least one seat. An individual candidate used as a leaf has one seat. A set written above a part contributes its cardinality in seats.
 
