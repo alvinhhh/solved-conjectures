@@ -8,7 +8,9 @@
 
 Write $q=n/k$. At rank $r$, a voter approves the first $r$ names on their ballot and is unrepresented if none is on the committee. A common candidate approved by at least $\alpha q$ unrepresented voters at the same rank violates $\alpha$-rank-JR. For rank-PJR+, whenever at least $\ell q$ voters approve a common candidate outside the committee at a common rank, their approvals must collectively include at least $\ell$ committee members. Taking $\ell=1$ gives rank-JR. A step exchanges exactly one candidate.
 
-The construction builds on the nearly unrepresented voters in [Proposition 4.4](https://arxiv.org/pdf/2612.13647v1#page=15). That proof controls how many of the original blocks can lose their representatives. Here a second count tracks the candidates chosen in their place. The two counts constrain one particular transition along any proposed path.
+The construction builds on the nearly unrepresented voters in [Proposition 4.4](https://arxiv.org/pdf/2612.13647v1#page=15). That proof controls how many of the original blocks can lose their representatives. Their [Theorem 5.1](https://arxiv.org/pdf/2612.13647v1#page=17) also uses incompatible requirements at consecutive counts, for outcomes of the Expanding Approvals Rule. Here we separately count missing rows and chosen members of $B$. The first cutoff bounds the former, while the last two impose opposite requirements at consecutive values of the latter.
+
+The sentence on [p. 18](https://arxiv.org/pdf/2612.13647v1#page=18) referring to a factor of two for general rank-PJR+ committees would contradict the example below if read as a universal upper bound. The proved general upper bound in Theorem 4.3 is three. The stronger [Corollary 5.3](https://arxiv.org/pdf/2612.13647v1#page=20) applies to outputs of a particular rule.
 
 The obstruction uses three successive rank cutoffs. The first keeps at most nine seats available for non-row candidates until the path has selected seven members of family $B$. Within this limit, the second cutoff forbids any member of family $E$ when six members of $B$ are present, and the third requires an $E$ when seven are present. A swap taking the count from six to seven cannot also introduce an $E$.
 
@@ -89,3 +91,16 @@ $$
 \quad\text{from below}.
 $$
 For every $1\le\alpha<59/29$, choose $s$ with $\alpha_s\ge\alpha$. Every $\alpha$-rank-JR path would then also be an $\alpha_s$-rank-JR path. At $s=12$ the threshold equals $2$, which suffices because equality counts as a violation. At $s=13$ the threshold is $757/378>2$. $\square$
+
+## The election in Lean
+
+The formal proof uses the same three cutoffs and an alternative set of names. The following details explain why the additional names cannot open a route between the two committees.
+
+* **Two sets of representatives.** Index a row by $(i,b)$, where $i$ runs through the nine ordinary columns and $1\le b\le36s$. Give it one pool voter, its $2s$ voters in $Z$, and its $3s$ voters in each ordinary column. The first committee has one name per row. The second has a distinct $B_i$ name for each $(i,b)$. Give this second name the pool voter and the $Z$ voters in row $(i,b)$, and every ordinary voter in column $i$ from the nine rows with index $b$. The [permutation](../../lean/RankGrid.lean) exchanging the row's first coordinate with the ordinary column proves the quota for each representative.
+* **The first two positions.** Nonpool voters put their row first. Ordinary voters put their second-committee name second, and pool voters put theirs first. The missing assignment for a $Z$ voter or a pool voter appears at position $r_E+1$. Through $r_E$ the second-committee names appear only on their assigned ordinary and pool ballots.
+* **Tests.** A separate name is available for every choice of supporter subsets in the table. The formal construction also permits smaller subsets, and permits a $D$ or $E$ test to use up to $9s$ supporters in *each* ordinary column. Total support can therefore be larger than in the table. The bounds on representation only use the caps within each region. Conversely, when the unrepresented populations fit the table, [RankSupport](../../lean/RankSupport.lean) chooses exactly the indicated numbers, taking empty subsets in all other columns.
+* **Strict orders.** After the first two slots, reserve three consecutive blocks, each as long as the entire list of tests. At a test's own position in its family's block, its supporters list that name. All unfilled positions through $r_E+1$ receive fresh private names. [RankDepth](../../lean/RankDepth.lean) and [RankFill](../../lean/RankFill.lean) prove that these prescriptions extend to permutations of one common finite candidate set.
+
+[RankEnds](../../lean/RankEnds.lean) applies the assignment argument at every prefix. [RankLoss](../../lean/RankLoss.lean) starts from the pool or from a column of the missing rows. A union bound using [each winner's capacity](../../lean/RankCapacity.lean) gives `Coverage`. Choosing the unrepresented supporters of one test gives `Safe`. Thus the [count obstruction](../../lean/RankCuts.lean) applies to the arrivals along any path. [RankPaths](../../lean/RankPaths.lean) also checks the implication from the approximate plus axiom, with group threshold $\alpha\ell q$, to the approximate JR axiom.
+
+For $s=12$, $q=349$ and $59s-10=698$. A group of exactly $698$ unrepresented voters therefore suffices at factor two. The [endpoint theorem](../../lean/RankAnswer.lean) includes this equality case.

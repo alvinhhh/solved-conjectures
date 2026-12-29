@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **225** | 144 ✅ · 13 🟢 · 68 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2095 [modules](lean/README.md) · 15138 [declarations](lean/proofs.json) |
+| **225** | 145 ✅ · 13 🟢 · 67 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2111 [modules](lean/README.md) · 15250 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -139,7 +139,7 @@ The count includes named conjectures, open questions and research directions. An
 | [109. One recourse rule for two rankings](results/paired-rankings/) | AFTD OP-4471. A common random seed gives the simultaneous bounds B_L = min(m, K + m/L + hL). Each rule has a matching lower curve for one L independent of both budgets. | [🟡](lean/PairedRanks.lean) | [Proof](results/paired-rankings/PROOF.md) |
 | [110. Wang and Cheng’s conjecture on the likelihood ratio of exponential maxima (2)](results/parallel-rates/) | False even when all rates increase by one. Counterexamples exist in every dimension $n\ge1\,166\,905$. | [✅](lean/UniformAnswer.lean) | [Proof](results/parallel-rates/PROOF.md) |
 | [111. Huang and Tian · fixed-priority firing words](results/priority-chip-firing/) | A prefix test characterizes all active cyclic words and constructs their least starting piles. Written supplements count orbits and give the sharp leading transient for each fixed graph and order. | [✅](lean/ChipCriterion.lean) | [Proof](results/priority-chip-firing/PROOF.md) |
-| [112. Factor two fails for proportional committee paths](results/rank-factors/) | Exact rank-PJR+ endpoints need not connect through 2-rank-JR committees. The obstruction works at every factor below 59/29. The optimal factors remain open. | [🟡](lean/RankCuts.lean) | [Proof](results/rank-factors/PROOF.md) |
+| [112. Factor two fails for proportional committee paths](results/rank-factors/) | Two exact rank-PJR+ committees can lie in different components even under 2-rank-JR. The obstruction works for every factor below 59/29. The optimal factors remain open. | [✅](lean/RankAnswer.lean) | [Proof](results/rank-factors/PROOF.md) |
 | [113. The centered five-point window for sums of uniforms](results/centered-five/) | Chaudhary and Khandelwal, supplement §S3. The region is the convex hull of all balanced nonnegative integer histograms of mass m, omitting just the pure outer pair when m is 2 modulo 4. Every retained histogram is realized by a single permutation. | [✅](lean/WindowAnswer.lean) | [Proof](results/centered-five/PROOF.md) |
 | [114. Uniqueness for the projective 600-cell](results/pframe/) | For $8<p<10$ the uniform distribution on the 60 lines of the 600-cell uniquely minimizes projective frame energy up to isometry. | [🟡](lean/PFrameHermite.lean) | [Proof](results/pframe/PROOF.md) |
 | [115. Dailly, Moncel and Parreau on path periods](results/attachment-periods/) | A growing arm can double the least period from 8 to 16. For moves of sizes $1,\ldots,N$ the [least period is always $N+1$](results/attachment-periods/INTERVAL.md), with an explicit bound on the preperiod. | [✅](lean/Periods.lean) | [Proof](results/attachment-periods/PROOF.md) |
