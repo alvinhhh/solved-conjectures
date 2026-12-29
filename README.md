@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **223** | 140 ✅ · 13 🟢 · 70 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2006 [modules](lean/README.md) · 14504 [declarations](lean/proofs.json) |
+| **223** | 140 ✅ · 13 🟢 · 70 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2009 [modules](lean/README.md) · 14538 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -70,7 +70,7 @@ The count includes named conjectures, open questions and research directions. An
 | [40. The weakened Gallai–Ramsey number of a six-clique](results/gallai-six/) | For $t\ge2$ available colours, the least order of a complete graph forcing a rainbow triangle or a $K_6$ using at most two colours is $5^{t/2}+1$ for even $t$ and $2\cdot5^{(t-1)/2}+t-1$ for odd $t$. | [🟡](lean/SixGallaiSharp.lean) | [Proof](results/gallai-six/PROOF.md) |
 | [41. Resolutions of Rees matrix tables](results/rees-resolutions/) | A finite Rees matrix table over a group splits into transversals exactly when it has one. More generally, a finite semigroup admits such a partition exactly when it is simple and has a complete mapping. | [🟡](lean/ReesKernel.lean) | [Proof](results/rees-resolutions/PROOF.md) |
 | [42. Mahoney and Rose IV · slow coloring of rook graphs](results/slow-coloring/) | Among finite simple graphs, exactly the claw-free ones have slow coloring cost equal to chromatic sum on every induced subgraph. For any $m$-vertex graph $H$ and $n\ge m$, both values on $H\square K_n$ are $m\binom{n+1}{2}$. | [✅](lean/SlowAnswer.lean) | [Proof](results/slow-coloring/PROOF.md) |
-| [43. Freixas, Freixas and Kurz on trade lengths with two shift-minimal winning profiles](results/two-rows/) | A nonweighted complete game with exactly two shift-minimal winning profiles admits a trade of length two or three. Every larger profile count permits arbitrarily long first trades. | [🟡](lean/RowBalance.lean) | [Proof](results/two-rows/PROOF.md) |
+| [43. Trade lengths and voter types in complete games](results/two-rows/) | Two shift-minimal winning profiles force a trade of length two or three in every nonweighted game. With $r$ profiles and no ordinary two-trade, the sharp maximum number of voter types is $(r+1)^2$. Both proposed extensions by one type can fail. | [🟡](lean/TradeVoters.lean) | [Proof](results/two-rows/PROOF.md) |
 | [44. Uniform quantization and convex order](results/uniform-convex-order/) | Xu and Berger, Remark 5.13. Only the quadratic exponent preserves convex order. For each other exponent above one the order can reverse strictly at every target size of at least two. | [✅](lean/XuReversal.lean) | [Proof](results/uniform-convex-order/PROOF.md) |
 | [45. Huang, Dou, Kuriki and Lin on total positivity after sorting paired data](results/paired-ranks/) | After sorting the columns separately, all rank pairs preserve total positivity of the joint CDF. Only paired minima and paired maxima preserve it for densities. Pearson correlation order can reverse for every $n\ge2$. | [🟡](lean/PairedLaw.lean) | [Proof](results/paired-ranks/PROOF.md) |
 | [46. Wojda’s digraph packing bound](results/digraph-packing/) | For every $n\ge 2m\ge4$, the least size of a digraph that can obstruct packing at first size $n-m$ is $2n-\lfloor n/m\rfloor$. | [🟡](lean/ArcRepair.lean) | [Proof](results/digraph-packing/PROOF.md) |
