@@ -2,6 +2,8 @@
 
 **Theorem.** In the seven-coupon model with three omissions per draw, there is a law for which **no single member** of the family in [Zderzhikov and Shabanov, §8, p. 38](https://arxiv.org/pdf/2611.38970v1#page=38) matches or exceeds its completion probability at every deadline. Draws 3 and 380 already suffice. The result holds even if the four complementary probabilities may be unequal.
 
+**Prior result.** [TrureTuring, Theorems 1.1–1.5](https://github.com/the-omega-institute/trureturing/blob/5de34377ad71bb9762b3c97e08b7bed3d103dffa/Blueprint/D5/S3/Combinatorics/Probability/CouponMissingTripleCounterexample.md) proved the negative answer with two atoms of mass $47/100$ and six of mass $1/100$, using draws 3 and 400. The [written proof](https://github.com/the-omega-institute/trureturing/issues/47384) covers unequal complementary weights and records a [323-draw variant](https://github.com/the-omega-institute/trureturing/issues/47384#issuecomment-8087847222). [TrureTuring #47399](https://github.com/the-omega-institute/trureturing/pull/47399) formalized the canonical 400-draw counterexample. The argument below uses the same support, gives a range of weights, and specializes to draws 3 and 380 at $v=1/96$. We claim no priority for the negative answer.
+
 ## Two sides with one shared coupon
 
 Choose $0<v<1/54$. Use this law independently in every round.

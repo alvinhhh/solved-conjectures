@@ -1,6 +1,8 @@
 # The exact three-draw optima on seven coupons
 
-In [§8, p. 38](https://arxiv.org/pdf/2611.38970v1#page=38), Zderzhikov and Shabanov ask for the optimal distributions beginning with three draws. Here we solve that first horizon for both models, including **all** equality cases.
+For three collected coupons, [TrureTuring #39299](https://github.com/the-omega-institute/trureturing/pull/39299) already gave the sharp three-draw bound and all equality cases. The argument here treats both omission counts.
+
+In [§8, p. 38](https://arxiv.org/pdf/2611.38970v1#page=38), Zderzhikov and Shabanov ask for the optimal distributions beginning with three draws. We give all the equality cases at this horizon.
 
 Let $X,Y,Z$ be independent random three-element subsets of a seven-element set, each with the same arbitrary law $p$. Call a triple with positive mass a support triple.
 

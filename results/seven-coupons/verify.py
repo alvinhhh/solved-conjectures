@@ -6,6 +6,7 @@ import sys
 CHECKS = (
     "three", "omission", "mean", "draw4", "omit4", "draw5", "omit5", "draw6",
     "draw7", "draw8", "draw9", "draw10", "draw13", "short", "middle", "tail", "witness",
+    "anchor", "pairbound", "common", "blocks", "power",
 )
 
 

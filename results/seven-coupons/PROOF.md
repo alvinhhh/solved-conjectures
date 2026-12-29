@@ -2,13 +2,13 @@
 
 Let $T$ count independent draws from a fixed distribution until all seven coupons have appeared. Write $F_k=\Pr(T>k)$, with $F_0=1$. Each draw omits exactly $b$ coupons. Describe it by a triple, either the omitted set for $b=3$ or the collected set for $b=4$. The 35 triple probabilities are arbitrary, including zeros.
 
-[Zderzhikov and Shabanov, §8](https://arxiv.org/pdf/2611.38970v1#page=38), propose the following distribution $D(A,h)$. Give a triple $A$ mass $h$ and give each of the four triples in $B=[7]\setminus A$ mass $y=(1-h)/4$. We use $0<h<1$ and allow the endpoints when comparing values. The question is whether these laws are optimal **over the entire simplex**.
+[Schilling, Conjecture 6.2.2](https://publikationen.bibliothek.kit.edu/1000117773/64185860#page=81) proposed the three-collected family for expected time. [Zderzhikov and Shabanov, §8](https://arxiv.org/pdf/2611.38970v1#page=38) posed both simultaneous questions and characterized the two-draw optimizers in Theorem 3.1. Write the proposed law as $D(A,h)$. Give a triple $A$ mass $h$ and give each of the four triples in $B=[7]\setminus A$ mass $y=(1-h)/4$. We use $0<h<1$ and allow the endpoints when comparing values. The question is whether these laws are optimal **over the entire simplex**.
 
 ## Answer
 
 * In each model exactly 35 laws minimize the mean. They are $D(A,h)$ for arbitrary $A$ and a unique parameter specified below.
 * For every fixed integer $k\ge3$, the maximizers of the completion probability are again precisely the $D(A,h)$ at the parameter specified below, with one exception. For three omissions at $k=3$, any division of the complementary mass $1/2$ among the four triples in $B$ works. There are no further maximizers.
-* For three omissions, there is one input law such that each member of the proposed family loses to it at draw 3 or draw 380. For both models, after restricting to deadlines $k\ge100$, each input admits a single comparison law in the family that does at least as well throughout. The all-deadline comparison for three collected coupons remains open here.
+* For three omissions, there is one input law such that each member of the proposed family loses to it at draw 3 or draw 380. For both models, after restricting to deadlines $k\ge100$, each input admits a single comparison law in the family that does at least as well throughout. For three collected coupons, the [simultaneous comparison](COMMON.md) holds at **all** draw counts. It is strict from draw 3 on unless the input is a proposed law with $h\in[1/3,3/7]$. [TrureTuring #47389](https://github.com/the-omega-institute/trureturing/issues/47389) proved a comparison for laws invariant under permutations within each block of a fixed $3+4$ partition. Here the input law is arbitrary.
 
 The arguments below combine the unrestricted inequalities proved in the linked sections with an elementary optimization. The optimization alone would give only attainable values.
 
@@ -68,7 +68,7 @@ The following proofs give the bounds on the **unrestricted** distribution and cl
 
 | Draws | Three omitted | Three collected |
 |---|---|---|
-| 3 | [Centered incidence inequalities](FIRST.md) give success $3/4$ | [The same inequalities](FIRST.md) give success $1/3$ |
+| 3 | [Centered incidence inequalities](FIRST.md) give success $3/4$ | [The same inequalities](FIRST.md) give success $1/3$. See also [TrureTuring #39299](https://github.com/the-omega-institute/trureturing/pull/39299) for this bound and all equality cases. |
 | 4–5 | [Four and five](OMIT45.md) | [Four](DRAW4.md) and [five](DRAW5.md) |
 | 6–8 | [Marginal bounds, also covering five](SHORT.md) | [Six](DRAW6.md), [seven](DRAW7.md) and [eight](DRAW8.md) |
 | 9–99 | [Projection to a partition](MIDDLE.md) | [Nine](DRAW9.md), [10–12](DRAW10.md) and [13–99](DRAW13.md) |
@@ -77,6 +77,8 @@ The following proofs give the bounds on the **unrestricted** distribution and cl
 In the last row the comparison is strict for inputs outside the family. Hence the preceding parameter optimization gives every optimizer there as well. The [two-pair argument](PAIRS.md) used in that proof covers all deadlines for its restricted class of inputs.
 
 ## Why pointwise optimality does not give simultaneous comparison
+
+[TrureTuring, Theorems 1.1–1.5](https://github.com/the-omega-institute/trureturing/blob/5de34377ad71bb9762b3c97e08b7bed3d103dffa/Blueprint/D5/S3/Combinatorics/Probability/CouponMissingTripleCounterexample.md) previously proved the negative answer for three omissions using draws 3 and 400. A [second example](https://github.com/the-omega-institute/trureturing/issues/47384#issuecomment-8087847222) uses draws 3 and 323. We give a variant with different weights at draws 3 and 380.
 
 Take three omissions. Split the probability equally between the sides $1237$ and $4567$. On each side give mass $1/96$ to each triple containing 7 and the remaining $45/96$ to the other triple. Three draws on the same side always fail. In a mixed word only coupon 7 can be missing, so
 
@@ -91,6 +93,6 @@ This obstruction uses the order of the quantifiers. For each deadline one can ch
 
 ## Sources and verification
 
-The family and the two-draw optimizer class are due to [Zderzhikov and Shabanov](https://arxiv.org/pdf/2611.38970v1#page=7). [Schilling](https://publikationen.bibliothek.kit.edu/1000117773/64185860#page=79) had already found the numerical candidate for three collected coupons. The mean proof for that case establishes the seven-coupon instance of her broader conjecture. The result here concerns unrestricted optimality and equality, with no claim to settle her conjecture for larger sets.
+[Schilling, p. 71](https://publikationen.bibliothek.kit.edu/1000117773/64185860#page=79) proposed the drawn-triple family for the mean and gave its numerical candidate for seven coupons. The proof for this case establishes the seven-coupon instance of [Conjecture 6.2.2, p. 73](https://publikationen.bibliothek.kit.edu/1000117773/64185860#page=81). Zderzhikov and Shabanov described both models in [§8](https://arxiv.org/pdf/2611.38970v1#page=38) and characterized the two-draw optimizers in [Theorem 3.1](https://arxiv.org/pdf/2611.38970v1#page=7).
 
 The [verification guide](README.md#verification) separates the Lean theorems from the written arguments and exact finite certificates. Estimates in decimals are never needed to decide a sign.

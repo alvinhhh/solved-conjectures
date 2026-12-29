@@ -1,12 +1,12 @@
 # Optimal collection laws for seven coupons
 
-**🟢 Partial Lean with computer-assisted proof · Unrefereed · 27 December 2026 UTC**
+**🟢 Partial Lean with computer-assisted proof · Unrefereed · 27 December 2026 UTC · Expanded 29 December 2026 UTC**
 
 [Catalogue](../../README.md) · [Proof](PROOF.md) · [Question](https://arxiv.org/pdf/2611.38970v1#page=38) · [Three-draw theorem](../../lean/SevenAnswer.lean) · [Checks](verify.py)
 
 Seven coupons are collected in independent rounds using the same law every time. In each round exactly $b$ coupons are omitted, and the rest are collected. Let $T$ be the number of rounds until every coupon has been collected. The law can give zero probability to any number of the 35 possibilities.
 
-In [§8, p. 38](https://arxiv.org/pdf/2611.38970v1#page=38), Zderzhikov and Shabanov propose a family of laws for $b=3,4$. Choose a triple $A$ and a parameter $h$. Select $A$ with probability $h$, and each triple in its four-point complement with probability $(1-h)/4$. For $b=3$ the selected triple is omitted. For $b=4$ it is collected. We optimize over **all** laws.
+In [§8, p. 38](https://arxiv.org/pdf/2611.38970v1#page=38), Zderzhikov and Shabanov describe a family of laws for $b=3,4$. Choose a triple $A$ and a parameter $h$. Select $A$ with probability $h$, and each triple in its four-point complement with probability $(1-h)/4$. For $b=3$ the selected triple is omitted. For $b=4$ it is collected. We optimize over **all** laws.
 
 ## Expected time
 
@@ -45,9 +45,13 @@ $$
 $$
 In particular $h=1/3$ at $k=3$.
 
-## For each input, can one family member match it at every deadline?
+For three collected coupons, [TrureTuring #39299](https://github.com/the-omega-institute/trureturing/pull/39299) already gave the sharp three-draw bound and all equality cases.
 
-**For three omitted, no.** The [eight-atom example](WITNESS.md) rules out every proposed family member using only draws 3 and 380. For three drawn the unrestricted question remains open here.
+## Can one choice of $h$ match or improve on a given law at every deadline?
+
+**For three omitted, no.** [TrureTuring #47399](https://github.com/the-omega-institute/trureturing/pull/47399) previously gave an eight-atom counterexample at draws 3 and 400. The [original argument](https://github.com/the-omega-institute/trureturing/issues/47384) also allows unequal complementary probabilities. A [follow-up](https://github.com/the-omega-institute/trureturing/issues/47384#issuecomment-8087847222) gives an example at draws 3 and 323. Our [variant](WITNESS.md) uses the same support with different weights at draws 3 and 380.
+
+**For three drawn, yes.** The [simultaneous comparison theorem](COMMON.md) gives a single $h\in[1/3,3/7]$ for each input law. Unless the input already has the proposed form with its parameter in this interval, the new law strictly improves the chance of completion at every $k\ge3$. The proof gives an explicit choice of $h$ and characterizes the undominated laws. For i.i.d. laws invariant under permutations within each block of a fixed $3+4$ partition, [TrureTuring #47389](https://github.com/the-omega-institute/trureturing/issues/47389) proved simultaneous comparison with $h=\mathbb E[|X\cap A|]/3$, where $A$ is the three-point block and $X$ is one draw. Its proof also treats prescribed intersection sizes using a separate replacement probability for each draw.
 
 In either model, for each input law there is **one** member of the proposed family with at least as high a completion probability for every $k\ge100$ simultaneously. For the [two-pair class](PAIRS.md) this holds at every horizon. The [large-horizon proof](TAIL.md) also gives the optimal failure probability
 $$
