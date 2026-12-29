@@ -1,12 +1,12 @@
 # Testing a distribution by its powers
 
-[Question](README.md) · [Which sets of powers occur?](SETS.md) · [Lean](../../lean/PowersAnswer.lean)
+[Question](README.md) · [Which sets of powers occur?](SETS.md) · [Lean](../../lean/PowersConstant.lean)
 
 Write $H(t)=\Pr(\log X\le t)$ and, for $h>0$, write
 $$
  M_h(t)=H(t+h)-H(t)=\Pr(t<\log X\le t+h).
 $$
-No density is assumed. A distribution is unimodal if its CDF is convex up to some point and concave thereafter. Both intervals can include the point. An upward jump there is allowed. For a nonnegative function, log-concavity means its positive set is an interval and its logarithm is concave on that interval.
+No density is assumed. A distribution is unimodal if its CDF is convex up to some point and concave thereafter. We include the mode in both intervals. Right continuity gives the concave endpoint inequality. On the left, raising the endpoint from the left limit to the value at the mode preserves convexity. An atom at the mode is allowed. For a nonnegative function, log-concavity means its positive set is an interval and its logarithm is concave on that interval.
 
 **Theorem.** If $X>0$ almost surely and $E\subseteq\mathbb R$ is dense, then the following are equivalent.
 
@@ -15,7 +15,7 @@ No density is assumed. A distribution is unimodal if its CDF is convex up to som
 3. $X^r$ is unimodal for all real $r$.
 4. The distribution of $\log X$ is a log-concave probability measure.
 
-Lean proves the equivalence of the first three tests for nonzero exponents. The identification with item 4 is given below in writing. The zero power is constant. For a nonconstant variable the fourth assertion says that $\log X$ admits a log-concave density. A point mass also satisfies all four assertions in the measure formulation.
+Lean proves the equivalence of the first three tests, including the zero power in item 3. The identification with item 4 is given below in writing. The direct proof of Simon’s density condition works independently of that identification. For a nonconstant variable the fourth assertion says that $\log X$ admits a log-concave density. A point mass also satisfies all four assertions in the measure formulation.
 
 ## From powers to interval probabilities
 
@@ -44,7 +44,7 @@ is nonempty. Every exponent inside makes the middle tilted value strictly smalle
 
 ## From interval probabilities back to powers
 
-Suppose 2 holds. The tilt $M_h(t)e^{-rt}$ is log-concave for every $r$, so all the averages $Q_h$ satisfy the no-dip inequality. We give the direct CDF proof to account for atom and endpoint conventions.
+Suppose 2 holds. The tilt $M_h(t)e^{-rt}$ is log-concave for every real $r$. When $r\ne0$ this gives the no-dip inequality for $Q_h$. We give the direct CDF proof to account for atom and endpoint conventions.
 
 Write $s(a,b)=(H(b)-H(a))/(V(b)-V(a))$ for $a<b$. There cannot be
 $$
@@ -62,3 +62,25 @@ For completeness, this argument applies on the full output line. Write $F$ for t
 A log-concave measure assigns log-concave masses to translates of any interval, since the Minkowski interpolation of two translates is the corresponding translate. Conversely suppose all $M_h$ are log-concave. If $U$ is uniform on $[0,1]$ independent of $Z=\log X$, then $Z-hU$ has a density $M_h/h$ by conditioning on $Z$. A choice of half-open ends in the uniform density gives exactly this version, even for atomic $Z$. These log-concave laws converge weakly to the law of $Z$ as $h\downarrow0$. Thus 2 is equivalent to 4 by [Saumard and Wellner, Proposition 3.6](https://arxiv.org/pdf/1404.5886#page=18) and the density characterization [Theorem 2.7](https://arxiv.org/pdf/1404.5886#page=6).
 
 If $X$ is nonconstant, the affine hull of the support of $Z$ is the real line. A log-concave density $g$ of $Z$ corresponds to a density $f$ of $X$ with $f(e^t)=e^{-t}g(t)$. The exponential factor adds only a linear term to the log density. Hence 4 is precisely Simon's condition (1.1) in the nonconstant case.
+
+## A direct proof of the density criterion
+
+The following argument gives a density without a weak-limit theorem. Assume 2 and take a nonconstant $X$. Choose two intervals $(a,b]$ and $(c,d]$ of positive log-law mass with $b<c$. Such intervals exist around any two distinct support points. Put $D=(c-b)/8$.
+
+**A uniform bound.** For $0<h\le1$, on each interval there is a starting point $t$ with $M_h(t)\ge mh$, for a constant $m>0$ independent of $h$. Indeed, from the left endpoint take steps of length $h$ until passing the right endpoint. The window masses telescope to at least the interval mass. There are at most $1+\ell/h$ steps for an interval of length $\ell$, so one may take $m$ to be the smaller of the two ratios of mass to $1+\ell$.
+
+Fix $x$ and choose $t$ from the farther interval, so $|t-x|\ge4D$. Between distances $D$ and $2D$ from $x$ towards $t$, some $s$ has $M_h(s)\le h/D$. Indeed, start at the left endpoint of this strip and take $\lfloor D/h\rfloor+1$ steps. Their masses sum to at most one. If $M_h(x)>h/D$, log-concavity and $|s-x|\le|t-s|$ give
+$$
+ M_h(x)\,mh\le M_h(x)M_h(t)\le M_h(s)^2\le h^2/D^2.
+$$
+For the middle inequality, the log value at $s$ lies above the chord and is strictly smaller than the value at $x$. Thus the chord decreases towards $t$, and its value at $s$ is at least its midpoint value. For $h\ge1$ the bound $M_h(x)\le1$ suffices. We obtain $M_h(x)\le C h$ for all $x,h$ with $h>0$.
+
+**The density.** Now $H$ is Lipschitz. Since 2 implies 3, the CDF of $X$ is convex or concave on some right neighbourhood of each $e^x$, with the left endpoint included. Its right secants
+$$
+ \frac{M_h(x)}{e^{x+h}-e^x}
+$$
+are monotone there as functions of $h$ and bounded by $C e^{-x}$. Consequently $g(x)=\lim_{h\downarrow0}M_h(x)/h$ exists everywhere. It agrees almost everywhere with $H'$, and absolute continuity gives $H(b)-H(a)=\int_a^b g(t)\,dt$. Passing the multiplicative log-concavity inequality to the pointwise limit shows that $g$ is log-concave, including at support endpoints. Substituting $y=e^t$ gives the required density $f(y)=g(\log y)/y$ for $y>0$, extended by zero elsewhere.
+
+**The converse.** Given Simon’s density $f$, take $g(t)=e^t f(e^t)$. For $r\ne0$, each secant $s(a,b)$ above is the average of $g(t)/(|r|e^{rt})$ with positive weight $|r|e^{rt}$ on $(a,b)$. The averaged function is log-concave. If (1) held, one could choose a point in each of its four successive open intervals so that the first value exceeds the second and the third is less than the fourth. To do so, put a threshold strictly between the two averages of each pair. Each interval must contain a point strictly on its side of that threshold. The smaller of the two middle values would then be strictly below both outer values, which is impossible. The CDF argument above gives unimodality. The zero power is identically one.
+
+Finally, a positive constant has a point mass for every power and has no Lebesgue density. This is the only exception to the literal density equivalence.
