@@ -1,8 +1,8 @@
 # The colouring game with singletons, triples and larger parts
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean theorems](../../lean/PoolAnswer.lean) · [Finite checks](verify.py)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Lean theorems](../../lean/PoolTripleAnswer.lean) · [Finite checks](verify.py)
 
-**🟡 Partial Lean · Unrefereed · 25 December 2026 UTC**
+**✅ Fully Lean verified · Unrefereed · 29 December 2026 UTC**
 
 [Jayasinghe, Open problem 5.1](https://arxiv.org/pdf/2610.12508v1#page=7) asks for an exact formula when triples are allowed alongside singletons and larger parts. Alice starts and tries to complete a proper colouring from a fixed palette. Bob tries to prevent completion.
 
@@ -20,8 +20,16 @@ For $n=1$ the answer is $P-\delta$. The triple assumption matters. For graphs wi
 
 ## Verification
 
-[PoolSavings](../../lean/PoolSavings.lean) formalizes the play of Alice's savings strategy in the numerical game against arbitrary legal replies. `PoolAnswer.savings_bound` proves that a completed play exists and that every completed play of that strategy uses at most $P-\delta$ colours under the numerical scoring rule. [PoolPhases](../../lean/PoolPhases.lean) proves the phase inequalities and their sums from the balance and counting hypotheses. `PoolAnswer` also checks the last two parity comparisons when Bob opens a triple.
+[`TripleGame.palette_threshold`](../../lean/PoolTripleAnswer.lean) proves both directions for every palette size. The input is a finite graph given by its partition into independent parts, with edges between every two different parts. Alice moves first. The predicate `Win` means that **Bob** can force a blocked vertex, so the theorem says precisely that Bob wins if and only if the palette is smaller than the [formula](../../lean/TripleFormula.lean). Both players may choose any legal move.
 
-The reduction from graph colouring, the other upper bound, the derivation of the phase hypotheses from Bob's strategy, the prefix argument and the assembly of the exact formula are written proofs. The finite checks compare the formula with unrestricted minimax on 3,150 graphs and separately test 400 fixed-palette games.
+The theorem assumes at least one singleton, at least one triple and no pairs. It includes the single-triple case. The results quoted in the proof for graphs without singletons or without triples are outside this theorem.
 
-From the repository root run `python3 -IB results/triple-parts/verify.py` and `(cd lean && lake env python3 -B check.py PoolAnswer)`.
+The [formal proof](PROOF.md#how-the-lean-proof-works) uses a different count for the lower bound. The Python checks compare the formula with unrestricted numerical minimax on 3,150 graphs and test 400 fixed-palette games.
+
+From the repository root, with the [pinned Lean setup](../../lean/README.md), run
+
+```sh
+(cd lean && lake env python3 -B check.py PoolTripleAnswer)
+python3 -IB results/triple-parts/verify.py
+python3 -IBO results/triple-parts/verify.py
+```

@@ -2175,5 +2175,14 @@
   "CayleySlots": ["CayleyAvoid.order", "CayleyAvoid.order_symm_lt", "CayleyAvoid.good_of_not_first"],
   "CayleyTwice": ["CayleyAvoid.twice_one", "CayleyAvoid.twice_step", "CayleyAvoid.twice_bound"],
   "CayleyWeights": ["CayleyAvoid.score", "CayleyAvoid.coeff", "CayleyAvoid.twice_reindex", "CayleyAvoid.score_reindex", "CayleyAvoid.score_insert", "CayleyAvoid.total", "CayleyAvoid.normalized", "CayleyAvoid.total_eq", "CayleyAvoid.group_by_size", "CayleyAvoid.normalized_step", "CayleyAvoid.normalized_zero"],
-  "CayleyWords": ["CayleyAvoid.Packed", "CayleyAvoid.Word", "CayleyAvoid.val_lt", "CayleyAvoid.wordFintype", "CayleyAvoid.reindex", "CayleyAvoid.relabel", "CayleyAvoid.Repeated", "CayleyAvoid.heavy", "CayleyAvoid.mem_heavy", "CayleyAvoid.heavy_reindex", "CayleyAvoid.Twice", "CayleyAvoid.First", "CayleyAvoid.Second", "CayleyAvoid.avoidFirst", "CayleyAvoid.avoidSecond", "CayleyAvoid.twice_avoids"]
+  "CayleyWords": ["CayleyAvoid.Packed", "CayleyAvoid.Word", "CayleyAvoid.val_lt", "CayleyAvoid.wordFintype", "CayleyAvoid.reindex", "CayleyAvoid.relabel", "CayleyAvoid.Repeated", "CayleyAvoid.heavy", "CayleyAvoid.mem_heavy", "CayleyAvoid.heavy_reindex", "CayleyAvoid.Twice", "CayleyAvoid.First", "CayleyAvoid.Second", "CayleyAvoid.avoidFirst", "CayleyAvoid.avoidSecond", "CayleyAvoid.twice_avoids"],
+  "PoolTripleAnswer": ["TripleGame.numerical", "TripleGame.palette_threshold"],
+  "PoolTripleBoundary": ["TripleGame.LastLarge", "TripleGame.large_step", "TripleGame.at_rush", "TripleGame.greatest", "TripleGame.bob_boundary"],
+  "TripleBounds": ["TripleGame.prefix_upper", "TripleGame.value_upper", "TripleGame.value_lower"],
+  "TripleData": ["TripleGame.board", "TripleGame.Bulk", "TripleGame.tall", "TripleGame.spill", "TripleGame.board_card", "TripleGame.board_good", "TripleGame.board_top", "TripleGame.board_cons", "TripleGame.board_join", "TripleGame.tall_cons", "TripleGame.tall_add", "TripleGame.tall_le", "TripleGame.tall_triple", "TripleGame.spill_cons", "TripleGame.spill_add", "TripleGame.spill_zero", "TripleGame.split_cost", "TripleGame.ones_sum"],
+  "TripleFormula": ["TripleGame.charge", "TripleGame.prefixCost", "TripleGame.parityCost", "TripleGame.prefixCount", "TripleGame.formula", "TripleGame.le_fold", "TripleGame.le_formula", "TripleGame.prefix_range", "TripleGame.index_room", "TripleGame.cut_bound", "TripleGame.tall_take"],
+  "TripleLedger": ["TripleGame.twice_sum", "TripleGame.sum_join", "TripleGame.spill_charge", "TripleGame.threes", "TripleGame.ParityBound", "TripleGame.parity_step", "TripleGame.parity_start"],
+  "TriplePhase": ["TripleGame.split_board", "TripleGame.phase_break"],
+  "TripleSaving": ["TripleGame.savings"],
+  "TripleSchedule": ["TripleGame.spend", "TripleGame.b_rush", "TripleGame.tall_sum", "TripleGame.b_schedule"]
 }

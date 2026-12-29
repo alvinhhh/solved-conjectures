@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **228** | 149 ✅ · 13 🟢 · 66 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2177 [modules](lean/README.md) · 16261 [declarations](lean/proofs.json) |
+| **228** | 150 ✅ · 13 🟢 · 65 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2186 [modules](lean/README.md) · 16314 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -231,7 +231,7 @@ The count includes named conjectures, open questions and research directions. An
 | [201. Phragmén pricing on party-list ballots](results/party-list-prices/) | Faliszewski et al., after Proposition 5. Four projects with positive delivery costs equal within each party have no pure price equilibrium under any tie order. | [✅](lean/PartyPrices.lean) | [Proof](results/party-list-prices/PROOF.md) |
 | [202. Chu and Vasseur on generalized Schreier set counts](results/schreier-shifts/) | For every positive rational parameter, either count determines the other by a finite sum of fixed shifts. The unshifted display as printed is impossible. | [✅](lean/SchreierAnswer.lean) | [Proof](results/schreier-shifts/PROOF.md) |
 | [203. Kroer–Peters on merging segments of a public good](results/splc-layers/) | Even the unique optimal payments for the segments can give a core allocation that no personalized prices on the original goods support. | [✅](lean/SplcLayers.lean) | [Proof](results/splc-layers/PROOF.md) |
-| [204. The colouring game with singletons, triples and larger parts](results/triple-parts/) | Jayasinghe, Open problem 5.1. An exact formula for the game chromatic number of complete multipartite graphs with singleton parts, triples and arbitrary parts of size at least four. | [🟡](lean/PoolAnswer.lean) | [Proof](results/triple-parts/PROOF.md) |
+| [204. The colouring game with singletons, triples and larger parts](results/triple-parts/) | Jayasinghe, Open problem 5.1. For at least one singleton and one triple, with every other part of size at least three, the exact palette threshold is given by a parity bound and, when there are at least two non-singletons, a minimum over prefixes of the sorted sizes. | [✅](lean/PoolTripleAnswer.lean) | [Proof](results/triple-parts/PROOF.md) |
 | [205. Adversarial last-success games](results/turn-game/) | Both implications of the proposed passing rule fail on stationary three-trial Markov chains with strictly positive transitions. | [✅](lean/TurnGame.lean) | [Proof](results/turn-game/PROOF.md) |
 | [206. Britten–Kinyon–Kunen–Phillips on universal flexibility in loops](results/universal-flexibility/) | A commutative universally flexible loop of order 1,024 satisfies the antiautomorphic inverse property and fails the middle Bol identity. | [✅](lean/AllIsotopes.lean) | [Proof](results/universal-flexibility/PROOF.md) |
 | [207. Minimum order for a clique isolation sequence](results/clique-isolation/) | AFTD OP-2629. The sum of the prescribed entries is the minimum, with or without a zero tail. The minimizing graph is unique up to isomorphism (written). | [✅](lean/IsoCliqueAnswer.lean) | [Proof](results/clique-isolation/PROOF.md) |
