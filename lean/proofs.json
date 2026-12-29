@@ -2109,5 +2109,16 @@
   "RankPrefix": ["RankElection.extend_prefix"],
   "RankQuota": ["RankElection.assignment_pjr", "RankElection.pjr_jr"],
   "RankSlotBound": ["RankElection.Top.mono", "RankElection.Layout.row", "RankElection.Layout.next", "RankElection.Layout.probe", "RankElection.Layout.test_cut", "RankElection.Layout.pad_owner", "RankElection.Layout.row_approved", "RankElection.Layout.next_approved"],
-  "RankSupport": ["RankElection.demand", "RankElection.sum_demand", "RankElection.test_kind", "RankElection.Layout.safe", "RankElection.Layout.valid"]
+  "RankSupport": ["RankElection.demand", "RankElection.sum_demand", "RankElection.test_kind", "RankElection.Layout.safe", "RankElection.Layout.valid"],
+  "ColourAnswer": ["ColourPatch.cutoff", "ColourPatch.test_iff", "ColourPatch.finite_characterization"],
+  "ColourBlocks": ["ColourPatch.blockBound", "ColourPatch.vector_block", "ColourPatch.difference", "ColourPatch.sum_difference", "ColourPatch.bounded_blocks"],
+  "ColourDecision": ["ColourPatch.NoCut", "ColourPatch.no_cut_iff", "ColourPatch.FiniteCheck", "ColourPatch.check_iff", "ColourPatch.check_decidable", "ColourPatch.checkBase", "ColourPatch.checkBase_correct"],
+  "ColourGraph": ["ColourPatch.Independent", "ColourPatch.Proper", "ColourPatch.Spare", "ColourPatch.Move", "ColourPatch.Walk", "ColourPatch.Connected", "ColourPatch.Recolourable", "ColourPatch.Test", "ColourPatch.uses", "ColourPatch.mem_uses", "ColourPatch.uses_independent", "ColourPatch.covers_uses", "ColourPatch.spare_uses"],
+  "ColourLabels": ["ColourPatch.rename", "ColourPatch.rename_proper", "ColourPatch.rename_spare", "ColourPatch.rename_move", "ColourPatch.rename_walk", "ColourPatch.of_rename", "ColourPatch.FiniteTest", "ColourPatch.finite_to_test"],
+  "ColourLift": ["ColourPatch.count_uses", "ColourPatch.transfer_copy", "ColourPatch.transfer_walk", "ColourPatch.walk_reverse", "ColourPatch.connect_copies"],
+  "ColourLocal": ["ColourPatch.local_routes"],
+  "ColourPartition": ["ColourPatch.scalar_partition", "ColourPatch.sum_range"],
+  "ColourPermute": ["ColourPatch.permuteMove", "ColourPatch.align"],
+  "ColourScalar": ["ColourPatch.scalar_block"],
+  "ColourTransfer": ["ColourPatch.support_change", "ColourPatch.project_move"]
 }

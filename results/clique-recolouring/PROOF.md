@@ -4,7 +4,7 @@
 
 Huang, Ma and Zhang, [Frozen colorings and recolorability of blowups, §8, p. 13](https://arxiv.org/pdf/2610.27527#page=13), ask which finite graphs have every blowup recolourable. They replace each vertex by a nonempty clique, joining cliques completely across edges. A graph is recolourable if for every $k$ strictly greater than its chromatic number, the proper colourings with palette $[k]$ form a connected graph under single-vertex changes.
 
-We give a finite test on the base graph, a bound on witnesses to failure, and a uniform linear bound on recolouring distance for graphs passing the test. The last section gives an equivalent certificate using the incidence matrix of maximal independent sets. The problem of describing the class by graph structure, for example by forbidden induced subgraphs if the class is hereditary, remains open.
+We give a finite test on the base graph, a bound on witnesses to failure, and a uniform linear bound on recolouring distance for graphs passing the test. A second test gives an equivalent certificate using the incidence matrix of maximal independent sets. The problem of describing the class by graph structure, for example by forbidden induced subgraphs if the class is hereditary, remains open.
 
 Let $G$ be a finite simple graph with $n\ge1$ vertices. Define
 
@@ -26,6 +26,24 @@ One may take $c_G=4(2^{n B}-1)+6$. For $n=0$ every colouring space is a singleto
 Use the independent sets $I_i$ introduced by Huang, Ma and Zhang just before Lemma 2.1 in §2. Entry $i$ records the cliques using colour $i$, indexed by base vertices. Each list with count vector $w$ can be realised by independently assigning the $w(v)$ distinct colours appearing at $v$ to its labelled vertices. A transfer of $v$ from $i$ to $j$ requires $v\in I_i$, $v\notin I_j$ and no neighbour of $v$ in $I_j$. It lifts to recolouring the unique vertex of the clique at $v$ currently coloured $i$. Conversely every legal change projects to such a transfer.
 
 A group contains a list with an empty entry exactly when a colour can be spared. In that case every count is at most $k-1$. Thus (1) implies (2) and (2) implies (3). We will lift a path to a target with a spare colour before correcting the permutations inside cliques. This avoids identifying different labelled colourings without justification.
+
+## Two cutoffs
+
+The argument below uses $D=3^n(n+1)n!$. The [Lean proof](../../lean/ColourAnswer.lean) uses $D=F(n,1)$ instead, where
+$$
+F(0,a)=1,\qquad F(n+1,a)=(2a+1)F(n,a(2a+1)).
+$$
+In both cases $B=D+n+1$. The only input that changes is the zero-sum lemma.
+
+Here is the recursive version. In a zero-sum list of integers from $[-a,a]$, mark a position and take a shortest zero-sum sublist containing it. Start with the marked term. If the running total is positive, choose a remaining nonpositive term. If it is negative, choose a nonnegative one. The remaining terms sum to the negative of the current total, so these choices are possible. Every total stays in $[-a,a]$. The nonempty prefix sums, including the final zero, are distinct. Otherwise delete the block between two equal sums, retaining the first position and contradicting minimality. Thus the sublist has at most $2a+1$ terms.
+
+For vectors, partition the list into blocks of this size or smaller, each balancing the first coordinate. This is possible by repeating the scalar argument on the rest of the list. Sum the other coordinates in each block. The resulting vectors have entries bounded in absolute value by $a(2a+1)$ and sum to zero. Mark the block containing the designated position. Induction on dimension selects at most $F(n,a(2a+1))$ blocks including that block and balancing the remaining $n$ coordinates. Take their union. In dimension zero a single marked term suffices. This proves the recurrence directly, with positions kept distinct even when vectors repeat.
+
+### Finite labels and connectivity
+
+In the [formal model](../../lean/ColourGraph.lean), a surjection $p:U\to V$ specifies the cliques. A map $f:U\to C$ is proper when equal colours on two distinct copies force their images under $p$ to be distinct and nonadjacent. If a proper colouring exists, $x\mapsto (p(x),f(x))$ is injective, giving $|U|\le n|C|$. Numbering $U$ and $C$ therefore reduces the bounded cases to a finite set of surjections between fixed finite types. [Renaming](../../lean/ColourLabels.lean) preserves properness, an unused colour, and every single-copy move in both directions.
+
+For the [Boolean check](../../lean/ColourDecision.lean), consider every set of colourings closed under legal moves. Such a set that contains one proper colouring must contain all proper colourings exactly when the recolouring graph is connected. One direction follows by following a path. For the other, the set reachable from the chosen colouring is itself closed. This removes even the quantifier over arbitrary path lengths from the test.
 
 ## A bounded zero-sum lemma
 
@@ -99,3 +117,16 @@ Consider $G=C_6\sqcup K_2$. For unit weights and three colours, give the three o
 Write $a,b$ for the edge endpoints. For $T$ take the bipartition classes of the cycle with $a$ added to one and $b$ to the other. For $\mathcal F$ take the six ways to attach one endpoint to each of the three opposite pairs while using both endpoints. All these sets are maximal independent sets. The minimum at every vertex is one. Changing the cycle part of a member must lose a cycle vertex, since an opposite pair is maximal on the cycle. Changing only its endpoint leaves the family exactly when the lost endpoint appeared once.
 
 In fact no singleton family can witness failure on this graph, at any $k$. Every maximal independent set uses exactly one endpoint, so in any size-$k$ cover $P$ some endpoint has greater count than in $T$. Switching that endpoint in one member gives an exit from $\{P\}$ whose only lost vertex is above the minimum.
+
+## Related decision method
+
+There is another route to decidability via [Ganardi, Majumdar, Pavlogiannis, Schütze and Zetzsche, Theorem 4.4](https://drops.dagstuhl.de/storage/00lipics/lipics-vol229-icalp2022/LIPIcs.ICALP.2022.124/LIPIcs.ICALP.2022.124.pdf#page=9). Their theorem computes a semilinear description of a congruence from a semilinear generating relation. The following is an application to the graph question.
+
+Give a vector $x$ one coordinate for each independent set, including the empty set, and count colours with each support. Put $A_I=(1,{\bf1}_I)$ for the column of $A$ indexed by $I$. Use the finite generating pairs
+$$
+ e_I+e_J \ \longleftrightarrow\ e_{I\setminus\{v\}}+e_{J\cup\{v\}},
+ \qquad v\in I\setminus J,\quad J\cup\{v\}\text{ independent}.
+$$
+Adding an arbitrary vector of nonnegative counts keeps the unused colours of the move unchanged. The generated congruence is therefore precisely reachability on multisets of supports. The condition that all $x,y$ with $Ax=Ay$, positive vertex counts and $y_\varnothing>0$ be congruent is expressible in Presburger arithmetic.
+
+To recover the ordered target, lift each multiset step by choosing colour names carrying the two prescribed supports. At the end a colour is empty. One can move a whole colour class into an empty name one vertex at a time, since the class is independent. With the empty name as a buffer these operations permute all classes into their target positions. Correct the copy labels inside each clique as in the transfer proof. This decision method does not require the explicit palette cutoff.
