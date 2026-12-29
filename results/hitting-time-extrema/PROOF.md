@@ -25,13 +25,15 @@ This proves the minimum and all equality cases for $k\ge1$ and $n\ge\max(8k-7,5k
 
 ## The transition at higher density
 
-Five written supplements go beyond the range of the [Lean theorem](../../lean/WalkAnswer.lean).
+The following steps extend the [fixed-rank result](../../lean/WalkAnswer.lean). The finite bounds in steps 2 and 6 are formalized. The asymptotic constructions and their consequences are written arguments.
 
 1. A [recursion on directed edges](ESCAPE.md) bounds how close a graph without leaves can come to the matched star.
 2. A [weight calculation](SHARP.md) proves that for $m\ge12\,000\,000$ and $k\ge1$, the same minimum and graph hold when $5n>16(k-1)$.
 3. [Subdividing each edge of a regular graph into three](SUBDIVISION.md) shows why the strict inequality matters.
 4. [At equality](BOUNDARY.md), the minimum for $(n,m)=(16b,21b)$ divided by $42b$ tends to $104/105$. Every sequence attaining this limit eventually consists of three-edge subdivisions of simple 7-regular graphs whose girths tend to infinity.
 5. The [quantitative bound](LOGGIRTH.md) puts the minimum at $\frac{208}{5}b+O((\log b)^4)$. Every minimizing kernel has girth at least $\log_6 b-4\log_6\log b-O(1)$.
+6. The [finite inequalities](FINITE.md) give an explicit lower bound and quantify the cost of a short cycle in the underlying regular graph. A [test on one graph](CERTIFICATE.md) bounds the minimum from above and controls all minimizers.
+7. A [sharper counting argument](LOGERROR.md) reduces the error to $O(\log b)$ and improves the girth bound to $\log_6 b-\log_6\log b-O(1)$.
 
 The [exact arithmetic checks](check_sharp.py) test the weight inequalities and subdivision formulas. The analytic arguments stand independently of these checks.
 

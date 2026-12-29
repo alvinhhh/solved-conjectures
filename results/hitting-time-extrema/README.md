@@ -30,7 +30,17 @@ For $k\ge1$ and $n\ge\max\{8k-7,5k+6\}$,
 $$
 \boxed{\min_G\varphi(G)=2m+1=2n+2k-1.}
 $$
-Equality holds precisely for a star with $k$ pairwise disjoint edges added among its leaves. Its worst ordered pairs start at a matching endpoint and end at an unmatched leaf. The [proof](MINIMUM.md) first forces a leaf and then uses that leaf as a target. This proves the common lower assertion of both parts of the conjecture for each fixed positive $k$ and all sufficiently large $n$. The [written supplements](PROOF.md#the-transition-at-higher-density) extend this range and determine the limiting minimum at the transition. The minimum at arbitrary order and size remains open.
+Equality holds precisely for a star with $k$ pairwise disjoint edges added among its leaves. Its worst ordered pairs start at a matching endpoint and end at an unmatched leaf. The [proof](MINIMUM.md) first forces a leaf and then uses that leaf as a target. This proves the common lower assertion of both parts of the conjecture for each fixed positive $k$ and all sufficiently large $n$.
+
+## When the cycle rank grows
+
+There is a sharp change at $16m=21n$. Suppose $m\ge12\,000\,000$ and $k\ge1$. If $16m<21n$, the same matched star is the unique minimizer up to isomorphism. At equality, **every** graph beating $2m+1$ comes from a connected simple $7$-regular graph by inserting two new vertices into each edge. The [finite argument](FINITE.md) also bounds the cost of short cycles.
+
+Write $n=8N$ and $2m=21N$ at this boundary. A [finite test](CERTIFICATE.md) on one $7$-regular graph gives bounds for the minimum and a restriction on all minimizers. The [asymptotic construction](LOGERROR.md) gives
+$$
+\min_G\varphi(G)=\frac{104}{5}N+O(\log N)
+$$
+as $N$ tends to infinity through even integers. Thus the matched star eventually loses at the boundary. The minimum at arbitrary order and size remains open.
 
 ## Which degree enters the conjecture?
 
@@ -48,12 +58,15 @@ The [network model](../../lean/WalkNetwork.lean) uses a finite vertex set and sy
 
 The [first-step system](../../lean/WalkSystem.lean) has a unique solution on the vertex set. Truncation and comparison identify it with the mean. The formalization uses these finite recursions directly and does not construct an infinite path probability space. The main statements in [WalkAnswer](../../lean/WalkAnswer.lean) include the pairwise equality condition, the maximum and minimum over graphs at a given size, and the counterexamples. The inequalities hold for arbitrary vertex types with decidable equality. The sets of achievable values use natural-number labels.
 
+[WalkThreshold](../../lean/WalkThreshold.lean) proves the exact minimum below the density threshold, including the equality cases. [WalkBoundary](../../lean/WalkBoundary.lean) proves the lower bound at equality and shows that graphs beating the star must be three-edge subdivisions, with a bound on every cyclic nonbacktracking walk in the underlying graph. [WalkTransition](../../lean/WalkTransition.lean) combines these results with the finite test. It assumes a comparison graph satisfying the stated mixing inequalities. The example with 226 vertices in the underlying graph is checked separately in Python. The existence argument for the asymptotic upper bound and the resulting logarithmic error estimate are written proofs.
+
 From the repository root, run
 
 ```sh
-(cd lean && lake env python3 -B check.py WalkAnswer)
+(cd lean && lake env python3 -B check.py WalkAnswer WalkBoundary WalkTransition)
 python3 -IB results/hitting-time-extrema/verify.py
 python3 -IB results/hitting-time-extrema/check_sharp.py
+python3 -IB results/hitting-time-extrema/check_certificate.py
 ```
 
-Both Python checks also run with `-IBO` and require Python 3.10 or later. `check_sharp.py` verifies the supplementary arithmetic. `verify.py` builds all 142 connected unlabeled graphs of orders two through six, solves the equations over the rationals and checks all 3,866 ordered pairs of distinct vertices against the maximum and equality description. It also checks the cyclic graphs with leaves, 84 examples for the maximum, four threshold cases for the minimum and four tests of the degree convention, including a negative control at $\ell=3$.
+All three Python checks also run with `-IBO` and require Python 3.10 or later. `check_certificate.py` checks the comparison graph and the transfer identities on small examples. `check_sharp.py` verifies the supplementary arithmetic. `verify.py` builds all 142 connected unlabeled graphs of orders two through six, solves the equations over the rationals and checks all 3,866 ordered pairs of distinct vertices against the maximum and equality description. It also checks the cyclic graphs with leaves, 84 examples for the maximum, four threshold cases for the minimum and four tests of the degree convention, including a negative control at $\ell=3$.
