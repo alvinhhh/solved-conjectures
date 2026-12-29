@@ -2184,5 +2184,17 @@
   "TripleLedger": ["TripleGame.twice_sum", "TripleGame.sum_join", "TripleGame.spill_charge", "TripleGame.threes", "TripleGame.ParityBound", "TripleGame.parity_step", "TripleGame.parity_start"],
   "TriplePhase": ["TripleGame.split_board", "TripleGame.phase_break"],
   "TripleSaving": ["TripleGame.savings"],
-  "TripleSchedule": ["TripleGame.spend", "TripleGame.b_rush", "TripleGame.tall_sum", "TripleGame.b_schedule"]
+  "TripleSchedule": ["TripleGame.spend", "TripleGame.b_rush", "TripleGame.tall_sum", "TripleGame.b_schedule"],
+  "KleinTileIncidence": ["KleinTile.interchange", "KleinTile.rigidity"],
+  "KleinTileTable": ["KleinTile.mass_nn", "KleinTile.reverse_eq", "KleinTile.mass_block"],
+  "KleinTileEdges": ["KleinTile.Circuit.star_edge", "KleinTile.Circuit.witness", "KleinTile.Circuit.two_options"],
+  "KleinTileStar": ["KleinTile.Circuit.small_triangle", "KleinTile.Circuit.large_star", "KleinTile.Circuit.classify"],
+  "KleinTileMatrix": ["KleinTile.Stack.entry_difference", "KleinTile.Stack.factor_ne", "KleinTile.Stack.row_product", "KleinTile.Stack.block_product"],
+  "KleinTileRows": ["KleinTile.uniform", "KleinTile.uniform_away"],
+  "KleinTileSigns": ["KleinTile.at_least_two", "KleinTile.mass_positive", "KleinTile.exists_of_positive"],
+  "KleinTileColumns": ["KleinTile.Orthogonal.row_vanish", "KleinTile.Orthogonal.repetition", "KleinTile.Orthogonal.full_mass"],
+  "KleinTileFibres": ["KleinTile.occupied", "KleinTile.Orthogonal.whole", "KleinTile.Orthogonal.avoid", "KleinTile.Orthogonal.cylinder"],
+  "KleinTileSynthesis": ["KleinTile.Geometry.ne_zero_sum", "KleinTile.Geometry.zero_left", "KleinTile.Standard.translated_zero", "KleinTile.Standard.translated_edge", "KleinTile.Standard.sum_columns"],
+  "KleinTileProducts": ["KleinTile.split_rows", "KleinTile.Standard.sum_rows", "KleinTile.Standard.spectrum"],
+  "KleinTileAnswer": ["KleinTile.Orthogonal.classify", "KleinTile.spectrum_iff"]
 }
