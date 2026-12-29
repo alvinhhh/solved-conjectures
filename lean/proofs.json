@@ -2120,5 +2120,6 @@
   "ColourPartition": ["ColourPatch.scalar_partition", "ColourPatch.sum_range"],
   "ColourPermute": ["ColourPatch.permuteMove", "ColourPatch.align"],
   "ColourScalar": ["ColourPatch.scalar_block"],
-  "ColourTransfer": ["ColourPatch.support_change", "ColourPatch.project_move"]
+  "ColourTransfer": ["ColourPatch.support_change", "ColourPatch.project_move"],
+  "Stability": ["StabilityGaps.no_monoid_map", "StabilityGaps.cancel_left", "StabilityGaps.cancel_right", "StabilityGaps.no_left_fix", "StabilityGaps.glide_no_idem", "StabilityGaps.glide_order", "StabilityGaps.glide_natural", "StabilityGaps.step_then_turn", "StabilityGaps.glide_unstable", "StabilityGaps.step_line", "StabilityGaps.row_one", "StabilityGaps.all_rows", "StabilityGaps.two_generators", "StabilityGaps.combine_assoc", "StabilityGaps.layer_ne", "StabilityGaps.double_ne", "StabilityGaps.lift_two_generators", "StabilityGaps.lift_no_idem", "StabilityGaps.one_stable", "StabilityGaps.distinct", "StabilityGaps.three_relations", "StabilityGaps.lifted_order", "StabilityGaps.lifted_natural", "StabilityGaps.first_failure", "StabilityGaps.second_failure"]
 }
