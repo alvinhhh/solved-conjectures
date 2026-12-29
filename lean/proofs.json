@@ -1771,5 +1771,15 @@
   "OrtAsymptotic": ["RowTrade.no_pair_embedding", "RowTrade.no_ideal_pair"],
   "OrtSplitting": ["RowTrade.lift_pair", "RowTrade.split_off_finite"],
   "OrtConjugation": ["RowTrade.conjugate_model", "RowTrade.involution_base", "RowTrade.fixed_ideal_obstruction"],
-  "OrtAvoid": ["RowTrade.prime_avoidance", "RowTrade.unbounded_rows", "RowTrade.no_uniform_row_bound"]
+  "OrtAvoid": ["RowTrade.prime_avoidance", "RowTrade.unbounded_rows", "RowTrade.no_uniform_row_bound"],
+  "JacobiMoments": ["JacobiCritical.moment", "JacobiCritical.integrable_monomial", "JacobiCritical.moment_odd", "JacobiCritical.moment_step", "JacobiCritical.second_bounds"],
+  "JacobiBounds": ["JacobiCritical.J5", "JacobiCritical.J7", "JacobiCritical.mix", "JacobiCritical.bounds", "JacobiCritical.constraint", "JacobiCritical.cubic", "JacobiCritical.three_squares"],
+  "JacobiPolys": ["JacobiCritical.rho", "JacobiCritical.denominator", "JacobiCritical.P", "JacobiCritical.Q", "JacobiCritical.jacobi", "JacobiCritical.ordinary_degree", "JacobiCritical.differential_degree", "JacobiCritical.operator_equation", "JacobiCritical.critical_equation", "JacobiCritical.orthogonal", "JacobiCritical.differential_orthogonal"],
+  "JacobiMeasure": ["JacobiCritical.weight", "JacobiCritical.finite", "JacobiCritical.weight_integrable", "JacobiCritical.integrate", "JacobiCritical.square_positive", "JacobiCritical.Vanishes", "JacobiCritical.Admissible", "JacobiCritical.admissible"],
+  "JacobiStructure": ["JacobiCritical.Vanishes.lower", "JacobiCritical.ordinary_unique", "JacobiCritical.same_derivative", "JacobiCritical.unique", "JacobiCritical.critical", "JacobiCritical.critical_eval", "JacobiCritical.critical_degree", "JacobiCritical.Pattern", "JacobiCritical.negative_square", "JacobiCritical.root_pattern", "JacobiCritical.RealPattern", "JacobiCritical.positive_squares", "JacobiCritical.nonreal"],
+  "JacobiExamples": ["JacobiCritical.mass_formula", "JacobiCritical.boundary", "JacobiCritical.collision_parameter", "JacobiCritical.normalized", "JacobiCritical.normalization", "JacobiCritical.imaginary_pair", "JacobiCritical.forced_pattern", "JacobiCritical.interval_conjecture_false", "JacobiCritical.double_zero", "JacobiCritical.multiplicity_example"],
+  "JacobiNorm": ["JacobiCritical.J5_pos", "JacobiCritical.mix_eq", "JacobiCritical.mix_admissible", "JacobiCritical.mix_norm", "JacobiCritical.mix_pos", "JacobiCritical.mix_strict", "JacobiCritical.mix_bounds"],
+  "JacobiPhase": ["JacobiCritical.CollisionPattern", "JacobiCritical.below_transition", "JacobiCritical.above_transition", "JacobiCritical.at_transition", "JacobiCritical.transition_parameter", "JacobiCritical.classification"],
+  "JacobiInterlace": ["JacobiCritical.Interlaces", "JacobiCritical.interlaces_of_real", "JacobiCritical.interlacing_iff"],
+  "JacobiEnclosure": ["JacobiCritical.scale_bracket"]
 }
