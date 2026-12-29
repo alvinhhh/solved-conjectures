@@ -8,6 +8,8 @@ $$
 $$
 Both patterns have length six, and $3<4$ are their respective maxima. Thus the unrestricted-total reading of Cerbai, Claesson, Ernst and Golab's Conjecture 8.8 fails even with a strict inequality in its hypothesis. The bound is sufficient. No minimality is asserted.
 
+The [finite proof](GENERAL.md) and its [Lean formalization](../../lean/CayleyAnswer.lean) give the same threshold. This argument uses a finer grid to study the limiting rates as well.
+
 ## A probability bound for fixed multiplicities
 
 Fix positive multiplicities $(c_1,\ldots,c_k)$ summing to $n$, and let $r$ count the letters of multiplicity at least two. Distinguish all copies and give each copy an independent uniform position in $[0,1)$. Read the labels in order of position. Almost surely there are no ties. Each word of this content has the same probability because it arises from exactly $\prod_i c_i!$ orders of the distinguished copies.

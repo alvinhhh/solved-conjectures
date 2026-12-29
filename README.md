@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **228** | 148 ✅ · 13 🟢 · 67 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2164 [modules](lean/README.md) · 16166 [declarations](lean/proofs.json) |
+| **228** | 149 ✅ · 13 🟢 · 66 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2177 [modules](lean/README.md) · 16261 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
@@ -155,7 +155,7 @@ The count includes named conjectures, open questions and research directions. An
 | [125. Three-homogeneous Latin trades of every binary rank](results/three-homogeneous-trades/) | Cavenagh’s conjecture on p. 338. For every binary rank at least two, a trade and its disjoint mate are both minimal and each requires that rank. | [✅](lean/CavAnswer.lean) | [Proof](results/three-homogeneous-trades/PROOF.md) |
 | [126. Cyrusian et al. · Weak catenary degrees](results/weak-infinity-period/) | At infinity the weak degree is eventually periodic for every positive list. For [finite $p>1$](results/weak-infinity-period/FINITE.md) periodicity fails for every coprime pair $2\le a<b$. | [✅](lean/PeakAnswer.lean) | [Proof](results/weak-infinity-period/PROOF.md) |
 | [127. Lejeune, Rigo and Rosenfeld’s question on automaticity of binomial representatives (§6)](results/binomial-automaticity/) | Polynomial upper and lower bounds for every requested alphabet and order. Quintic lower bound for ternary order two and cubic for binary order three. | [✅](lean/StreamMinimum.lean) | [Proof](results/binomial-automaticity/PROOF.md) |
-| [128. A strict reversal in Cayley pattern avoidance](results/cayley-reversal/) | The pattern 123123 has fewer avoiders than 111234 at every length from 33,888 onward, even though its maximum is smaller. | [🟡](lean/CayleyReversal.lean) | [Proof](results/cayley-reversal/PROOF.md) |
+| [128. A strict reversal in Cayley pattern avoidance](results/cayley-reversal/) | The pattern 123123 has fewer avoiders than 111234 at every length from 33,888 onward, even though its maximum is smaller. The count includes every host alphabet size. | [✅](lean/CayleyAnswer.lean) | [Proof](results/cayley-reversal/PROOF.md) |
 | [129. Raw voting scores and local monotonicity](results/johnston-deegan-packel/) | Exact Johnston share for every voter cap and a 39-voter counterexample to tightness of the Banzhaf–Shift construction. | [🟡](lean/JohnstonRegion.lean) | [Proof](results/johnston-deegan-packel/PROOF.md) |
 | [130. Lazy burning under two triplings of Steiner systems](results/lazy-tripling/) | Non-affine nondegenerate examples grow under direct product in every order $3^{m+1}$ for $m\ge3$. Bose tripling increases the rank only at orders one and three. | [✅](lean/BurnSmall.lean) | [Proof](results/lazy-tripling/PROOF.md) |
 | [131. Krotov’s rank question for explicit tilings and switching constructions](results/perfect-code-rank/) | Full rank survives both tilings. Equivalence cannot lower rank for the Schönheim recursion from linear seeds or the 2002 Phelps–Villanueva family. | [✅](lean/SchonRank.lean) | [Proof](results/perfect-code-rank/PROOF.md) |
