@@ -2375,5 +2375,11 @@
   "DescentCouple": ["DescentCouple.coupling", "DescentCouple.edgeBounds", "DescentCouple.expectation_le", "DescentCouple.expectation_lt"],
   "DescentRatio": ["DescentRatio.odds", "DescentRatio.flip", "DescentRatio.reciprocal_ratios"],
   "DescentSplit": ["DescentSplit.w", "DescentSplit.total", "DescentSplit.cdf", "DescentSplit.w_cross", "DescentSplit.cdf_cross"],
-  "DescentStep": ["DescentStep.numerator_neg", "DescentStep.ratio_deriv_neg", "DescentStep.ratio_strictAntiOn", "DescentStep.cross_lt_of_ratio_limits", "DescentStep.cross_lt"]
+  "DescentStep": ["DescentStep.numerator_neg", "DescentStep.ratio_deriv_neg", "DescentStep.ratio_strictAntiOn", "DescentStep.cross_lt_of_ratio_limits", "DescentStep.cross_lt"],
+  "HazardGap": ["HazardGap.exists_gap", "HazardGap.robust_reversal", "HazardGap.separation_of_no_reversal"],
+  "HazardPrefix": ["HazardPrefix.prefix_of_one_switch", "HazardPrefix.prefix_and_rpow_of_one_switch"],
+  "HazardSeparation": ["HazardSeparation.integral_mul_le_of_separation", "HazardSeparation.ae_eq_const_of_separation"],
+  "HazardSlope": ["HazardSlope.slope_eq_one_and_identity", "HazardSlope.le_of_rpow_le"],
+  "HazardTest": ["HazardTest.separation_at_limits", "HazardTest.constant_factor"],
+  "HazardVelocity": ["HazardVelocity.exact_transport", "HazardVelocity.weighted_output", "HazardVelocity.cheap_transport"]
 }
