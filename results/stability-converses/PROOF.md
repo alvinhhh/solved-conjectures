@@ -1,5 +1,7 @@
 # Neither converse holds in the stability criterion
 
+**Priority correction · 31 December 2026.** AccelerateHumanity’s [25 December counterexamples](https://github.com/AccelerateHumanity/open-math-swarm/blob/4e23852852d96ec96d60c656b807cb4930bfff46/work/p17/2301_04252_Problem_7_18/writeup.md) already settle both parts of Problem 7.18. The first uses injective maps that are not onto. The second uses a product with an idempotent-free semigroup. See also the [earlier Lean proof](https://github.com/AccelerateHumanity/open-math-swarm/blob/4e23852852d96ec96d60c656b807cb4930bfff46/work/p17/2301_04252_Problem_7_18/solution.lean). We withdraw the priority claim and exclude this entry from the original count. The proof below gives examples with the minimum possible number of generators and includes finite presentations.
+
 [Problem 7.18](https://arxiv.org/pdf/2301.04252v3#page=52) of Araújo,
 Bentz, Kinyon, Konieczny, Malheiro and Mercier concerns their
 [Theorem 2.16](https://arxiv.org/pdf/2301.04252v3#page=10).
