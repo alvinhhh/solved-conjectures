@@ -1,5 +1,7 @@
 # Incomparable formulas for semigroup conjugacy
 
+**Priority correction · 31 December 2026.** The existence question had already been answered. [Haobo Ma and Wenlin Zhang’s construction](https://github.com/the-omega-institute/trureturing/issues/29430#issuecomment-6936627991), described publicly on 17 November, uses the size of the semigroup to choose between natural and Otto conjugacy. [A second construction](https://github.com/QingCaiA/semigroup-conjugacy-thresholds/blob/f0393e2e289014ef85221912cd5393eeec25668c/Conjugacy/Antichain.lean#L88-L96), dated 12 December, counts left zeros. We withdraw any claim to the first solution or first formalization of Problem 7.16 and the antichain part of Problem 6.21. This entry is excluded from the original count. The argument below uses power equations and gives a divisibility criterion for inclusion.
+
 [Catalogue](../../README.md) · [Proof](PROOF.md) · [Formal statement](../../lean/PowerSyntax.lean)
 
 **✅ Fully Lean verified · Unrefereed · 29 December 2026 UTC**
