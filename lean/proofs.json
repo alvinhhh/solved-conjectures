@@ -2244,5 +2244,6 @@
   "PrimaryTriPos": ["PrimaryTrans.tri_full_good"],
   "PrimaryTriNeg": ["PrimaryTrans.tri_good_necessary"],
   "PrimaryRelabel": ["PrimaryTrans.relabel_three"],
-  "PrimarySizes": ["PrimaryTrans.AtMostThree", "PrimaryTrans.classification_of_three"]
+  "PrimarySizes": ["PrimaryTrans.AtMostThree", "PrimaryTrans.classification_of_three"],
+  "LowerOrbit": ["LowerOrbit.Hom", "LowerOrbit.Otto", "LowerOrbit.walk", "LowerOrbit.Connected", "LowerOrbit.NoPast", "LowerOrbit.Atlas", "LowerOrbit.Ray", "LowerOrbit.Space", "LowerOrbit.level", "LowerOrbit.rank", "LowerOrbit.mapOf", "LowerOrbit.noPast", "LowerOrbit.connected", "LowerOrbit.compare_rays", "LowerOrbit.start", "LowerOrbit.block", "LowerOrbit.slot", "LowerOrbit.tag", "LowerOrbit.codeAtlas", "LowerOrbit.token", "LowerOrbit.rayOf", "LowerOrbit.code", "LowerOrbit.order_reflection", "LowerOrbit.decode", "LowerOrbit.connected_codes", "LowerOrbit.union_codes", "LowerOrbit.cuts", "LowerOrbit.straight", "LowerOrbit.initial_codes"]
 }
