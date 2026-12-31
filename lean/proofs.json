@@ -2312,5 +2312,12 @@
   "MedialTriangle": ["MedialTriangle.geometry_of_median", "MedialTriangle.geometry"],
   "RootChain": ["RootChain.cubic", "RootChain.chain"],
   "RootLower": ["RootLower.lower"],
-  "RootUpper": ["RootUpper.upper"]
+  "RootUpper": ["RootUpper.upper"],
+  "BinCompare": ["BinCompare.compareExp"],
+  "BinConvex": ["BinConvex.second", "BinConvex.strict"],
+  "BinLog": ["BinLog.bound"],
+  "BinPositive": ["BinPositive.pos"],
+  "BinReserve": ["BinReserve.reserve"],
+  "BinSecond": ["BinSecond.denom", "BinSecond.du", "BinSecond.dell", "BinSecond.df", "BinSecond.dh", "BinSecond.smooth", "BinSecond.scaled", "BinSecond.curvature"],
+  "BinShape": ["BinShape.u", "BinShape.w", "BinShape.ell", "BinShape.f", "BinShape.h", "BinShape.g", "BinShape.poly"]
 }
