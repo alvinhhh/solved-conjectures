@@ -1,6 +1,22 @@
-# Formal scope
+# From the integer recurrence to the peak
 
-The Lean input is the real sequence of elementary coefficients in [the coefficient formula](PROOF.md). [The deletion recurrence](RECURRENCE.md) identifies it with the integer forest counts in the written proof. The Lean statements start at the coefficient formula and do not formalize this identification or define labeled forests.
+The Lean namespace is `ForestPeak`. The formal input is the **natural number table** in [Proposition 2.9 of Lillo, Rosas and Trandafir](https://arxiv.org/html/2510.12536v1#S2). The combinatorial identification of its entries is external. The [deletion argument](RECURRENCE.md) explains the correspondence, including the singleton tree convention. The code does not define a type of labeled forests or prove Cayley's formula.
+
+## Integer statements
+
+[RecordTable](../../lean/RecordTable.lean) defines `IsRecordTable r` by the initial conditions, the support and the sum from $k$ to $n$ for $r(n+1,k+1)$. Natural number subtraction makes the exponent zero on a singleton. Theorem `table_iff` identifies every such table with `count`. [RecordInteger](../../lean/RecordInteger.lean) defines `CountMode n j` by weak comparison with every entry of the row on $1,\ldots,n$.
+
+* `count_positive` and `count_strict` give positivity on the support and $R(n,k-1)R(n,k+1)<R(n,k)^2$ for $2\le k<n$.
+* `mode_exists_count` and `count_mode_span` give existence and distance at most one between any two maximizing indices.
+* `count_mode_interval` and `count_mode_rounding` give the [rational brackets](FINITE.md) and [explicit window](ROUNDING.md). Theorems `count_eventual_rounding`, `count_away` and `count_unique_away` give respectively a perturbation tending to zero, the unperturbed floor away from the window, and uniqueness there.
+
+## The finite change of variables
+
+In [RecordDeletion](../../lean/RecordDeletion.lean), `labeled_delete` proves the recurrence for the rescaled series `labeled`. The proof of `count_labeled` uses induction on the record count. For $1\le k\le n$, `count_row` identifies the integer entries, after coercion to the reals, with the elementary coefficients `forestRow`. This argument uses the following parts of [the finite derivation](RECURRENCE.md).
+
+1. [RecordTaylor](../../lean/RecordTaylor.lean) and [RecordInversion](../../lean/RecordInversion.lean) implement $E_a$ and $U$ as `warp` and `unroll`. The key identities are `warp_product`, `theta_warp` and `unroll_warp`.
+2. [RecordCount](../../lean/RecordCount.lean) defines `normalized`, the counts divided by $n!$, and proves `reduced_law` for their transform. [RecordColumn](../../lean/RecordColumn.lean) proves the recursion for $d_m(k)$. [RecordReduced](../../lean/RecordReduced.lean) identifies the two arrays in `reduced_column` and inverts the substitution in `recovered`.
+3. [RecordBlend](../../lean/RecordBlend.lean) identifies the diagonal sum with a finite power and treats the endpoint separately. [RecordWeights](../../lean/RecordWeights.lean) restores the factorial and proves `labeled_row`.
 
 ## Which sequence is checked?
 

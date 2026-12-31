@@ -1,6 +1,6 @@
 # Where the forest record count peaks
 
-[Catalogue](../../README.md) · [Proof](PROOF.md) · [Strict log-concavity](CONCAVITY.md) · [Lean coverage](FORMAL.md) · [Lean source](../../lean/RecordPeaks.lean)
+[Catalogue](../../README.md) · [Proof](PROOF.md) · [Strict log-concavity](CONCAVITY.md) · [Lean coverage](FORMAL.md) · [Rounding theorem](../../lean/RecordPeaks.lean) · [Integer recurrence](../../lean/RecordTable.lean)
 
 **🟢 Partial Lean with computer-assisted proof · Unrefereed · 31 December 2026 UTC**
 
@@ -51,8 +51,8 @@ Run these standard-library Python checks with either `-IB` or `-IBO`.
 * [`python3 -IB sieve.py`](sieve.py) checks the divisibility obstruction by enumerating products of admissible prime powers. It also checks the difference identity in 441 cases.
 * [`python3 -IB parallel.py`](parallel.py) uses an [independent meet-in-the-middle enumeration](PARALLEL.md). Both checkers cover 1,264,758,794 pairs before filtering.
 
-[The Lean proofs](FORMAL.md) start from the explicit coefficient formula. They establish strict log-concavity and the rounding window around $U$ for all maximizing indices. The identification with forest counts, motion across orders, refinement to $V$ and exception counts are written proofs.
+[RecordTable](../../lean/RecordTable.lean) starts from the natural-number recurrence in Proposition 2.9, including the empty entry, support and singleton convention. The [formal proof](FORMAL.md) shows that this recurrence determines a unique table. For $1\le k\le n$, its entries agree with the coefficient formula after conversion to real numbers. [RecordInteger](../../lean/RecordInteger.lean) transfers strict log-concavity and the rounding window around $U$ to its integer entries and all maximizing indices. The forest interpretation and Cayley counting remain external. Motion across orders, refinement to $V$, exception counts and the divisibility proof are separate written arguments.
 
-The short cubic check in the written proof has an independent symbolic proof in Lean. The tables of small cases can also be evaluated directly from the displayed recurrences.
+Lean proves strict log-concavity independently of the cubic check in the written proof. The tables of small cases can also be evaluated directly from the displayed recurrences.
 
-From the repository's `lean` directory, run `lake env python3 check.py RecordPeaks` to compile the dependencies, inspect axioms and replay the declarations.
+From the repository's `lean` directory, run `lake env python3 check.py RecordTable` to compile the dependencies, inspect axioms and replay the declarations.

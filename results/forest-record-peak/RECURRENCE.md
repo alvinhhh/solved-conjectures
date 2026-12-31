@@ -1,6 +1,6 @@
 # From the deletion recurrence to the coefficient formula
 
-There is a finite proof of [(1) of the peak theorem](PROOF.md) directly from [Lillo, Rosas and Trandafir, Proposition 2.9](https://arxiv.org/html/2510.12536v1#S2). The resulting coefficient formula is the starting point of the [Lean proof](FORMAL.md). Power series below abbreviate finite coefficient sums. No analytic change of variable is needed.
+There is a finite proof of [(1) of the peak theorem](PROOF.md) directly from [Lillo, Rosas and Trandafir, Proposition 2.9](https://arxiv.org/html/2510.12536v1#S2). The [Lean proof](FORMAL.md) starts at this natural-number recurrence and formalizes its finite conversion to the coefficient formula. The forest interpretation and Cayley counting below remain external inputs. Power series below abbreviate finite coefficient sums. No analytic change of variable is needed.
 
 ## Counting
 
@@ -16,7 +16,7 @@ $$
  f_0=1,\qquad \theta f_{k+1}=T(\theta f_k+f_k).
                                                                \tag{2}
 $$
-Indeed the planted tree factor in the normalized sum is $d^{d-2}/(d-1)!=d^{d-1}/d!$.
+Equation (2) is the coefficient of $t^{k+1}$ in the rearranged differential equation in the proof of [Lillo, Rosas and Trandafir, Proposition 3.7](https://arxiv.org/html/2510.12536v1#S3). The planted tree factor in the normalized sum is $d^{d-2}/(d-1)!=d^{d-1}/d!$.
 
 ## Finite triangular inversion
 
