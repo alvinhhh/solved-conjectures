@@ -29,19 +29,31 @@ The exact value remains open. Becker and Frank's separate question about proport
 
 The [earlier three-fifths proof](THREE.md) tracks the decline in two quantities as voters gain representation. It uses the [five-eighths argument](FIVE.md). The [two-thirds argument](TWOTHIRDS.md) gives the preliminary version of the algorithm. A shorter [proof that a universal constant exists](BASIC.md) gives $44/45$ without a numerical table. Its [first refinement](SHARPER.md) gives $8/9$. Two smaller examples illustrate the lower bound with [regular supports](LOWER.md) and [a four-by-four grid](ROOK.md).
 
+## Sequential Phragmén and ballot length
+
+For sequential Phragmén, [three approvals per ballot suffice for weak Pareto optimality at every prefix](SHORT.md); four can fail for every tie policy. The same proof gives the exact fractional-gain suprema for lengths one, two and three. More generally, with at most $d$ approvals per ballot, [the largest integral common gain is $\lfloor(d-1)/3\rfloor$](RATE.md). A [uniform fractional bound](UNIFORM.md) gives $G<(d-1/4)/3$, with stronger bounds in each residue class. The matching integral examples have [polynomial-size witnesses](SIZE.md); this is an existence bound, with no algorithmic claim. The unrestricted existence question for a ranking combining prefix-PJR and prefix-wPO remains open.
+
+With exactly $d=3s,3s+1,3s+2$ approvals per ballot, a [fractional separation](SEPARATION.md) gives one same-size fractional challenger common gain at least $s-1/2+\lambda/2$, $s+2\lambda$, $s+4\lambda$, respectively, for an absolute $\lambda>0$ and every integer $s\ge1$. The prefix committee is forced for every tie policy. Thus for every $d\ge3$ the fractional supremum exceeds the [integral maximum](RATE.md) by an absolute positive amount, uniformly in $d$.
+
+The [polynomial-size separation](POLYNOMIAL.md) uses $O(s^5)$ candidates and $O(s^{10}\log(2s))$ equal voters. For $d=3s+1$ it also gives a sharp integral common gain of $s$ with these size bounds, improving the earlier [integral witness bounds](SIZE.md). These are existence bounds on election size; no polynomial-time construction algorithm is claimed. Both supplements remain outside Lean.
+
 ## Verification
 
 The [integer checker](two_fifths.py) tests the two polynomial inequalities in [§3](PROOF.md#3-polynomial-criterion). The [independent check](bernstein.py) starts from the table in the proof. For each inequality the two calculations agree on the smallest of 24,336 coefficients. The [32-interval](three.py) and [64-interval](integrate.py) checks apply to the earlier three-fifths proof.
 
-[Lean](../../lean/ApprovalClipCert.lean) verifies the algebraic bounds and induction in a separate [thirteen-fifteenths proof](THIRTEEN.md). The [formal scope](CLIPPING.md) lists the assumptions on the input to that induction. The optimization, the derivation from ballots, the two-fifths guarantee and the lower bound remain outside Lean.
+The [full Lean eight-ninths proof](../../lean/ApprovalAnswer.lean) answers the existence question positively: one ranking satisfies justified representation at every prefix, and every same-size fractional challenger gives some voter a gain at most $8/9<1$. It includes the supporting minimax construction, the passage from ballots to the ranking, and the efficiency comparison for positive real voter weights. Empty ballots are included. `ApprovalBound.all_prefixes` is the weighted statement; `ApprovalBound.prefix_jr_wfpo` gives equal voters with explicit integer quotas. The [finite proof](FINITE.md) explains the rational potential. The 14 new modules register 85 theorems.
+
+The stronger two-fifths guarantee, its rational polynomial-time algorithm, the lower bound and the ballot-length results above remain outside Lean. The green badge covers this combined scope. The earlier [thirteen-fifteenths modules](../../lean/ApprovalClipCert.lean) and their [conditional scope](CLIPPING.md) are retained.
 
 After the [Lean setup](../../lean/README.md), run the following commands from the repository root. The Python checks use only the standard library.
 
 ```sh
+(cd lean && lake env python3 -B check.py ApprovalAnswer)
 (cd lean && lake env python3 -B check.py ApprovalClipCert)
 cd results/prefix-wfpo
 python3 -IB two_fifths.py
 python3 -IB bernstein.py
+python3 -IB short_ballots.py
 python3 -IB three.py
 python3 -IB integrate.py
 python3 -IB branch.py

@@ -7,7 +7,7 @@ These proofs and counterexamples address published questions in mathematics and 
 <!-- catalogue-counter:start -->
 | Original entries | Verification | Excluded | Repository-wide Lean audit |
 | :---: | :---: | :---: | :---: |
-| **252** | 152 ✅ · 18 🟢 · 82 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2288 [modules](lean/README.md) · 17620 [declarations](lean/proofs.json) |
+| **252** | 152 ✅ · 18 🟢 · 82 🟡 · 0 ⬜ | 4 ([corrections](#corrections)) | 2302 [modules](lean/README.md) · 17705 [declarations](lean/proofs.json) |
 <!-- catalogue-counter:end -->
 
 ## Three problems
