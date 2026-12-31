@@ -2386,5 +2386,8 @@
   "ClockDual": ["ClockDual.weights_of_no_witness", "ClockDual.weights_iff"],
   "ClockNormalize": ["ClockNormalize.normalize"],
   "ClockSwitch": ["ClockSwitch.sum_rpow_lt_rpow_add", "ClockSwitch.rpow_add_lt_sum_rpow", "ClockSwitch.zero_or_zero_of_rpow_eq"],
-  "ClockWeights": ["ClockWeights.weighted_sufficiency", "ClockWeights.dual_sufficiency"]
+  "ClockWeights": ["ClockWeights.weighted_sufficiency", "ClockWeights.dual_sufficiency"],
+  "PhaseError": ["PhaseError.survival_weighted_error"],
+  "ScaleTest": ["ScaleTest.inclusion_iff"],
+  "ScaleWindows": ["ScaleWindows.badShifts", "ScaleWindows.badShifts_eq_iUnion", "ScaleWindows.isOpen_badShifts", "ScaleWindows.upper_shift_iff"]
 }
