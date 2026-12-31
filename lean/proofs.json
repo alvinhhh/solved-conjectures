@@ -2319,5 +2319,8 @@
   "BinPositive": ["BinPositive.pos"],
   "BinReserve": ["BinReserve.reserve"],
   "BinSecond": ["BinSecond.denom", "BinSecond.du", "BinSecond.dell", "BinSecond.df", "BinSecond.dh", "BinSecond.smooth", "BinSecond.scaled", "BinSecond.curvature"],
-  "BinShape": ["BinShape.u", "BinShape.w", "BinShape.ell", "BinShape.f", "BinShape.h", "BinShape.g", "BinShape.poly"]
+  "BinShape": ["BinShape.u", "BinShape.w", "BinShape.ell", "BinShape.f", "BinShape.h", "BinShape.g", "BinShape.poly"],
+  "PoissonAtom": ["PoissonAtom.pois", "PoissonAtom.C", "PoissonAtom.D", "PoissonAtom.coeff", "PoissonAtom.p0", "PoissonAtom.counterexample"],
+  "PoissonLarge": ["PoissonLarge.log_zero", "PoissonLarge.log_bound"],
+  "PoissonMatch": ["PoissonMatch.q", "PoissonMatch.outside", "PoissonMatch.weighted", "PoissonMatch.second_factorial", "PoissonMatch.third", "PoissonMatch.matched"]
 }
