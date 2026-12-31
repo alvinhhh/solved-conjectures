@@ -2381,5 +2381,10 @@
   "HazardSeparation": ["HazardSeparation.integral_mul_le_of_separation", "HazardSeparation.ae_eq_const_of_separation"],
   "HazardSlope": ["HazardSlope.slope_eq_one_and_identity", "HazardSlope.le_of_rpow_le"],
   "HazardTest": ["HazardTest.separation_at_limits", "HazardTest.constant_factor"],
-  "HazardVelocity": ["HazardVelocity.exact_transport", "HazardVelocity.weighted_output", "HazardVelocity.cheap_transport"]
+  "HazardVelocity": ["HazardVelocity.exact_transport", "HazardVelocity.weighted_output", "HazardVelocity.cheap_transport"],
+  "ClockCone": ["ClockCone.separator"],
+  "ClockDual": ["ClockDual.weights_of_no_witness", "ClockDual.weights_iff"],
+  "ClockNormalize": ["ClockNormalize.normalize"],
+  "ClockSwitch": ["ClockSwitch.sum_rpow_lt_rpow_add", "ClockSwitch.rpow_add_lt_sum_rpow", "ClockSwitch.zero_or_zero_of_rpow_eq"],
+  "ClockWeights": ["ClockWeights.weighted_sufficiency", "ClockWeights.dual_sufficiency"]
 }
