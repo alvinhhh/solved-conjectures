@@ -1,0 +1,4 @@
+ordinary path profiles 27
+degree counts 9720 10680 5940 488
+order 26828 edges 38840 missing pairs 359818538
+density 9710/6707 central residual 0

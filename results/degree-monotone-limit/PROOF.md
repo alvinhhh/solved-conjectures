@@ -2,7 +2,7 @@
 
 Žarko Ranđelović asks for existence and the value of the limit in [Problem 15, §5, p. 12](https://arxiv.org/pdf/2612.26514#page=12) of *On the saturation number for degree-monotone paths*. For a fixed integer \(k\), write \(q=k-1\). Paths are simple, their order counts vertices, and increasing means nondecreasing in the ambient vertex degrees. A saturated graph has no increasing path of order \(k\), but adding any missing edge creates one, using the new degrees.
 
-**Claim.** For every fixed \(k\ge7\), the limit exists and equals the infimum of the densities \(e(J)/|J|\) of the connected ready saturated graphs \(J\) defined below. This is a variational value. It does not give a numerical evaluation for general \(k\). Together with the smaller cases this proves existence for all fixed \(k\ge2\).
+**Claim.** For every fixed \(k\ge7\), the limit exists and equals the infimum of the densities \(e(J)/|J|\) of the connected ready saturated graphs \(J\) defined below. The [values for all orders](README.md) follow by matching finite lower bounds with repeatable constructions. Together with the smaller cases this proves existence for all fixed \(k\ge2\).
 
 For \(k=2,3,4,5,6\) the limits are respectively \(0,1/2,1,7/6,5/4\). The empty graph works for \(k=2\). For \(k=3\) at most one vertex can be isolated, and for \(k=4\) the lower bound \(h(n,4)\ge n\) for \(n\ge3\) is due to Caro, Lauri and Zarb as recalled in [Ranđelović, p. 1](https://arxiv.org/pdf/2612.26514#page=1). For these two cases packing cliques of order \(q\) with bounded padding as below gives matching upper limits. For the next two values see [Davoodi, Theorem 1.1](https://arxiv.org/pdf/2612.23384v1#page=2) and [Ranđelović, Corollary 2 and Theorem 3](https://arxiv.org/pdf/2612.26514v1#page=2).
 
@@ -230,7 +230,7 @@ Deleting \(W\), replacing its lower inputs and deleting the upper edges and unus
 \]
 Each costs a bounded number of vertices and edges after filling its supports. Thus all edits together cost \(o(Tm)\), even counting separately every edge at a deleted or added vertex. In the uniformly bounded-degree case one can take \(D>\Delta(G)\) and use only the original bounded seed sets, giving \(O_{k,\Delta}(1)\) edits per copy.
 
-The [component estimates](bounds/PROOF.md) give \(27/20\le c\le25/16\) for \(k\ge7\). The sharp values are [\(32/23\) for seven](seven/PROOF.md), [\(1025/718\) for eight](eight/PROOF.md) and [\(455/316\) for nine](large/NINE.md). For \(k\ge10\), [stronger bounds](README.md#orders-ten-and-above) leave a gap between the lower and upper estimates.
+The [component estimates](bounds/PROOF.md) give \(27/20\le c\le25/16\) for \(k\ge7\). The sharp values are [\(32/23\) for seven](seven/PROOF.md), [\(1025/718\) for eight](eight/PROOF.md) and [\(455/316\) for nine](large/NINE.md). At [order ten](README.md#order-ten) a different construction gives \(9710/6707\), below the density of the equal-depth trees. These trees attain the limit for [eleven](large/ELEVEN.md), [twelve](large/TWELVE.md), [thirteen](large/THIRTEEN.md) and [all larger orders](large/UNIFORM-FINITE.md).
 
 ## Finite checks
 

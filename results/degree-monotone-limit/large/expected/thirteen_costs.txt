@@ -1,0 +1,3 @@
+ordinary profiles 7830 rows 54 least positive surplus 4
+branch, double, center 854 732 488 root balance 0
+per tree 96 96 62 6 density 379/260

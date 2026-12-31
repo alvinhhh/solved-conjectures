@@ -1,10 +1,10 @@
 # Saturation by degree-monotone paths
 
-**🟢 Partial Lean with computer-assisted proof · Unrefereed · 29 December 2026 UTC**
+**🟢 Partial Lean with computer-assisted proof · Unrefereed · 31 December 2026 UTC**
 
 [Problem 15 of Žarko Ranđelović](https://arxiv.org/pdf/2612.26514#page=12) asks whether $\lim_{n\to\infty} h(n,k)/n$ exists and what it equals. Here $h(n,k)$ is the minimum edge count of an $n$-vertex graph in which inserting any missing edge creates a path of order $k$ with nondecreasing degrees. The original graph contains no such path. Paths are simple, their order counts vertices, and both endpoint degrees change on insertion.
 
-The [limit exists](PROOF.md) for every fixed $k\ge2$. For $k\ge7$ it equals the infimum of the densities of connected ready saturated graphs. The [general estimates](bounds/PROOF.md) provide the component criterion and the starting bounds. The numerical value is not determined in general.
+The [limit exists](PROOF.md) for every fixed $k\ge2$. For $k\ge7$ it equals the infimum of the densities of connected ready saturated graphs. The [general estimates](bounds/PROOF.md) provide the component criterion and the starting bounds. The values for $k=2,3,4,5,6$ are $0,1/2,1,7/6,5/4$ respectively. The next four are $32/23,1025/718,455/316,9710/6707$. For all $k\ge11$ the value is $(60X-25)/(41X-12)$, where $X=3\cdot2^{a-1}$ for $k-4=2a$ and $X=2^{a+1}$ for $k-4=2a+1$.
 
 [DegreeMonotoneLimit.lean](../../lean/DegreeMonotoneLimit.lean) proves the limit argument for $k\ge7$ under [three graph-theoretic hypotheses](FORMAL.md). The [order-eight formalization](eight/finite/FORMAL.md) proves the arithmetic of the eventual formula under separate graph-theoretic hypotheses.
 
@@ -32,24 +32,50 @@ The [order-nine lower bound](large/NINE.md) and [equal-depth trees](large/PROOF.
 \[
  \lim_{n\to\infty}\frac{h(n,9)}n=\frac{455}{316}.
 \]
-Every ready saturated graph satisfies $316e\ge455n$. The graph on $316$ vertices with $455$ edges attains equality. The [component theorem](PROOF.md) transfers the bound to the unrestricted limit. These statements leave the finite minimum for general $n$ open.
+Every ready saturated graph satisfies $316e\ge455n$. The graph on $316$ vertices with $455$ edges attains equality. In fact the [finite lower bound](large/TEN-FINITE.md) gives $316e\ge455n$ whenever $n\ge42$, so $h(316m,9)=455m$ for every positive integer $m$.
 
-## Orders ten and above
+## Order ten
 
-For $k\ge10$ write $D=k-4$, and set $t=3\cdot2^{a-1}-2$ when $D=2a$ or $t=2^{a+1}-2$ when $D=2a+1$. The [structural argument](large/LOWER.md), [conservation argument](large/STRONG.md), [prefix estimates](large/DEPTH.md) and [tree construction](large/PROOF.md) give
+Throughout the next five sections, equality means that $h(n,k)$ equals the limiting density times $n$ before rounding.
+
+The [lower bound](large/TEN.md) and [construction](large/TEN-BLOCK.md) give
 \[
- \begin{cases}950/657&k=10,\\425/293&k\ge11\end{cases}\ \le \lim_{n\to\infty}\frac{h(n,k)}n
- \le \rho_k=\frac{60t+95}{41t+70}<\frac{60}{41}.
+              \lim_{n\to\infty}\frac{h(n,10)}n=\frac{9710}{6707}.
 \]
-For instance $\rho_{10}=139/96$. The [uniform bound](large/LINEAR.md) gives $h(n,k)\le\rho_k n+40(k-1)$ for $n\ge15(k-2)$. The lower estimate uses ready components and the limit theorem. It leaves the exact value for unrestricted graphs open. These are written proofs with finite checks.
+The [finite bound](large/TEN-FINITE.md) gives $6707e\ge9710n$ for $n\ge48$. [Equality](large/TEN-EQUALITY.md) holds precisely when $26828\mid n$. The [graph on 26,828 vertices](large/TEN-WITNESS.md) has 38,840 edges. Its [checker](large/ten_graph.py) covers all 359,818,538 missing edges using single-vertex witnesses and 122,505 separate insertion witnesses. This gives a strictly smaller ratio than the equal-depth trees at this order.
+
+## Order eleven
+
+The [order-eleven bound](large/ELEVEN.md) gives the exact limit $935/644$. In fact $644e\ge935n$ for [every $k\ge11$ and $n\ge52$](large/ELEVEN-FINITE.md). In this range [equality](large/ELEVEN-STRICT.md) requires $k=11$ and holds exactly when $644\mid n$. Every equality graph has the same components induced by the fours as the diameter-seven tree construction.
+
+## Order twelve
+
+The [order-twelve bound](large/TWELVE.md) and diameter-eight trees give the exact limit $1415/972$. The [finite estimate](large/TWELVE-FINITE.md) gives $972e\ge1415n$ for all $k\ge12$ and $n\ge57$, with a stronger $79e\ge116n$ at maximum degree four with at least three vertices of degree four. [Equality in the first bound](large/TWELVE-STRICT.md) requires $k=12$ and occurs precisely at the positive multiples of $972$.
+
+## Order thirteen
+
+The [diameter-nine bound](large/THIRTEEN.md) and the tree construction give the exact limit $379/260$. The [finite inequality](large/THIRTEEN-FINITE.md) gives $260e\ge379n$ for $k\ge13$ and $n\ge60$. [Equality](large/THIRTEEN-STRICT.md) for positive $n$ requires $k=13$ and holds precisely for $n=260u$ with $u\ge2$. A single tree cannot attain this density.
+
+## Orders fourteen and above
+
+For $D=k-4$, let $X$ be the number of leaves in a full tree of maximum degree three and diameter $D$, branching at every vertex short of the outer level. Put $t=X-2$. Then
+\[
+ X=\begin{cases}3\cdot 2^{a-1}&D=2a,\\2^{a+1}&D=2a+1,\end{cases}
+ \qquad
+ \lim_{n\to\infty}\frac{h(n,k)}{n}
+ =\rho_k=\frac{60X-25}{41X-12}.
+\]
+The [lower bound and equality theorem](large/UNIFORM-FINITE.md) give $h(n,k)\ge\lceil\rho_k n\rceil$ for $n\ge69$. For every positive $n$, equality with $\rho_k n$ itself holds exactly when $n=u(41X-12)/5$ for an integer $u\ge2$ with $5\mid u(X-2)$. These formulas for the limit and the exact equality sizes also agree with orders eleven through thirteen.
+
+The proof assigns [weights and charges](large/UNIFORM.md) using the [structural lemmas](large/LOWER.md) and [prefix estimates](large/DEPTH.md). It treats [components with cycles](large/UNIFORM-BLOCKS.md) separately. In a [tree of degree-four vertices](large/UNIFORM-TREES.md), the longest paths entering from below determine a center. Completing the tree about this center measures the cost of any missing branches. The [construction](large/PROOF.md) and [rings](large/RINGS.md) realize the ratio. The [finite upper bound](large/LINEAR.md) gives $h(n,k)\le\rho_k n+40(k-1)$ for $n\ge15(k-2)$.
 
 ## Equality in restricted classes
 
-For $k\ge9$ the upper ratio $\rho_k$ is optimal in two restricted classes. In the [first](large/FOREST.md), each degree-two vertex has two cubic neighbors, every cubic has two neighbors of degree two and one of degree four, and all vertices of degree at least five see only fours. The [cycle argument](large/CYCLES.md) removes the forest hypothesis in this class. For graphs of order at least three this needs saturation alone. In the [second](large/SUPPORT.md), the cubic vertices may form paths or cycles, with the additional readiness and tree hypotheses stated there. In both classes, equality occurs [exactly at orders](large/RINGS.md) $u(41t+70)/5$ with $u\ge2$ an integer and $5\mid ut$. For example, at $k=10$ this gives every multiple of 96 starting at 192. Necessity here concerns only the two restricted classes.
+For $k\ge9$ the tree ratio $\rho_k$ is optimal in two restricted classes. In the [first](large/FOREST.md), each degree-two vertex has two cubic neighbors, every cubic has two neighbors of degree two and one of degree four, and all vertices of degree at least five see only fours. The [cycle argument](large/CYCLES.md) removes the forest hypothesis in this class. For graphs of order at least three this needs saturation alone. In the [second](large/SUPPORT.md), the cubic vertices may form paths or cycles, with the additional readiness and tree hypotheses stated there. In both classes, equality occurs [exactly at orders](large/RINGS.md) $u(41t+70)/5$ with $u\ge2$ an integer and $5\mid ut$. For example, at $k=10$ this gives every multiple of 96 starting at 192. Necessity here concerns only the two restricted classes.
 
 ## Checks
 
-Run all 62 finite checks from this directory in both interpreter modes. The small-order searches require C11 and C++17 compilers (Clang or GCC) available as `cc` and `c++`. Both build in temporary directories. The checks cover constructions, numerical bounds and tables used in the proofs.
+Run all 68 finite checks from this directory in both interpreter modes. The small-order searches require C11 and C++17 compilers (Clang or GCC) available as `cc` and `c++`. Both build in temporary directories. The checks cover constructions, numerical bounds and tables used in the proofs.
 
 ~~~sh
 python3.13 -IB verify.py
@@ -64,6 +90,7 @@ python3 -B check.py
 (cd large && python3 -B balances.py && python3 -B verify_blocks.py && python3 -B padding.py)
 (cd large && python3 -B strong.py && python3 -B forest.py && python3 -B cycles.py && python3 -B support.py && python3 -B nine.py)
 (cd large && python3 -B depth.py && python3 -B slots.py && python3 -B rings.py)
+(cd large && python3 -B ten_costs.py && python3 -B ten_graph.py && python3 -B eleven_costs.py && python3 -B twelve_costs.py && python3 -B thirteen_costs.py && python3 -B uniform_costs.py)
 (cd seven && python3 -B check.py)
 (cd seven/small && python3 -B certify.py && python3 -B first.py && python3 -B lower.py && python3 -B twenty.py)
 (cd residues && python3 -B check.py && python3 -B verify_table.py)

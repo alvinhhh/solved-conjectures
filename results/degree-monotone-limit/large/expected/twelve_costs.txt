@@ -1,0 +1,3 @@
+ordinary path profiles 4520 rows 40
+density 1415/972 root balance 0
+maximum degree four 116/79 positive cases 13

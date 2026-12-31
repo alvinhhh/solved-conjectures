@@ -1,0 +1,6 @@
+480/X 0 ordinary profiles 8456 rows 56
+480/X 0 bill inequalities passed
+480/X 10 ordinary profiles 8456 rows 56
+480/X 10 bill inequalities passed
+diameters 10 through 256 passed
+weighted trees checked 26260

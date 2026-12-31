@@ -1,0 +1,5 @@
+order 26828 edges 38840
+old maximum 9
+single raises 26828 ending nine 17228 ten 9600
+outside witness 359696033 explicit insertions 122505
+all insertions 359818538

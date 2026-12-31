@@ -1,0 +1,3 @@
+ordinary path profiles 2821 rows 31
+density 935/644 central residual 0
+maximum degree four 16/11 positive cases 8
