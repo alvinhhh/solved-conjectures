@@ -2365,5 +2365,10 @@
   "SharpUnique": ["SharpSeries.Driven.unique", "SharpSeries.Greedy.unique", "SharpSeries.sharp_unique", "SharpSeries.strict_maximum"],
   "SharpWitness": ["SharpSeries.Retains.step", "SharpSeries.Valid.fixed", "SharpSeries.Compatible.free", "SharpSeries.Valid.last_kernel", "SharpSeries.Valid.has_end", "SharpSeries.Compatible.hull_lt"],
   "HermiteConvex": ["HermiteDeficit.hermiteKernel", "HermiteDeficit.F", "HermiteDeficit.hermiteKernel_integrable", "HermiteDeficit.F_zero", "HermiteDeficit.F_mul_sq", "HermiteDeficit.F_eq_of_ne_zero", "HermiteDeficit.F_nonneg", "HermiteDeficit.convexOn_F_mul", "HermiteDeficit.continuous_F", "HermiteDeficit.F_integral_endpoint"],
-  "HermiteEntropy": ["HermiteDeficit.klFun_tangent", "HermiteDeficit.entropy_bound"]
+  "HermiteEntropy": ["HermiteDeficit.klFun_tangent", "HermiteDeficit.entropy_bound"],
+  "DispersiveMove": ["DispersiveMove.quantile_gap_shrinks"],
+  "GaussianRatio": ["GaussianRatio.boundaryNumerator", "GaussianRatio.boundaryDenominator", "GaussianRatio.R", "GaussianRatio.boundaryNumerator_eq", "GaussianRatio.boundaryDenominator_eq", "GaussianRatio.boundaryNumerator_pos", "GaussianRatio.boundaryDenominator_pos", "GaussianRatio.boundaryRatio_eq_R", "GaussianRatio.R_eight_lt_nine", "GaussianRatio.boundaryRatio_eight_lt_nine", "GaussianRatio.eventually_boundaryRatio_lt"],
+  "GaussianReversal": ["GaussianReversal.two_limits", "GaussianReversal.reversal"],
+  "GaussianTail": ["GaussianTail.h", "GaussianTail.E", "GaussianTail.numerator", "GaussianTail.denominator", "GaussianTail.ratio", "GaussianTail.h_succ", "GaussianTail.E_succ", "GaussianTail.h_pos", "GaussianTail.denominator_pos", "GaussianTail.sign_identity", "GaussianTail.tendsto_h_scaled", "GaussianTail.tendsto_E_scaled", "GaussianTail.tendsto_ratio", "GaussianTail.ratio_lt_limit", "GaussianTail.exists_ratio_increase"],
+  "PairMonotone": ["PairMonotone.e1", "PairMonotone.e2", "PairMonotone.pairRatio", "PairMonotone.sum_sq_gt_term", "PairMonotone.pairRatio_lt_add", "PairMonotone.pairRatio_strict_mono"]
 }
