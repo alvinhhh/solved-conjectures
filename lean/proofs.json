@@ -2235,5 +2235,14 @@
   "RecordHarmonic": ["ForestPeak.harm_eq", "ForestPeak.harm_log_lower", "ForestPeak.harm_log_upper", "ForestPeak.log_tangent"],
   "RecordRounding": ["ForestPeak.prediction", "ForestPeak.radius", "ForestPeak.radius_pos", "ForestPeak.loss_upper", "ForestPeak.upper_error", "ForestPeak.lower_error", "ForestPeak.mode_window"],
   "RecordLimit": ["ForestPeak.radius_limit", "ForestPeak.radius_root_limit"],
-  "RecordPeaks": ["ForestPeak.perturb", "ForestPeak.root_window", "ForestPeak.mode_rounding", "ForestPeak.away_floor", "ForestPeak.unique_away", "ForestPeak.eventual_rounding"]
+  "RecordPeaks": ["ForestPeak.perturb", "ForestPeak.root_window", "ForestPeak.mode_rounding", "ForestPeak.away_floor", "ForestPeak.unique_away", "ForestPeak.eventual_rounding"],
+  "PrimaryAnswer": ["PrimaryTrans.tri_iff", "PrimaryTrans.classification"],
+  "PrimaryClosure": ["PrimaryTrans.Family", "PrimaryTrans.mul", "PrimaryTrans.Mutual", "PrimaryTrans.GroupOn", "PrimaryTrans.Trivial", "PrimaryTrans.Full", "PrimaryTrans.Word", "PrimaryTrans.Edge", "PrimaryTrans.Good", "PrimaryTrans.Collapses", "PrimaryTrans.Inj", "PrimaryTrans.GroupOn.inj", "PrimaryTrans.Word.unit_or", "PrimaryTrans.Edge.flip", "PrimaryTrans.Edge.member", "PrimaryTrans.Edge.square", "PrimaryTrans.commute_word", "PrimaryTrans.trivial_good"],
+  "PrimaryFour": ["PrimaryTrans.Spare", "PrimaryTrans.Spare.swap", "PrimaryTrans.obstruction"],
+  "PrimarySmall": ["PrimaryTrans.PairSpace", "PrimaryTrans.PairSpace.cover", "PrimaryTrans.PairSpace.full", "PrimaryTrans.PairSpace.good"],
+  "PrimaryTri": ["PrimaryTrans.Tri", "PrimaryTrans.tab", "PrimaryTrans.Reindex", "PrimaryTrans.tab_eta"],
+  "PrimaryTriPos": ["PrimaryTrans.tri_full_good"],
+  "PrimaryTriNeg": ["PrimaryTrans.tri_good_necessary"],
+  "PrimaryRelabel": ["PrimaryTrans.relabel_three"],
+  "PrimarySizes": ["PrimaryTrans.AtMostThree", "PrimaryTrans.classification_of_three"]
 }
