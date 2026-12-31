@@ -2322,5 +2322,9 @@
   "BinShape": ["BinShape.u", "BinShape.w", "BinShape.ell", "BinShape.f", "BinShape.h", "BinShape.g", "BinShape.poly"],
   "PoissonAtom": ["PoissonAtom.pois", "PoissonAtom.C", "PoissonAtom.D", "PoissonAtom.coeff", "PoissonAtom.p0", "PoissonAtom.counterexample"],
   "PoissonLarge": ["PoissonLarge.log_zero", "PoissonLarge.log_bound"],
-  "PoissonMatch": ["PoissonMatch.q", "PoissonMatch.outside", "PoissonMatch.weighted", "PoissonMatch.second_factorial", "PoissonMatch.third", "PoissonMatch.matched"]
+  "PoissonMatch": ["PoissonMatch.q", "PoissonMatch.outside", "PoissonMatch.weighted", "PoissonMatch.second_factorial", "PoissonMatch.third", "PoissonMatch.matched"],
+  "LagDensity": ["LagCounter.segmentLaw", "LagCounter.segment_probability", "LagCounter.density_ratio"],
+  "LagGamma": ["LagCounter.logGammaBound"],
+  "LagPolynomial": ["LagCounter.lagTwo", "LagCounter.lagTwo_le", "LagCounter.lagTwo_continuous"],
+  "LagUniform": ["LagCounter.segment_log_integrable", "LagCounter.laguerre_counterexample"]
 }
