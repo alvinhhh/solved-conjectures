@@ -2309,5 +2309,8 @@
   "CevianProducts": ["CevianProducts.Point", "CevianProducts.length", "CevianProducts.between", "CevianProducts.interior", "CevianProducts.valid", "CevianProducts.bound", "CevianProducts.configuration", "CevianProducts.violation", "CevianProducts.counterexample"],
   "MedialAnswer": ["MedialTriangle.weighted_bound"],
   "MedialPowers": ["MedialPowers.weighted"],
-  "MedialTriangle": ["MedialTriangle.geometry_of_median", "MedialTriangle.geometry"]
+  "MedialTriangle": ["MedialTriangle.geometry_of_median", "MedialTriangle.geometry"],
+  "RootChain": ["RootChain.cubic", "RootChain.chain"],
+  "RootLower": ["RootLower.lower"],
+  "RootUpper": ["RootUpper.upper"]
 }
