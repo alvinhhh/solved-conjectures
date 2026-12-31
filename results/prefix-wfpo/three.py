@@ -1,4 +1,4 @@
-"""Check the 32 exact bounds in section 5 of PROOF.md.
+"""Check the 32 exact bounds in section 5 of THREE.md.
 
 Run python3 -IB three.py. Uses only Python's standard library.
 """
