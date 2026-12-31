@@ -2196,5 +2196,6 @@
   "KleinTileFibres": ["KleinTile.occupied", "KleinTile.Orthogonal.whole", "KleinTile.Orthogonal.avoid", "KleinTile.Orthogonal.cylinder"],
   "KleinTileSynthesis": ["KleinTile.Geometry.ne_zero_sum", "KleinTile.Geometry.zero_left", "KleinTile.Standard.translated_zero", "KleinTile.Standard.translated_edge", "KleinTile.Standard.sum_columns"],
   "KleinTileProducts": ["KleinTile.split_rows", "KleinTile.Standard.sum_rows", "KleinTile.Standard.spectrum"],
-  "KleinTileAnswer": ["KleinTile.Orthogonal.classify", "KleinTile.spectrum_iff"]
+  "KleinTileAnswer": ["KleinTile.Orthogonal.classify", "KleinTile.spectrum_iff"],
+  "AdaptiveMix": ["AdaptiveMix.adjacent", "AdaptiveMix.rate", "AdaptiveMix.blend", "AdaptiveMix.rateBounds", "AdaptiveMix.commonRate", "AdaptiveMix.blendBounds", "AdaptiveMix.countMoments", "AdaptiveMix.mainPair", "AdaptiveMix.factorialMoment", "AdaptiveMix.b", "AdaptiveMix.w", "AdaptiveMix.emptyMass", "AdaptiveMix.balance", "AdaptiveMix.weightsSum", "AdaptiveMix.weightsNonneg", "AdaptiveMix.remainderSingle", "AdaptiveMix.marginal", "AdaptiveMix.crossPair", "AdaptiveMix.withinPair", "AdaptiveMix.specialPair", "AdaptiveMix.remainderPair", "AdaptiveMix.thinning"]
 }
