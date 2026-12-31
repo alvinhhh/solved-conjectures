@@ -2363,5 +2363,7 @@
   "SharpSteps": ["SharpSeries.spread_eq", "SharpSeries.phase_eq", "SharpSeries.phase_small", "SharpSeries.Driven.valid", "SharpSeries.Greedy.allowed", "SharpSeries.weight_pos", "SharpSeries.Valid.le", "SharpSeries.Allowed.le"],
   "SharpThrough": ["SharpSeries.Valid.projects", "SharpSeries.family_eq", "SharpSeries.retained_eq", "SharpSeries.through_project", "SharpSeries.through_lift", "SharpSeries.through_mono"],
   "SharpUnique": ["SharpSeries.Driven.unique", "SharpSeries.Greedy.unique", "SharpSeries.sharp_unique", "SharpSeries.strict_maximum"],
-  "SharpWitness": ["SharpSeries.Retains.step", "SharpSeries.Valid.fixed", "SharpSeries.Compatible.free", "SharpSeries.Valid.last_kernel", "SharpSeries.Valid.has_end", "SharpSeries.Compatible.hull_lt"]
+  "SharpWitness": ["SharpSeries.Retains.step", "SharpSeries.Valid.fixed", "SharpSeries.Compatible.free", "SharpSeries.Valid.last_kernel", "SharpSeries.Valid.has_end", "SharpSeries.Compatible.hull_lt"],
+  "HermiteConvex": ["HermiteDeficit.hermiteKernel", "HermiteDeficit.F", "HermiteDeficit.hermiteKernel_integrable", "HermiteDeficit.F_zero", "HermiteDeficit.F_mul_sq", "HermiteDeficit.F_eq_of_ne_zero", "HermiteDeficit.F_nonneg", "HermiteDeficit.convexOn_F_mul", "HermiteDeficit.continuous_F", "HermiteDeficit.F_integral_endpoint"],
+  "HermiteEntropy": ["HermiteDeficit.klFun_tangent", "HermiteDeficit.entropy_bound"]
 }
