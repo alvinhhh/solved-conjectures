@@ -19,6 +19,21 @@ of perfect codes of length 15 and Hadamard matrices of order 32.
   has a linear tiling complement](ORDER32.md). A fourth-moment estimate
   forces a cubic of small weight unless there are four equal sections.
   In that case linear forms on the sections control all the mixed terms.
+  A [direct Walsh support proof](FOUR.md) for these four sections
+  works without a spectral partner and gives at least two different
+  three-dimensional complements when a partner exists.
+
+## Simultaneous complements and spectra
+
+**Supplement · Computer-assisted proof outside Lean · 31 December 2026 UTC**
+
+For **every** 32-point set in binary dimension eight, there is
+[a single eight-point set](SUPPORT.md) that tiles with all its spectra
+and is a spectrum of all its tiling complements. Exactly three affine
+classes require a nonlinear choice. Their obstruction sizes differ
+for lists of spectra, while [any five tiling complements](DUAL.md) of the same set
+always have a common linear spectrum and six can fail. This
+classification is a written proof with finite enumeration.
 
 A linear tiling complement is a subspace $L$ such that every point
 of the ambient space has a unique representation as a point of the
@@ -50,6 +65,7 @@ and run the following command from the repository root.
 
 ## Finite checks
 
+For the simultaneous question see [the separate finite checks](SUPPORT.md#background-and-checks).
 Run from this directory with Python 3.10 or newer.
 
 ```sh
