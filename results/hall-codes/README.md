@@ -2,6 +2,8 @@
 
 [Catalogue](../../README.md) · [Counterexample](CHAINS.md) · [Optimal series](OPTIMUM.md) · [Projection test](PROOF.md) · [Lean theorem](../../lean/HallCoordinates.lean)
 
+## Earlier answer
+
 **✅ Fully Lean verified · 72-vertex counterexample, projection tests and digit counts · Unrefereed · 29 December 2026 UTC**
 
 [Wang, Serra, Xu and Zhou, Lemma 5.2, v1](https://arxiv.org/pdf/2403.02205v1#page=22)
@@ -86,3 +88,22 @@ python3 -IB series.py
 python3 -IB chains_check.py
 python3 -IB distribution.py
 ```
+
+## Supplementary subgroup series
+
+The [general subgroup-series results](SERIES.md) are a separate supplement to
+the earlier answer. They address exact bounds, maximal families and joint
+compatibility. The verification label above describes the earlier
+counterexample, projection tests and digit counts.
+
+The supplement's [formal scope](FORMAL.md) covers family cardinalities,
+exactness, comparison, maximal families for generating tiles and the joint
+compatibility criterion. [Proper subgroups](SUBGROUP.md),
+[lift classification](LIFTS.md), [overlap distributions](MULTIPLICITY.md),
+[sharp binary examples](BINARY.md) and [tuple counts](TUPLES.md) are written
+extensions with finite checks. See also the [exactness criterion](GREEDY.md),
+[comparison](COMPARISON.md), [maximality](MAXIMAL.md) and [joint test](JOINT.md).
+
+From `lean` run `lake env python3 check.py SharpAnswer SharpCompatible`
+for the two entry points. The [supplement](SERIES.md) lists separate
+commands for the finite examples.
